@@ -1,0 +1,26 @@
+{
+  "name": "游荡者日历 - Wander Calendar",
+  "short_name": "游荡者日历",
+  "description": "探索全球盛大节日、自然奇观、文化活动，追踪低价机票",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "any",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%230f172a'/><circle cx='256' cy='256' r='180' fill='none' stroke='%2338bdf8' stroke-width='20'/><circle cx='256' cy='256' r='40' fill='%23f97316'/><line x1='256' y1='76' x2='256' y2='156' stroke='%2338bdf8' stroke-width='16' stroke-linecap='round'/><line x1='256' y1='356' x2='256' y2='436' stroke='%2338bdf8' stroke-width='16' stroke-linecap='round'/><line x1='76' y1='256' x2='156' y2='256' stroke='%2338bdf8' stroke-width='16' stroke-linecap='round'/><line x1='356' y1='256' x2='436' y2='256' stroke='%2338bdf8' stroke-width='16' stroke-linecap='round'/><text x='256' y='290' text-anchor='middle' font-size='48' fill='white' font-family='sans-serif'>W</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='38' fill='%230f172a'/><circle cx='96' cy='96' r='68' fill='none' stroke='%2338bdf8' stroke-width='8'/><circle cx='96' cy='96' r='16' fill='%23f97316'/><text x='96' y='108' text-anchor='middle' font-size='18' fill='white' font-family='sans-serif'>W</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["travel", "lifestyle", "utilities"]
+}
