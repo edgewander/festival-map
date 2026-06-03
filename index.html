@@ -108,6 +108,30 @@ button{cursor:pointer;border:none;background:none;color:inherit;font:inherit}
 @media(max-width:1024px){.sidebar{width:300px}.detail{width:280px}}
 @media(max-width:768px){.burger{display:flex}.install-btn{display:none}.main{flex-direction:column;height:calc(100vh - 95px)}.sidebar{width:100%;height:100%;border-left:none;border-top:1px solid var(--bg3);display:none}.sidebar.mobile-show{display:block}.detail{width:100%;position:fixed;bottom:0;left:0;right:0;max-height:70vh;border-radius:var(--r) var(--r) 0 0;border:none;z-index:150;box-shadow:0 -4px 30px rgba(0,0,0,.5)}.cal-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
 @media(max-width:480px){.header{padding:8px 12px}.header .logo{font-size:14px}.tabs{padding:6px 12px;gap:3px}.tab{padding:6px 12px;font-size:12px}}
+
+/* ═══ Hero Home ═══ */
+.hero-section{position:relative;width:100%;min-height:300px;background:#1a1a2e;background-image:url('https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1200&h=500&fit=crop&q=80');background-size:cover;background-position:center;overflow:hidden}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.15) 0%,rgba(15,23,42,.65) 50%,var(--bg) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:32px 24px}
+.hero-month{font-size:42px;font-weight:900;letter-spacing:6px;color:#fff;text-transform:uppercase;line-height:1}
+.hero-sub{font-size:15px;color:rgba(255,255,255,.6);margin-top:8px;font-weight:300;letter-spacing:1px}
+.hero-badge{display:inline-block;margin-top:16px;padding:6px 14px;background:rgba(255,255,255,.1);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:20px;font-size:12px;color:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.08)}
+.hl-wrap{padding:24px 16px 40px;max-width:640px;margin:0 auto}
+.hl-title{font-size:12px;color:var(--text3);font-weight:600;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px}
+.hl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:24px}
+.hl-card{position:relative;min-height:140px;border-radius:var(--r);overflow:hidden;cursor:pointer;transition:.25s;border:1px solid transparent;background:var(--bg2);background-size:cover;background-position:center}
+.hl-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,.45)}
+.hl-card .hl-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(15,23,42,.55) 50%,rgba(15,23,42,.85) 100%);z-index:1;transition:.2s}
+.hl-card:hover .hl-overlay{background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(15,23,42,.65) 60%,rgba(15,23,42,.88) 100%)}
+.hl-card .hl-body{position:relative;z-index:2;padding:14px 14px 12px;display:flex;flex-direction:column;justify-content:flex-end;min-height:140px}
+.hl-card .hl-tag{display:inline-block;font-size:10px;padding:2px 8px;border-radius:4px;font-weight:600;margin-bottom:8px;color:#000;width:fit-content}
+.hl-card .hl-name{font-size:15px;font-weight:700;margin-bottom:6px;line-height:1.3;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.5)}
+.hl-card .hl-loc{font-size:12px;color:rgba(255,255,255,.7)}
+.hl-card .hl-intl{color:var(--orange);font-size:12px;margin-top:4px;display:block}
+.view-all{display:block;width:100%;padding:14px;border-radius:var(--r);background:var(--accent);color:#000;font-weight:700;font-size:14px;text-align:center;transition:.2s;letter-spacing:.5px}
+.view-all:hover{opacity:.85}
+.view-all:active{transform:scale(.98)}
+@media(max-width:768px){.hero-section{min-height:240px}.hero-month{font-size:32px;letter-spacing:4px}.hl-grid{grid-template-columns:1fr;gap:10px}}
+@media(max-width:480px){.hero-section{min-height:200px}.hero-month{font-size:26px;letter-spacing:3px}.hero-overlay{padding:20px 16px}.hl-wrap{padding:16px 12px 32px}}
 </style>
 </head>
 <body>
@@ -133,6 +157,7 @@ button{cursor:pointer;border:none;background:none;color:inherit;font:inherit}
 </div>
 <div class="main">
   <div class="map-wrap"><div id="map"></div></div>
+  <div id="calView" style="display:none;overflow-y:auto;flex:1;background:var(--bg)"></div>
   <div class="sidebar" id="sidebar"></div>
   <div class="detail" id="detail">
     <button class="detail-close" onclick="closeDetail()">✕</button>
@@ -159,6 +184,7 @@ const CATS={
   gender:{label:'Pride',icon:'🏳️‍🌈',color:'#f472b6'}
 };
 const MONTHS=['一月','二月','三月','四月','五月','六月','七月','八月','九月','十月','十一月','十二月'];
+const EN_MONTHS=['JANUARY','FEBRUARY','MARCH','APRIL','MAY','JUNE','JULY','AUGUST','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER'];
 const AIRPORTS={};
 
 const DATA=[
@@ -228,7 +254,6 @@ const DATA=[
 {id:91,name:'蓝冰洞穴',loc:'冰岛·瓦特纳',lat:64.07,lng:-16.79,month:2,cat:'nature',desc:'冰川下形成的天然蓝冰洞穴，光线穿透千年冰层呈现梦幻蓝色。',intl:4,crowd:'中等',price:0,visa:'申根签',airport:'rek'},
 {id:92,name:'鲸鱼迁徙季',loc:'南非·赫曼努斯',lat:-34.42,lng:19.23,month:9,cat:'nature',desc:'南露脊鲸从南极游到南非海岸产仔，全球最佳陆地观鲸地点。',intl:3,crowd:'中等',price:0,visa:'免签',airport:'cpt'},
 {id:93,name:'迁徙蝙蝠季',loc:'赞比亚·卡桑卡',lat:-14.75,lng:29.33,month:11,cat:'nature',desc:'数千万只果蝠飞入一片沼泽森林，黄昏时分遮天蔽日。',intl:2,crowd:'较少',price:0,visa:'签证',airport:'lun'},
-{id:94,name:'薰衣草季',loc:'法国·瓦朗索勒',lat:43.83,lng:5.59,month:7,cat:'nature',desc:'普罗旺斯高原上薰衣草花田一望无际，紫色波浪在风中摇曳。',intl:5,crowd:'拥挤',price:6000,visa:'申根签',airport:'mrs'},
 {id:95,name:'红叶季',loc:'日本·京都',lat:35.00,lng:135.77,month:11,cat:'nature',desc:'清水寺、永观堂的红叶与古建筑交相辉映。',intl:5,crowd:'极拥挤',price:3500,visa:'单次签',airport:'osa'},
 {id:96,name:'鲑鱼洄游',loc:'美国·阿拉斯加',lat:61.22,lng:-149.89,month:7,cat:'nature',desc:'数百万条鲑鱼逆流而上，棕熊在瀑布旁守株待兔。',intl:3,crowd:'较少',price:0,visa:'B1/B2签证',airport:'anc'},
 {id:97,name:'大堡礁浮潜季',loc:'澳大利亚·凯恩斯',lat:-16.92,lng:145.77,month:8,cat:'nature',desc:'世界最大珊瑚礁系统的最佳观赏期，海底世界绚烂夺目。',intl:5,crowd:'中等',price:7500,visa:'免签',airport:'cns'},
@@ -238,7 +263,7 @@ const DATA=[
 
 // ═══════ 文化 culture ═══════
 {id:21,name:'萨满大会',loc:'蒙古·乌兰巴托',lat:47.92,lng:106.91,month:6,cat:'culture',desc:'蒙古萨满教传统仪式。2026年为6月12-15日。',intl:3,crowd:'较少',price:0,visa:'电子签',airport:'uln'},
-{id:22,name:'卡尔加里牛仔节',loc:'加拿大·卡尔加里',lat:51.05,lng:-114.07,month:7,cat:'culture',desc:'北美最大西部庆典，rodeo骑牛、印第安帐篷、乡村音乐。',intl:4,crowd:'拥挤',price:6500,visa:'eTA',airport:'yyc'},
+{id:22,name:'卡尔加里牛仔节',loc:'加拿大·卡尔加里',lat:51.05,lng:-114.07,month:7,cat:'culture',desc:'北美最大西部庆典，rodeo骑牛、印第安帐篷、乡村音乐。',intl:4,crowd:'拥挤',price:6500,visa:'eTA',airport:'yyc',img:'https://picsum.photos/id/1036/600/400'},
 {id:23,name:'相扑大赛',loc:'日本·东京',lat:35.68,lng:139.69,month:1,cat:'culture',desc:'日本国技，力士们在土俵上力拔山河。',intl:3,crowd:'拥挤',price:3500,visa:'单次签',airport:'tyo'},
 {id:24,name:'图阿雷格集会',loc:'马里·廷巴克图',lat:16.77,lng:-3.01,month:1,cat:'culture',desc:'沙漠游牧民族图阿雷格人的年度聚会，传统音乐、骆驼赛跑、剑舞。',intl:2,crowd:'较少',price:0,visa:'落地签',airport:'bko'},
 {id:25,name:'锡耶纳赛马节',loc:'意大利·锡耶纳',lat:43.32,lng:11.33,month:7,cat:'culture',desc:'中世纪古城广场上的无鞍赛马，各社区骑士代表出战。',intl:4,crowd:'极拥挤',price:5500,visa:'申根签',airport:'psa'},
@@ -250,13 +275,11 @@ const DATA=[
 {id:73,name:'塞维利亚四月节',loc:'西班牙·塞维利亚',lat:37.39,lng:-5.98,month:4,cat:'culture',desc:'安达卢西亚最优雅的社交盛事。女性穿弗拉门戈裙，在caseta帐篷内跳Sevillana。',intl:4,crowd:'拥挤',price:5500,visa:'申根签',airport:'svq'},
 {id:74,name:'太平洋文化节',loc:'新西兰·奥克兰',lat:-36.85,lng:174.76,month:3,cat:'culture',desc:'南太平洋最大文化节，萨摩亚火刀舞、毛利战舞、汤加歌舞。',intl:3,crowd:'中等',price:0,visa:'免签',airport:'akl'},
 {id:101,name:'奔牛节',loc:'西班牙·潘普洛纳',lat:42.82,lng:-1.64,month:7,cat:'culture',desc:'海明威笔下的传奇，六头公牛在老城街道狂奔，勇敢者与牛同跑。',intl:4,crowd:'极拥挤',price:5500,visa:'申根签',airport:'pam'},
-{id:102,name:'苏格兰高地运动会',loc:'英国·因弗内斯',lat:57.48,lng:-4.22,month:9,cat:'culture',desc:'掷树干、风笛比赛和格子裙巡游。',intl:3,crowd:'中等',price:6500,visa:'免签',airport:'inv'},
 {id:103,name:'查帕雷狂欢节',loc:'玻利维亚·奥鲁罗',lat:-17.96,lng:-67.11,month:3,cat:'culture',desc:'安第斯山脉最盛大的民间庆典，魔鬼舞者身着华丽面具和羽毛服饰。',intl:3,crowd:'拥挤',price:0,visa:'落地签',airport:'sre'},
 {id:104,name:'大阪天神祭',loc:'日本·大阪',lat:34.69,lng:135.50,month:7,cat:'culture',desc:'日本三大祭之一，百艘船只河道巡游两岸烟火。',intl:3,crowd:'拥挤',price:3500,visa:'单次签',airport:'kix'},
 {id:105,name:'谢肉节',loc:'俄罗斯·莫斯科',lat:55.76,lng:37.62,month:3,cat:'culture',desc:'告别冬天的传统节庆，烧稻草人象征迎接春天，吃薄饼和蜂蜜。',intl:3,crowd:'中等',price:5000,visa:'签证',airport:'svo'},
 {id:106,name:'巧克力节',loc:'比利时·布鲁日',lat:51.21,lng:3.22,month:4,cat:'culture',desc:'中世纪古城中的巧克力盛宴，大师级巧克力雕塑和品鉴。',intl:2,crowd:'中等',price:0,visa:'申根签',airport:'bru'},
 {id:107,name:'智利新酒节',loc:'智利·圣地亚哥',lat:-33.45,lng:-70.67,month:3,cat:'culture',desc:'葡萄收获季，酒庄开放品酒，安第斯山下的美酒狂欢。',intl:2,crowd:'中等',price:0,visa:'免签90天',airport:'scl'},
-{id:510,name:'摩洛哥玫瑰节',loc:'摩洛哥·克尔曼',lat:31.58,lng:-7.38,month:5,cat:'culture',desc:'达德斯山谷玫瑰盛开时举行，选美、舞蹈和玫瑰花瓣雨。',intl:3,crowd:'中等',price:5000,visa:'免签',airport:'raa'},
 {id:511,name:'泰国宋干节',loc:'泰国·曼谷',lat:13.76,lng:100.50,month:4,cat:'culture',desc:'泰国新年泼水节，塔銮寺前的浴佛仪式和泼水祝福。',intl:3,crowd:'拥挤',price:2200,visa:'落地签',airport:'bkk'},
 {id:512,name:'巴厘岛Nyepi沉默日',loc:'印尼·巴厘岛',lat:-8.41,lng:115.19,month:3,cat:'culture',desc:'全岛静默一日：机场关闭、街道清空。前一天巨型Ogoh-Ogoh怪物花车游行。',intl:4,crowd:'中等',price:3500,visa:'落地签',airport:'dps'},
 
@@ -267,8 +290,8 @@ const DATA=[
 {id:31,name:'清迈爵士音乐节',loc:'泰国·清迈',lat:18.79,lng:98.98,month:11,cat:'music',desc:'古城墙内外飘荡着爵士乐，在古寺旁即兴演奏。',intl:3,crowd:'中等',price:2800,visa:'落地签',airport:'cnx'},
 {id:32,name:'科切拉',loc:'美国·印第奥',lat:33.68,lng:-116.23,month:4,cat:'music',desc:'全球最有影响力的流行音乐节，沙漠中三天两夜。',intl:5,crowd:'极拥挤',price:8000,visa:'B1/B2签证',airport:'lax'},
 {id:75,name:'桑给巴尔音乐节',loc:'坦桑尼亚·桑给巴尔',lat:-6.16,lng:39.19,month:2,cat:'music',desc:'东非最大国际音乐节，非洲传统音乐与现代音乐交汇。',intl:3,crowd:'中等',price:0,visa:'落地签',airport:'znz'},
-{id:110,name:'Glastonbury',loc:'英国·格拉斯顿伯里',lat:51.16,lng:-2.59,month:6,cat:'music',desc:'世界传奇级音乐节，超过20万人涌入农场。',intl:5,crowd:'极拥挤',price:6500,visa:'免签',airport:'lhr'},
-{id:111,name:'Sonar Festival',loc:'西班牙·巴塞罗那',lat:41.39,lng:2.17,month:6,cat:'music',desc:'电子音乐与新媒体艺术交汇节。',intl:4,crowd:'拥挤',price:5500,visa:'申根签',airport:'bcn'},
+{id:110,name:'Glastonbury',loc:'英国·格拉斯顿伯里',lat:51.16,lng:-2.59,month:6,cat:'music',desc:'世界传奇级音乐节，超过20万人涌入农场。',intl:5,crowd:'极拥挤',price:6500,visa:'免签',airport:'lhr',img:'https://picsum.photos/id/1040/600/400'},
+{id:111,name:'Sonar Festival',loc:'西班牙·巴塞罗那',lat:41.39,lng:2.17,month:6,cat:'music',desc:'电子音乐与新媒体艺术交汇节。',intl:4,crowd:'拥挤',price:5500,visa:'申根签',airport:'bcn',img:'https://picsum.photos/id/1042/600/400'},
 {id:112,name:'Roskilde Festival',loc:'丹麦·罗斯基勒',lat:55.59,lng:12.08,month:7,cat:'music',desc:'北欧最大音乐节，8万人在丹麦田野中享受音乐。',intl:4,crowd:'拥挤',price:0,visa:'申根签',airport:'cph'},
 {id:113,name:'Ultra Music',loc:'美国·迈阿密',lat:25.76,lng:-80.19,month:3,cat:'music',desc:'全球最知名的电子音乐节品牌。',intl:5,crowd:'极拥挤',price:8000,visa:'B1/B2签证',airport:'mia'},
 {id:115,name:'Wacken Open Air',loc:'德国·瓦肯',lat:53.90,lng:9.06,month:8,cat:'music',desc:'全球最大的重金属音乐节，8万金属党聚集在北德小镇。',intl:4,crowd:'极拥挤',price:5500,visa:'申根签',airport:'ham'},
@@ -290,22 +313,12 @@ const DATA=[
 {id:35,name:'威尼斯双年展',loc:'意大利·威尼斯',lat:45.44,lng:12.32,month:5,cat:'art',desc:'全球最重要的当代艺术盛会，120年来引领艺术潮流。',intl:5,crowd:'拥挤',price:6000,visa:'申根签',airport:'vce'},
 {id:36,name:'卡塞尔文献展',loc:'德国·卡塞尔',lat:51.31,lng:9.48,month:6,cat:'art',desc:'五年一次的当代艺术界学术标杆。',intl:3,crowd:'中等',price:5500,visa:'申根签',airport:'fra'},
 {id:37,name:'明斯特雕塑展',loc:'德国·明斯特',lat:51.96,lng:7.63,month:6,cat:'art',desc:'十年一次的公共雕塑展，全城变成露天美术馆。',intl:2,crowd:'较少',price:0,visa:'申根签',airport:'dus'},
-{id:38,name:'科钦双年展',loc:'印度·科钦',lat:9.93,lng:76.27,month:11,cat:'art',desc:'南亚最大当代艺术展，古老仓库教堂宫殿中东西方艺术碰撞。',intl:3,crowd:'较少',price:3500,visa:'电子签',airport:'cok'},
 {id:58,name:'爱丁堡边缘艺术节',loc:'英国·爱丁堡',lat:55.95,lng:-3.19,month:8,cat:'art',desc:'全球最大的表演艺术节，3000+场演出。',intl:5,crowd:'极拥挤',price:6500,visa:'免签',airport:'edi'},
 {id:130,name:'阿维尼翁戏剧节',loc:'法国·阿维尼翁',lat:43.95,lng:4.81,month:7,cat:'art',desc:'全球最大的戏剧节之一，百年教皇宫内外数百部戏同时上演。',intl:5,crowd:'极拥挤',price:5500,visa:'申根签',airport:'mrs'},
 {id:131,name:'悉尼灯光节',loc:'澳大利亚·悉尼',lat:-33.87,lng:151.21,month:5,cat:'art',desc:'悉尼歌剧院和海港大桥在3D光影映射下焕发奇幻色彩。',intl:4,crowd:'拥挤',price:7000,visa:'免签',airport:'syd'},
-{id:132,name:'圣保罗双年展',loc:'巴西·圣保罗',lat:-23.55,lng:-46.63,month:9,cat:'art',desc:'南半球最重要的当代艺术展，自1951年起。',intl:3,crowd:'中等',price:0,visa:'免签90天',airport:'gru'},
 {id:133,name:'约翰内斯堡艺博会',loc:'南非·约翰内斯堡',lat:-26.20,lng:28.05,month:9,cat:'art',desc:'非洲最大的当代艺术博览会。',intl:2,crowd:'较少',price:0,visa:'免签',airport:'jnb'},
 {id:134,name:'横滨三年展',loc:'日本·横滨',lat:35.44,lng:139.64,month:8,cat:'art',desc:'日本最重要的国际当代艺术展之一。',intl:3,crowd:'中等',price:4000,visa:'单次签',airport:'tyo'},
-{id:135,name:'利物浦双年展',loc:'英国·利物浦',lat:53.41,lng:-2.99,month:5,cat:'art',desc:'英国最大的当代艺术双年展。',intl:2,crowd:'较少',price:0,visa:'免签',airport:'lpl'},
-{id:136,name:'光州双年展',loc:'韩国·光州',lat:35.16,lng:126.92,month:9,cat:'art',desc:'亚洲最重要的当代艺术双年展之一。',intl:3,crowd:'中等',price:3500,visa:'免签',airport:'icn'},
-{id:138,name:'上海双年展',loc:'中国·上海',lat:31.23,lng:121.47,month:11,cat:'art',desc:'中国最具影响力的国际当代艺术双年展。',intl:3,crowd:'中等',price:300,visa:'国内',airport:'sha'},
-{id:140,name:'台北双年展',loc:'中国·台北',lat:25.03,lng:121.57,month:11,cat:'art',desc:'台湾最重要的国际当代艺术展。',intl:2,crowd:'较少',price:2500,visa:'入台证',airport:'tpe'},
-{id:141,name:'釜山双年展',loc:'韩国·釜山',lat:35.16,lng:129.04,month:9,cat:'art',desc:'韩国重要的国际当代艺术展。',intl:2,crowd:'较少',price:0,visa:'免签',airport:'pus'},
-{id:517,name:'沙迦双年展',loc:'阿联酋·沙迦',lat:25.69,lng:55.42,month:3,cat:'art',desc:'中东最重要的当代艺术展。',intl:2,crowd:'较少',price:4500,visa:'免签',airport:'shj'},
-{id:518,name:'里昂双年展',loc:'法国·里昂',lat:45.76,lng:4.84,month:9,cat:'art',desc:'法国重要的当代艺术双年展。',intl:3,crowd:'中等',price:5500,visa:'申根签',airport:'lys'},
 {id:519,name:'新西兰艺术节',loc:'新西兰·惠灵顿',lat:-41.29,lng:174.78,month:2,cat:'art',desc:'新西兰最大的多元艺术节，涵盖戏剧、舞蹈、音乐和视觉艺术。',intl:2,crowd:'较少',price:7000,visa:'免签',airport:'wlg'},
-{id:520,name:'伊斯坦布尔双年展',loc:'土耳其·伊斯坦布尔',lat:41.01,lng:28.98,month:9,cat:'art',desc:'连接欧亚的当代艺术盛事，在奥斯曼建筑中呈现前沿艺术。',intl:3,crowd:'中等',price:4000,visa:'电子签',airport:'ist'},
 
 // ═══════ 另类 alt ═══════
 {id:39,name:'火人节',loc:'美国·黑岩沙漠',lat:40.76,lng:-119.21,month:8,cat:'alt',desc:'全球最大的另类文化实验，8万人建起只存在一周的城市。',intl:5,crowd:'极拥挤',price:0,visa:'B1/B2签证',airport:'rno'},
@@ -320,7 +333,6 @@ const DATA=[
 {id:155,name:'英国哑剧赛跑',loc:'英国·伊尔克利',lat:53.93,lng:-1.83,month:9,cat:'alt',desc:'穿紧身衣、头戴灭火器头盔，背着笨重装备在荒原上跑步。',intl:1,crowd:'较少',price:0,visa:'免签',airport:'lba'},
 {id:157,name:'苏格兰泥地游泳赛',loc:'英国·斯特灵',lat:56.12,lng:-3.94,month:8,cat:'alt',desc:'在沼泽泥浆中游泳竞速。',intl:1,crowd:'较少',price:0,visa:'免签',airport:'edi'},
 {id:158,name:'爱尔兰山羊之王加冕',loc:'爱尔兰·基拉尼',lat:52.06,lng:-9.50,month:8,cat:'alt',desc:'为一只野山羊加冕为"国王"。',intl:1,crowd:'较少',price:0,visa:'免签',airport:'ork'},
-{id:159,name:'俄罗斯冬泳节',loc:'俄罗斯·莫斯科',lat:55.76,lng:37.62,month:1,cat:'alt',desc:'零下30度跳入冰水，战斗民族的硬核新年传统。',intl:2,crowd:'较少',price:0,visa:'签证',airport:'svo'},
 {id:160,name:'佛罗伦萨无规则赛',loc:'意大利·佛罗伦萨',lat:43.77,lng:11.25,month:6,cat:'alt',desc:'融合足球、橄榄球和摔跤的古佛罗伦萨运动。',intl:3,crowd:'拥挤',price:5500,visa:'申根签',airport:'flr'},
 {id:161,name:'鸵鸟赛跑节',loc:'南非·奥茨胡恩',lat:-33.64,lng:22.15,month:4,cat:'alt',desc:'南非鸵鸟之都，骑鸵鸟比赛和鸵鸟蛋烹饪大赛。',intl:2,crowd:'较少',price:0,visa:'免签',airport:'cpt'},
 {id:162,name:'布达佩斯泥地节',loc:'匈牙利·维拉尼',lat:45.73,lng:18.42,month:7,cat:'alt',desc:'东欧最大的泥地音乐节，在露天泥浆温泉中边泡澡边听音乐。',intl:2,crowd:'中等',price:0,visa:'免签',airport:'bud'},
@@ -355,22 +367,22 @@ const DATA=[
 {id:529,name:'巴厘岛神庙庆典',loc:'印尼·巴厘岛',lat:-8.41,lng:115.19,month:3,cat:'religion',desc:'全岛各村同时举行Odalan神庙周年庆典，舞蹈和祭祀。',intl:3,crowd:'中等',price:3500,visa:'落地签',airport:'dps'},
 
 // ═══════ Pride gender ═══════
-{id:600,name:'旧金山Pride',loc:'美国·旧金山',lat:37.77,lng:-122.42,month:6,cat:'gender',desc:'全球最早的Pride游行之一，卡斯特罗街彩虹飘扬，百万人参加。',intl:5,crowd:'拥挤',price:7000,visa:'B1/B2签证',airport:'sfo'},
-{id:601,name:'世界裸体骑行',loc:'英国·伦敦',lat:51.51,lng:-0.12,month:6,cat:'gender',desc:'全球数十城市同步举行，骑车者裸体或半裸骑行，抗议石油依赖和身体自由。',intl:4,crowd:'中等',price:6500,visa:'免签',airport:'lhr'},
+{id:600,name:'旧金山Pride',loc:'美国·旧金山',lat:37.77,lng:-122.42,month:6,cat:'gender',desc:'全球最早的Pride游行之一，卡斯特罗街彩虹飘扬，百万人参加。',intl:5,crowd:'拥挤',price:7000,visa:'B1/B2签证',airport:'sfo',img:'https://picsum.photos/id/1043/600/400'},
+{id:601,name:'世界裸体骑行',loc:'英国·伦敦',lat:51.51,lng:-0.12,month:6,cat:'gender',desc:'全球数十城市同步举行，骑车者裸体或半裸骑行，抗议石油依赖和身体自由。',intl:4,crowd:'中等',price:6500,visa:'免签',airport:'lhr',img:'https://picsum.photos/id/1044/600/400'},
 {id:602,name:'旧金山爱的盛夏裸体游行',loc:'美国·旧金山',lat:37.77,lng:-122.42,month:7,cat:'gender',desc:'全球最大的裸体游行活动之一，庆祝身体自由和性积极文化。',intl:3,crowd:'中等',price:7000,visa:'B1/B2签证',airport:'sfo'},
 {id:603,name:'柏林克里斯托弗街日',loc:'德国·柏林',lat:52.50,lng:13.40,month:7,cat:'gender',desc:'欧洲最大的Pride游行之一，百万人参加，音乐、舞蹈和彩虹彩车。',intl:5,crowd:'拥挤',price:5500,visa:'申根签',airport:'ber'},
-{id:604,name:'圣保罗Pride',loc:'巴西·圣保罗',lat:-23.55,lng:-46.63,month:6,cat:'gender',desc:'全球最大的Pride游行，超过300万人走上保利斯塔大道，吉尼斯世界纪录。',intl:5,crowd:'极拥挤',price:8000,visa:'免签90天',airport:'gru'},
+{id:604,name:'圣保罗Pride',loc:'巴西·圣保罗',lat:-23.55,lng:-46.63,month:6,cat:'gender',desc:'全球最大的Pride游行，超过300万人走上保利斯塔大道，吉尼斯世界纪录。',intl:5,crowd:'极拥挤',price:8000,visa:'免签90天',airport:'gru',img:'https://picsum.photos/id/1047/600/400'},
 {id:605,name:'马德里Orgullo',loc:'西班牙·马德里',lat:40.42,lng:-3.70,month:7,cat:'gender',desc:'欧洲最大的LGBTQIA+庆典之一，在格兰维亚大街举行盛大游行。',intl:5,crowd:'拥挤',price:5500,visa:'申根签',airport:'mad'},
 {id:606,name:'台北Pride',loc:'中国·台北',lat:25.03,lng:121.57,month:10,cat:'gender',desc:'亚洲最大的Pride游行，超过10万人参加，台北101旁彩虹旗飘扬。',intl:4,crowd:'拥挤',price:2500,visa:'入台证',airport:'tpe'},
 {id:607,name:'阿姆斯特丹Pride',loc:'荷兰·阿姆斯特丹',lat:52.37,lng:4.90,month:8,cat:'gender',desc:'运河上装饰华丽的船队巡游是最大亮点，全球唯一水上Pride游行。',intl:4,crowd:'拥挤',price:6000,visa:'申根签',airport:'ams'},
 {id:608,name:'波特兰自行车裸骑',loc:'美国·波特兰',lat:45.52,lng:-122.68,month:6,cat:'gender',desc:'世界裸体骑行的重要一站，参与者穿三点式或全裸骑行穿越城市。',intl:3,crowd:'中等',price:7000,visa:'B1/B2签证',airport:'pdx'},
-{id:609,name:'纽约Pride',loc:'美国·纽约',lat:40.74,lng:-73.99,month:6,cat:'gender',desc:'石墙暴动发生地，现代LGBTQIA+运动发源地。曼哈顿街头盛大游行。',intl:5,crowd:'拥挤',price:7500,visa:'B1/B2签证',airport:'jfk'},
+{id:609,name:'纽约Pride',loc:'美国·纽约',lat:40.74,lng:-73.99,month:6,cat:'gender',desc:'石墙暴动发生地，现代LGBTQIA+运动发源地。曼哈顿街头盛大游行。',intl:5,crowd:'拥挤',price:7500,visa:'B1/B2签证',airport:'jfk',img:'https://picsum.photos/id/1048/600/400'},
 {id:610,name:'伦敦Pride',loc:'英国·伦敦',lat:51.51,lng:-0.12,month:7,cat:'gender',desc:'英国最大的Pride庆典，特拉法加广场音乐节和皮卡迪利大街游行。',intl:4,crowd:'拥挤',price:6500,visa:'免签',airport:'lhr'},
-{id:611,name:'巴黎Pride',loc:'法国·巴黎',lat:48.86,lng:2.35,month:6,cat:'gender',desc:'从巴士底到共和国广场的大型游行，法国LGBTQIA+运动的高光时刻。',intl:4,crowd:'拥挤',price:6000,visa:'申根签',airport:'cdg'},
+{id:611,name:'巴黎Pride',loc:'法国·巴黎',lat:48.86,lng:2.35,month:6,cat:'gender',desc:'从巴士底到共和国广场的大型游行，法国LGBTQIA+运动的高光时刻。',intl:4,crowd:'拥挤',price:6000,visa:'申根签',airport:'cdg',img:'https://picsum.photos/id/1050/600/400'},
 {id:612,name:'悉尼Mardi Gras',loc:'澳大利亚·悉尼',lat:-33.87,lng:151.21,month:3,cat:'gender',desc:'南半球最大的LGBTQIA+庆典，牛津街巡游和邦迪海滩派对。',intl:5,crowd:'拥挤',price:7000,visa:'免签',airport:'syd'},
 {id:613,name:'蒙特利尔Pride',loc:'加拿大·蒙特利尔',lat:45.50,lng:-73.57,month:8,cat:'gender',desc:'北美最大的法语区Pride活动，在蒙特利尔旧城举办盛大街头派对。',intl:4,crowd:'拥挤',price:6500,visa:'eTA',airport:'yul'},
 {id:614,name:'泰国Pride',loc:'泰国·曼谷',lat:13.76,lng:100.50,month:6,cat:'gender',desc:'泰国LGBTQIA+社区走上街头，展示泰国多元性别文化的包容与热情。',intl:3,crowd:'拥挤',price:2200,visa:'落地签',airport:'bkk'},
-{id:615,name:'墨西哥Pride',loc:'墨西哥·墨西哥城',lat:19.43,lng:-99.13,month:6,cat:'gender',desc:'拉丁美洲最大的Pride之一，改革大道上彩虹旗和彩车绵延数公里。',intl:4,crowd:'拥挤',price:5500,visa:'免签',airport:'mex'},
+{id:615,name:'墨西哥Pride',loc:'墨西哥·墨西哥城',lat:19.43,lng:-99.13,month:6,cat:'gender',desc:'拉丁美洲最大的Pride之一，改革大道上彩虹旗和彩车绵延数公里。',intl:4,crowd:'拥挤',price:5500,visa:'免签',airport:'mex',img:'https://picsum.photos/id/1052/600/400'},
 {id:616,name:'柏林色情电影节',loc:'德国·柏林',lat:52.50,lng:13.40,month:10,cat:'gender',desc:'全球最知名的性积极文化电影节，探讨性、身份和身体权利。',intl:2,crowd:'中等',price:5000,visa:'申根签',airport:'ber'},
 {id:617,name:'日本虹色游行',loc:'日本·东京',lat:35.66,lng:139.70,month:5,cat:'gender',desc:'日本最大的Pride游行，涩谷区彩虹旗飘扬，展示日本LGBTQIA+的进步。',intl:3,crowd:'拥挤',price:3500,visa:'单次签',airport:'tyo'},
 {id:618,name:'奥斯陆Pride',loc:'挪威·奥斯陆',lat:59.91,lng:10.75,month:6,cat:'gender',desc:'北欧最大的Pride活动，奥斯陆峡湾旁的彩虹派对。',intl:3,crowd:'中等',price:7000,visa:'申根签',airport:'osl'},
@@ -389,7 +401,7 @@ let deferredPrompt=null;
 
 // ==================== INIT ====================
 window.addEventListener('DOMContentLoaded',function(){
-  initMap();doSwitch('map');updateBadge();registerSW();
+  initMap();doSwitch('calendar');updateBadge();registerSW();
   window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;document.getElementById('installBtn').style.display='inline-block';setTimeout(function(){document.getElementById('installBanner').classList.add('show')},3000)});
 });
 
@@ -404,9 +416,12 @@ function doSwitch(tab){
   for(var i=0;i<allTabs.length;i++){
     if(allTabs[i].getAttribute('data-tab')===tab){allTabs[i].classList.add('active')}else{allTabs[i].classList.remove('active')}
   }
-  var sb=document.getElementById('sidebar');
-  sb.classList.add('mobile-show');
-  if(tab==='map'){currentCatFilter=null;renderSidebar()}
+  // show/hide map vs calendar
+  document.querySelector('.map-wrap').style.display=tab==='calendar'?'none':'flex';
+  document.getElementById('calView').style.display=tab==='calendar'?'block':'none';
+  document.getElementById('sidebar').style.display=tab==='calendar'?'none':'';
+  document.getElementById('sidebar').classList.remove('mobile-show');
+  if(tab==='map'){currentCatFilter=null;renderSidebar();setTimeout(function(){if(map)map.invalidateSize()},80)}
   else if(tab==='calendar'){renderCalendar()}
   else if(tab==='wishlist'){renderWishlist()}
   else if(tab.indexOf('cat_')===0){currentCatFilter=tab.substring(4);renderSidebar();updateMarkers()}
@@ -415,7 +430,7 @@ function doSwitch(tab){
 // ==================== MAP ====================
 function initMap(){
   map=L.map('map',{zoomControl:true,attributionControl:false}).setView([25,10],2);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{maxZoom:18}).addTo(map);
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18}).addTo(map);
   for(var i=0;i<DATA.length;i++){
     var f=DATA[i];
     var catInfo=CATS[f.cat];
@@ -498,21 +513,33 @@ function buildCard(f){
 
 // ==================== CALENDAR ====================
 function renderCalendar(){
-  var sb=document.getElementById('sidebar');
-  var html='<div class="sidebar-head"><h3>📅 全年日历</h3></div><div class="cal-grid">';
-  for(var m=0;m<12;m++){
-    var items=[];
-    for(var i=0;i<DATA.length;i++){if(DATA[i].month===m)items.push(DATA[i])}
-    if(items.length===0)continue;
-    html+='<div class="cal-month"><h4>'+MONTHS[m]+' ('+items.length+')</h4>';
-    for(var i=0;i<items.length;i++){
-      var f=items[i],catInfo=CATS[f.cat]||{color:'#666'};
-      html+='<div class="cm-item" onclick="openDetail(DATA_MAP['+f.id+'])"><span class="cm-dot" style="background:'+catInfo.color+'"></span><span>'+f.name+'</span></div>';
-    }
-    html+='</div>';
+  var cv=document.getElementById('calView');
+  var now=new Date();
+  var m=now.getMonth();
+  var y=now.getFullYear();
+  // get this month's events, sort by intl descending
+  var items=[];
+  for(var i=0;i<DATA.length;i++){if(DATA[i].month===m)items.push(DATA[i])}
+  items.sort(function(a,b){return(b.intl||1)-(a.intl||1)});
+  var top=items.slice(0,4);
+  // hero section
+  var html='<div class="hero-section"><div class="hero-overlay"><div class="hero-month">'+EN_MONTHS[m]+' '+y+'</div><div class="hero-sub">This Month\'s Highlights</div><div class="hero-badge">🌍 '+DATA.length+' Events Worldwide</div></div></div>';
+  // highlight cards
+  html+='<div class="hl-wrap"><div class="hl-title">PICK OF THE MONTH</div><div class="hl-grid">';
+  for(var i=0;i<top.length;i++){
+    var f=top[i],catInfo=CATS[f.cat]||{color:'#666',icon:'?'};
+    var stars='';for(var s=0;s<(f.intl||1);s++)stars+='★';for(var s=stars.length;s<5;s++)stars+='☆';
+    var c=catInfo.color||'#666';
+    var bgStyle='background:'+c;
+    html+='<div class="hl-card" style="'+bgStyle+'" onclick="doSwitch(\'map\');setTimeout(function(){openDetail(DATA_MAP['+f.id+'])},300)"><div class="hl-overlay"></div><div class="hl-body"><div class="hl-tag" style="background:'+catInfo.color+'">'+catInfo.icon+' '+catInfo.label+'</div><div class="hl-name">'+f.name+'</div><div class="hl-loc">📍 '+f.loc+'</div><span class="hl-intl">⭐ '+stars+'</span></div></div>';
   }
   html+='</div>';
-  sb.innerHTML=html;
+  if(items.length>4){
+    html+='<button class="view-all" onclick="doSwitch(\'map\')">View All '+items.length+' Events →</button>';
+  }
+  html+='</div>';
+  cv.scrollTop=0;
+  cv.innerHTML=html;
 }
 
 // ==================== WISHLIST ====================
