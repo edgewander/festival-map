@@ -197,6 +197,14 @@ body{display:flex;flex-direction:column}
 .atlas-world-note{font-size:11px;color:#f5f2e7;background:#26332fe8;border-radius:5px;padding:5px 8px;max-width:180px;line-height:1.35}
 .atlas-world-note:empty{display:none}
 @media(max-width:768px){#listToggle{right:80px}}
+
+/* Keep map controls inside their own stacking context and keep close available
+   even after scrolling to the bottom of a small-screen detail sheet. */
+.map-wrap{isolation:isolate}
+.detail{isolation:isolate}
+.detail-close{position:sticky;top:8px;right:auto;float:right;margin:8px 9px 0 0;z-index:20}
+.detail-inner{clear:none}
+@media(min-width:769px){.detail{z-index:2}}
 </style>
 </head>
 <body>
@@ -657,7 +665,7 @@ function openDetail(f){
   var googleUrl='https://www.google.com/travel/flights?q=flights+from+PEK+to+'+encodeURIComponent(dest);
   var skyUrl='https://www.skyscanner.net/transport/flights/peky/'+ap+'/';
   document.getElementById('detailContent').innerHTML='<div class="d-cat" style="background:'+catInfo.color+';color:#000">'+catInfo.icon+' '+catInfo.label+'</div><div class="d-name">'+f.name+'</div><div class="d-loc">📍 '+f.loc+'</div><div class="d-section"><h4>简介</h4><p>'+f.desc+'</p></div>'+dateSection(f)+'<div class="d-section"><h4>其他信息（原始参考）</h4><div class="d-tags"><span class="d-tag">📅 '+monthLabel(f)+'</span><span class="d-tag">👥 '+f.crowd+'</span><span class="d-tag">🌍 国际热度 <span class="d-stars">'+stars+'</span></span><span class="d-tag">出入境条件请查官方使领馆</span></div></div><div class="d-section"><h4>机票比价（北京出发示例）</h4><div class="flight-btns"><a href="'+googleUrl+'" target="_blank" class="flight-btn gf">🌐 Google Flights</a><a href="'+skyUrl+'" target="_blank" class="flight-btn sc">🔮 Skyscanner</a></div></div><div style="margin-top:16px;text-align:center"><button onclick="toggleFav('+f.id+')" style="font-size:24px;transition:.2s;'+(isFav?'color:var(--pink)':'opacity:.4')+'">'+(isFav?'♥ 已收藏':'♡ 加入心愿单')+'</button></div>';
-  showMobileList(false);d.classList.add('show');if(map)map.invalidateSize();flyTo(f);
+  showMobileList(false);d.classList.add('show');d.scrollTop=0;if(map)map.invalidateSize();flyTo(f);
 }
 function closeDetail(){document.getElementById('detail').classList.remove('show')}
 
