@@ -38,6 +38,8 @@ with sync_playwright() as pw:
         assert page.locator("#month-planner").get_by_text("TENGER 世界萨满大会",exact=True).is_visible()
         page.locator(".calendar-feature").filter(has_text="TENGER 世界萨满大会").first.click()
         page.locator("#detail.show").wait_for()
+        assert page.locator(".leaflet-atlas-world-pane path").count()>100
+        page.wait_for_function("document.querySelector('.atlas-world-note').textContent.includes('暂不可用')",timeout=12000)
         assert "2027 日程待公布" in page.locator(".date-section").inner_text()
         assert "2026 年活动为 6 月 12–15 日" in page.locator(".date-section").inner_text()
         assert page.locator(".date-section a").get_attribute("href") == "https://worldshamanfestival.com/en/"
