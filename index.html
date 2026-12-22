@@ -11,6 +11,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='35' fill='none' stroke='%2338bdf8' stroke-width='4'/><circle cx='50' cy='50' r='8' fill='%23f97316'/></svg>">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="atlas-world.js"></script>
 <title>游荡者日历 Wander Calendar</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -187,6 +188,15 @@ body{display:flex;flex-direction:column}
 }
 @media(max-width:360px){.header .logo small{display:none}.header{gap:4px}.wishlist-btn{font-size:11px}.wander-home{padding:12px}}
 
+
+.wander-plan{display:inline-flex;margin-top:18px;background:#e2c68d;color:#193329;padding:12px 16px;border-radius:6px;min-height:44px;font-weight:650;font-size:14px;text-decoration:none}
+#map.leaflet-container{background:#242d2e!important}
+.atlas-world-label{color:#e1dbcc;font-size:12px;font-weight:650;letter-spacing:1px;text-align:center;white-space:nowrap;pointer-events:none;text-shadow:0 1px 3px #142021}
+.atlas-world-control{display:flex;align-items:flex-end;flex-direction:column;gap:6px;max-width:180px}
+.atlas-world-control button{font:inherit;font-weight:650;font-size:13px;border:1px solid #d6d3c9;background:#faf8f1;color:#29332c;padding:9px 12px;border-radius:6px;box-shadow:0 1px 6px #0004;cursor:pointer}
+.atlas-world-note{font-size:11px;color:#f5f2e7;background:#26332fe8;border-radius:5px;padding:5px 8px;max-width:180px;line-height:1.35}
+.atlas-world-note:empty{display:none}
+@media(max-width:768px){#listToggle{right:80px}}
 </style>
 </head>
 <body>
@@ -488,6 +498,7 @@ function installPWA(){if(!deferredPrompt)return;deferredPrompt.prompt();deferred
 function dismissBanner(){document.getElementById('installBanner').classList.remove('show')}
 
 function doSwitch(tab){
+  closeDetail();
   currentTab=tab;
   var allTabs=document.querySelectorAll('.tab');
   for(var i=0;i<allTabs.length;i++){
@@ -509,8 +520,8 @@ function doSwitch(tab){
 function showMobileList(open){const sidebar=document.getElementById('sidebar');sidebar.classList.toggle('mobile-show',open);document.getElementById('listToggle').textContent=open?'关闭列表':'活动列表';document.getElementById('listToggle').setAttribute('aria-expanded',String(open))}
 function toggleMobileList(){showMobileList(!document.getElementById('sidebar').classList.contains('mobile-show'))}
 function initMap(){
-  map=L.map('map',{zoomControl:true,attributionControl:true}).setView([25,10],2);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',referrerPolicy:'strict-origin-when-cross-origin'}).addTo(map);
+  map=L.map('map',{zoomControl:true,attributionControl:true,minZoom:0,zoomSnap:.25,maxZoom:18,maxBounds:[[-85,-180],[85,180]],maxBoundsViscosity:.7}).setView([25,10],1.5);
+  initAtlasBasemap(map);
   for(var i=0;i<DATA.length;i++){
     var f=DATA[i];
     var catInfo=CATS[f.cat];
@@ -600,7 +611,7 @@ function renderCalendar(){
   var cv=document.getElementById('calView');
   var m=currentMonth;
   var items=DATA.filter(f=>monthsFor(f).includes(m+1)).sort((a,b)=>Number(!!DATE_REVIEW[b.id])-Number(!!DATE_REVIEW[a.id])||(b.intl||1)-(a.intl||1));
-  var html='<div class="wander-home"><header class="wander-intro"><p class="wander-kicker">游荡者日历 / WANDER CALENDAR</p><h1>为一个节日，<br>去一个远方。</h1><p>从世界各地的民间庆典、宗教仪式与文化活动，找到下一段旅行的理由。</p></header>';
+  var html='<div class="wander-home"><header class="wander-intro"><p class="wander-kicker">游荡者日历 / WANDER CALENDAR</p><h1>为一个节日，<br>去一个远方。</h1><p>从世界各地的民间庆典、宗教仪式与文化活动，找到下一段旅行的理由。</p><a class="wander-plan" href="#month-planner">按月份规划假期 ↓</a></header>';
   html+='<section class="wander-section"><h2>值得专程去</h2><p class="wander-muted">第一批核验中的活动：历史日期与下一届公告分开记录。</p><div class="calendar-feature-grid">';
   for(const id of [21,1000,46,2,509])html+=calendarCard(DATA_MAP[id]);
   html+='</div></section><section class="wander-section" id="month-planner"><h2>按月份寻找旅行灵感</h2><div class="month-pills" role="group" aria-label="月份">';
