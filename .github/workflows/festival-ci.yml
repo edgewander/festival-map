@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - index.html
+      - atlas-world.js
       - sw.js
       - tests/**
       - .github/workflows/festival-ci.yml
