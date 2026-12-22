@@ -24,12 +24,21 @@ with sync_playwright() as pw:
         page.on("pageerror",lambda e: errors.append(str(e)))
         page.goto(url,wait_until="domcontentloaded")
         page.locator(".wander-home").wait_for()
-        assert page.evaluate("DATA.length") == 185
+        assert page.evaluate("DATA.length") == 187
         assert page.evaluate("DATA.every(f=>monthsFor(f).every(m=>m>=1&&m<=12))")
         assert page.evaluate("monthLabel(DATA_MAP[200])") == "二月"
         assert page.evaluate("monthLabel(DATA_MAP[526])") == "十二月"
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert page.locator(".calendar-feature").count()>=5
+        assert page.locator(".calendar-feature .festival-photo").count()==3
+        page.wait_for_function("Array.from(document.querySelectorAll('.calendar-feature .festival-photo')).every(img=>img.complete&&img.naturalWidth>0)")
+        assert page.evaluate("new Set(DATA.map(f=>f.id)).size===187")
+        assert page.evaluate("eventDate(DATA_MAP[1001])==='2027 年 6 月 24–26 日' && monthsFor(DATA_MAP[1002]).includes(3)")
+        page.locator(".calendar-feature").filter(has_text="康提佛牙节").first.click()
+        page.locator("#detail.show").wait_for()
+        assert page.locator(".festival-photo-detail a").count()==2
+        page.locator(".detail-close").click()
+        page.locator('.tab[data-tab="calendar"]').click()
         if width in (1440,390):page.screenshot(path=str(out/f"calendar-{width}.png"))
         page.get_by_role("button",name="十二月",exact=True).click()
         assert page.locator("#month-planner").get_by_text("纽伦堡圣诞集市",exact=True).is_visible()

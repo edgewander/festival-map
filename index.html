@@ -205,6 +205,7 @@ body{display:flex;flex-direction:column}
 .detail-close{position:sticky;top:8px;right:auto;float:right;margin:8px 9px 0 0;z-index:20}
 .detail-inner{clear:none}
 @media(min-width:769px){.detail{z-index:2}}
+.festival-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:#1f302a;margin-bottom:4px}.photo-credit{font-size:11px;color:#b9c9bd;line-height:1.55}.festival-photo-detail{margin:14px 0}.festival-photo-detail img{width:100%;height:auto;border-radius:8px;display:block}.festival-photo-detail figcaption{font-size:12px;line-height:1.6;color:var(--text2);margin-top:5px}.festival-photo-detail a{color:inherit;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -470,7 +471,11 @@ const DATA=[
  * Source checks: 2026-12-23. Keep the historical edition separate.
  */
 DATA.push({id:1000,name:'凉山彝族火把节',loc:'中国·四川凉山（西昌及各县市）',lat:27.90,lng:102.27,month:7,cat:'culture',desc:'彝族的传统火把节。不同县市的庆祝活动各有特色；当地公休日与具体活动的开幕、火把狂欢等时间并不相同，需要分别确认。',intl:3,crowd:'拥挤',price:0,visa:'',airport:'xic'});
+DATA.push(...[{"id":1001,"name":"索维拉格纳瓦世界音乐节 Gnaoua","loc":"摩洛哥·索维拉","lat":31.51,"lng":-9.77,"month":6,"cat":"music","desc":"在大西洋沿岸的索维拉，格纳瓦传统音乐与全球音乐人展开跨文化交流。可以在滨海城镇的舞台和小型音乐会上欣赏传统节奏与即兴融合。","intl":3,"crowd":"需预订","price":0,"visa":"","airport":"esu"},{"id":1002,"name":"赫雷斯弗拉门戈节 Festival de Jerez","loc":"西班牙·赫雷斯","lat":36.68,"lng":-6.13,"month":2,"cat":"culture","desc":"以弗拉门戈舞蹈为核心的年度节庆，深入安达卢西亚的剧院、酒馆与艺术社群，也可参与课程。2027 年第31届计划推出50场演出。","intl":3,"crowd":"需预订","price":0,"visa":"","airport":"xry"}]);
+const FESTIVAL_PHOTOS={"2":{"file":"yi","alt":"2013 年清迈天灯节人们准备放飞天灯","credit":"Nik Cyclist · 2013","page":"https://commons.wikimedia.org/wiki/File:Yi_Peng_lanterns_in_Chiang_Mai_(11067469754).jpg"},"46":{"file":"kandy","alt":"2006 年康提佛牙节巡游现场","credit":"S B · 2006","page":"https://commons.wikimedia.org/wiki/File:Esala_Perahera_(Procession)_2006,_Kandy,_Sri_Lanka.jpg"},"509":{"file":"loi","alt":"2010 年清迈水灯节人们将水灯放入河中","credit":"John Shedrick · 2010","page":"https://commons.wikimedia.org/wiki/File:Loi_Krathong_2010_John_Shedrick.jpg"}};
 const DATE_REVIEW={
+  1001:{months:[6],status:'2027 日期已公布',when:'2027 年 6 月 24–26 日',source:'主办方 Gnaoua and World Music Festival',url:'https://www.festival-gnaoua.net/en/home/',note:'主办方已公布第28届日期。具体演出与票种请核对官网。地图为城市位置。'},
+  1002:{months:[2,3],status:'2027 日期已公布',when:'2027 年 2 月 19 日–3 月 6 日',source:'赫雷斯市政府与节庆主办方',url:'https://www.festivaldejerez.es/',note:'第31届节目已公布；课程与演出需分别查询。地图为城市位置。'},
   21:{name:'TENGER 世界萨满大会',months:[6],desc:'蒙古乌兰巴托的跨国萨满文化节，结合自然崇拜、火祭、传统体育与学术交流。2026 年活动在 Chinggis Khuree 旅游营地举行。',status:'2027 日程待公布',when:'参考 6 月；2026 年活动为 6 月 12–15 日',source:'主办方 TENGER World Shaman Festival',url:'https://worldshamanfestival.com/en/',note:'下一届时间和观众报名细节以主办方为准。'},
   46:{name:'康提佛牙节 Esala Perahera',months:[7,8],desc:'康提佛牙寺的年度庆典，仪仗、鼓乐、舞蹈与宗教游行吸引众多朝圣者。',status:'2027 日程待公布',when:'参考 7–8 月；2026 年公开巡游为 8 月 18–28 日',source:'斯里兰卡佛牙寺官方日程',url:'https://sridaladamaligawa.lk/kandy-esala-perahera/',note:'每届日程并不固定，不要直接照搬上一年日期。'},
   2:{name:'清迈天灯节 Yi Peng',months:[11],desc:'兰纳传统的天灯庆典，古城寺庙与护城河悬挂灯笼、点亮油灯。升空天灯须遵循当地规定，并非所有地点都允许。',status:'2027 日程待公布',when:'参考 11 月；2026 年清迈活动为 11 月 23–25 日',source:'泰国国家旅游局 2026 公告',url:'https://www.tatnews.org/2026/11/tat-announces-loi-krathong-2026-celebrations-in-ayutthaya-and-five-provinces/',note:'公共活动与私人收费放灯活动应分开确认。'},
@@ -612,16 +617,17 @@ function buildCard(f){
 // ==================== CALENDAR ====================
 function pickMonth(m){currentMonth=m;renderCalendar()}
 function openFestival(id){doSwitch('map');setTimeout(()=>openDetail(DATA_MAP[id]),150)}
-function calendarCard(f){
-  return '<button class="calendar-feature" onclick="openFestival('+f.id+')"><span class="calendar-date">'+eventStatus(f)+'</span><strong>'+f.name+'</strong><span class="calendar-location">'+f.loc+'</span><span class="calendar-when">'+eventDate(f)+'</span></button>';
+function photoMarkup(f,detail=false){const p=FESTIVAL_PHOTOS[f.id];if(!p)return '';const image='<img class="festival-photo" src="photos/'+p.file+'.webp" width="700" height="467" alt="'+p.alt+'" decoding="async" loading="lazy">';return detail?'<figure class="festival-photo-detail">'+image+'<figcaption>'+p.alt+' · <a href="'+p.page+'" target="_blank" rel="noopener noreferrer">'+p.credit+' / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a> · WebP 缩放，页面裁切展示</figcaption></figure>':image+'<span class="photo-credit">'+p.credit+' · CC BY 2.0（详情含来源）</span>'}
+function calendarCard(f,featured=false){
+  return '<button class="calendar-feature" onclick="openFestival('+f.id+')">'+(featured?photoMarkup(f):'')+'<span class="calendar-date">'+eventStatus(f)+'</span><strong>'+f.name+'</strong><span class="calendar-location">'+f.loc+'</span><span class="calendar-when">'+eventDate(f)+'</span></button>';
 }
 function renderCalendar(){
   var cv=document.getElementById('calView');
   var m=currentMonth;
   var items=DATA.filter(f=>monthsFor(f).includes(m+1)).sort((a,b)=>Number(!!DATE_REVIEW[b.id])-Number(!!DATE_REVIEW[a.id])||(b.intl||1)-(a.intl||1));
   var html='<div class="wander-home"><header class="wander-intro"><p class="wander-kicker">游荡者日历 / WANDER CALENDAR</p><h1>为一个节日，<br>去一个远方。</h1><p>从世界各地的民间庆典、宗教仪式与文化活动，找到下一段旅行的理由。</p><a class="wander-plan" href="#month-planner">按月份规划假期 ↓</a></header>';
-  html+='<section class="wander-section"><h2>值得专程去</h2><p class="wander-muted">第一批核验中的活动：历史日期与下一届公告分开记录。</p><div class="calendar-feature-grid">';
-  for(const id of [21,1000,46,2,509])html+=calendarCard(DATA_MAP[id]);
+  html+='<section class="wander-section"><h2>值得专程去</h2><p class="wander-muted">真实往届摄影与已核验的日期，帮助你找到下一次旅行的理由。</p><div class="calendar-feature-grid">';
+  for(const id of [46,2,509,21,1000,1001,1002])html+=calendarCard(DATA_MAP[id],true);
   html+='</div></section><section class="wander-section" id="month-planner"><h2>按月份寻找旅行灵感</h2><div class="month-pills" role="group" aria-label="月份">';
   for(var i=0;i<12;i++)html+='<button onclick="pickMonth('+i+')" aria-pressed="'+(i===m)+'" class="'+(i===m?'active':'')+'">'+MONTHS[i]+'</button>';
   html+='</div><h3>'+MONTHS[m]+' · '+items.length+' 个活动线索</h3><p class="wander-muted">月份仅供初步规划；具体日期和来源见详情。</p><div class="calendar-feature-grid">';
@@ -664,7 +670,7 @@ function openDetail(f){
   var ap=f.airport||'anywhere';
   var googleUrl='https://www.google.com/travel/flights?q=flights+from+PEK+to+'+encodeURIComponent(dest);
   var skyUrl='https://www.skyscanner.net/transport/flights/peky/'+ap+'/';
-  document.getElementById('detailContent').innerHTML='<div class="d-cat" style="background:'+catInfo.color+';color:#000">'+catInfo.icon+' '+catInfo.label+'</div><div class="d-name">'+f.name+'</div><div class="d-loc">📍 '+f.loc+'</div><div class="d-section"><h4>简介</h4><p>'+f.desc+'</p></div>'+dateSection(f)+'<div class="d-section"><h4>其他信息（原始参考）</h4><div class="d-tags"><span class="d-tag">📅 '+monthLabel(f)+'</span><span class="d-tag">👥 '+f.crowd+'</span><span class="d-tag">🌍 国际热度 <span class="d-stars">'+stars+'</span></span><span class="d-tag">出入境条件请查官方使领馆</span></div></div><div class="d-section"><h4>机票比价（北京出发示例）</h4><div class="flight-btns"><a href="'+googleUrl+'" target="_blank" class="flight-btn gf">🌐 Google Flights</a><a href="'+skyUrl+'" target="_blank" class="flight-btn sc">🔮 Skyscanner</a></div></div><div style="margin-top:16px;text-align:center"><button onclick="toggleFav('+f.id+')" style="font-size:24px;transition:.2s;'+(isFav?'color:var(--pink)':'opacity:.4')+'">'+(isFav?'♥ 已收藏':'♡ 加入心愿单')+'</button></div>';
+  document.getElementById('detailContent').innerHTML='<div class="d-cat" style="background:'+catInfo.color+';color:#000">'+catInfo.icon+' '+catInfo.label+'</div><div class="d-name">'+f.name+'</div><div class="d-loc">📍 '+f.loc+'</div>'+photoMarkup(f,true)+'<div class="d-section"><h4>简介</h4><p>'+f.desc+'</p></div>'+dateSection(f)+'<div class="d-section"><h4>其他信息（原始参考）</h4><div class="d-tags"><span class="d-tag">📅 '+monthLabel(f)+'</span><span class="d-tag">👥 '+f.crowd+'</span><span class="d-tag">🌍 国际热度 <span class="d-stars">'+stars+'</span></span><span class="d-tag">出入境条件请查官方使领馆</span></div></div><div class="d-section"><h4>机票比价（北京出发示例）</h4><div class="flight-btns"><a href="'+googleUrl+'" target="_blank" class="flight-btn gf">🌐 Google Flights</a><a href="'+skyUrl+'" target="_blank" class="flight-btn sc">🔮 Skyscanner</a></div></div><div style="margin-top:16px;text-align:center"><button onclick="toggleFav('+f.id+')" style="font-size:24px;transition:.2s;'+(isFav?'color:var(--pink)':'opacity:.4')+'">'+(isFav?'♥ 已收藏':'♡ 加入心愿单')+'</button></div>';
   showMobileList(false);d.classList.add('show');d.scrollTop=0;if(map)map.invalidateSize();flyTo(f);
 }
 function closeDetail(){document.getElementById('detail').classList.remove('show')}
