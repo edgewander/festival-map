@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0f172a">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -132,6 +132,61 @@ button{cursor:pointer;border:none;background:none;color:inherit;font:inherit}
 .view-all:active{transform:scale(.98)}
 @media(max-width:768px){.hero-section{min-height:240px}.hero-month{font-size:32px;letter-spacing:4px}.hl-grid{grid-template-columns:1fr;gap:10px}}
 @media(max-width:480px){.hero-section{min-height:200px}.hero-month{font-size:26px;letter-spacing:3px}.hero-overlay{padding:20px 16px}.hl-wrap{padding:16px 12px 32px}}
+
+/* Mobile discovery and date confidence */
+:root{--bg:#14221d;--bg2:#1d3028;--bg3:#365347;--text:#f2ecdc;--text2:#c3d0c6;--text3:#a5b7aa;--accent:#e0c58f}
+html,body{height:100%;height:100dvh}
+body{display:flex;flex-direction:column}
+.header,.tabs{flex-shrink:0}
+.main{flex:1;min-height:0;height:auto;position:relative}
+.detail{position:relative}
+#listToggle{display:none}
+.wander-home{max-width:1040px;margin:auto;padding:28px 24px 60px}
+.wander-intro{background:#193329;padding:40px 32px;border-radius:20px 20px 4px 4px;border:1px solid #395448}
+.wander-kicker{font-size:12px;letter-spacing:1.6px;color:#d9bd87;margin-bottom:12px}
+.wander-intro h1{font-size:clamp(34px,6vw,58px);letter-spacing:.015em;font-family:Georgia,'Songti SC',serif;color:#f5efd9;line-height:1.15}
+.wander-intro>p:last-child{font-size:16px;line-height:1.7;color:#e3ddcf;margin-top:16px;max-width:510px}
+.wander-section{margin-top:30px}
+.wander-section h2{font-size:24px;color:#f5efd9;margin-bottom:8px;font-family:Georgia,'Songti SC',serif}
+.wander-section h3{margin:18px 0 4px;font-size:17px}
+.wander-muted{color:#b4c2b9;line-height:1.6;font-size:13px;margin:6px 0 14px}
+.calendar-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.calendar-feature{display:flex;flex-direction:column;align-items:flex-start;text-align:left;background:#1b2b26;border:1px solid #385045;border-radius:10px;padding:17px;color:#f2ecdc;gap:7px;min-width:0;line-height:1.45;overflow-wrap:anywhere}
+.calendar-feature:hover,.calendar-feature:focus-visible{border-color:#d9bd87}
+.calendar-feature strong{font-size:18px;font-weight:650}
+.calendar-date{font-size:12px;color:#e4c992}
+.calendar-location{color:#b8c5bb;font-size:13px}
+.calendar-when{font-size:13px;color:#e3ddcf}
+.month-pills{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.month-pills button{padding:9px 13px;border:1px solid #3c554b;border-radius:6px;background:#1b2b26;color:#e9e3d6;min-height:42px}
+.month-pills button.active{background:#e2c68d;color:#193329;border-color:#e2c68d;font-weight:700}
+.date-section{background:#1b2b26;padding:13px;border:1px solid #385045;border-radius:8px}
+.date-section p{margin:5px 0 9px}
+.date-status{color:#e4c992;font-weight:700}
+.date-section .source{color:#e4c992;display:inline-block;font-size:13px;line-height:1.5}
+.checked-date{color:#b4c2b9;font-size:11px!important}
+@media(max-width:768px){
+ .main{flex-direction:column;min-height:0;height:auto}
+ .map-wrap{min-height:0;width:100%}
+ #listToggle{display:block;position:absolute;top:12px;right:12px;background:#f2ecdc;color:#193329;font-weight:650;padding:12px;border-radius:7px;z-index:650}
+ .sidebar.mobile-show{display:block;position:absolute;bottom:0;left:0;right:0;height:64%;z-index:640;box-shadow:0 -4px 20px #0009;border-radius:16px 16px 0 0}
+ .detail{position:fixed;max-height:76dvh;padding-bottom:env(safe-area-inset-bottom);z-index:700}
+ .detail-close{width:44px;height:44px}
+ .detail-inner{padding:24px 18px}
+ .detail .d-name{font-size:22px;padding-right:25px}
+ .detail .d-section p{font-size:15px;line-height:1.7}
+ .wander-home{padding:14px 14px 36px}
+ .wander-intro{padding:26px 20px}
+ .wander-intro>p:last-child{font-size:15px}
+ .calendar-feature-grid{grid-template-columns:minmax(0,1fr)}
+ .calendar-feature{padding:16px}
+ .wander-section h2{font-size:22px}
+ .f-card .fav{width:44px;height:44px;top:0;right:4px}
+ .f-card .f-name{padding-right:36px;font-size:16px;display:inline-block}
+ .f-card .f-meta{font-size:13px}
+}
+@media(max-width:360px){.header .logo small{display:none}.header{gap:4px}.wishlist-btn{font-size:11px}.wander-home{padding:12px}}
+
 </style>
 </head>
 <body>
@@ -156,7 +211,7 @@ button{cursor:pointer;border:none;background:none;color:inherit;font:inherit}
   <button class="tab" data-tab="cat_gender" onclick="doSwitch('cat_gender')">🏳️‍🌈 Pride</button>
 </div>
 <div class="main">
-  <div class="map-wrap"><div id="map"></div></div>
+  <div class="map-wrap"><div id="map"></div><button id="listToggle" aria-expanded="false" onclick="toggleMobileList()">活动列表</button></div>
   <div id="calView" style="display:none;overflow-y:auto;flex:1;background:var(--bg)"></div>
   <div class="sidebar" id="sidebar"></div>
   <div class="detail" id="detail">
@@ -391,6 +446,28 @@ const DATA=[
 {id:621,name:'世界内衣骑行',loc:'英国·伦敦',lat:51.51,lng:-0.12,month:8,cat:'gender',desc:'参与者穿内衣骑行穿越城市中心，抗议汽车文化、倡导身体积极和低碳出行。',intl:3,crowd:'中等',price:6500,visa:'免签',airport:'lhr'}
 ];
 
+
+/* Date reliability: original records remain available as seasonal leads.
+ * An announced holiday is not the same as a confirmed event programme.
+ * Source checks: 2026-12-23. Keep the historical edition separate.
+ */
+DATA.push({id:1000,name:'凉山彝族火把节',loc:'中国·四川凉山（西昌及各县市）',lat:27.90,lng:102.27,month:7,cat:'culture',desc:'彝族的传统火把节。不同县市的庆祝活动各有特色；当地公休日与具体活动的开幕、火把狂欢等时间并不相同，需要分别确认。',intl:3,crowd:'拥挤',price:0,visa:'',airport:'xic'});
+const DATE_REVIEW={
+  21:{name:'TENGER 世界萨满大会',months:[6],desc:'蒙古乌兰巴托的跨国萨满文化节，结合自然崇拜、火祭、传统体育与学术交流。2026 年活动在 Chinggis Khuree 旅游营地举行。',status:'2027 日程待公布',when:'参考 6 月；2026 年活动为 6 月 12–15 日',source:'主办方 TENGER World Shaman Festival',url:'https://worldshamanfestival.com/en/',note:'下一届时间和观众报名细节以主办方为准。'},
+  46:{name:'康提佛牙节 Esala Perahera',months:[7,8],desc:'康提佛牙寺的年度庆典，仪仗、鼓乐、舞蹈与宗教游行吸引众多朝圣者。',status:'2027 日程待公布',when:'参考 7–8 月；2026 年公开巡游为 8 月 18–28 日',source:'斯里兰卡佛牙寺官方日程',url:'https://sridaladamaligawa.lk/kandy-esala-perahera/',note:'每届日程并不固定，不要直接照搬上一年日期。'},
+  2:{name:'清迈天灯节 Yi Peng',months:[11],desc:'兰纳传统的天灯庆典，古城寺庙与护城河悬挂灯笼、点亮油灯。升空天灯须遵循当地规定，并非所有地点都允许。',status:'2027 日程待公布',when:'参考 11 月；2026 年清迈活动为 11 月 23–25 日',source:'泰国国家旅游局 2026 公告',url:'https://www.tatnews.org/2026/11/tat-announces-loi-krathong-2026-celebrations-in-ayutthaya-and-five-provinces/',note:'公共活动与私人收费放灯活动应分开确认。'},
+  509:{name:'清迈水灯节 Loi Krathong',months:[11],desc:'以浮放装饰水灯表达对水的感谢与敬意，在清迈常与兰纳天灯节同期举行；沿河与古城的活动各有特色。',status:'2027 日程待公布',when:'参考 11 月；2026 年清迈节庆为 11 月 23–25 日',source:'泰国国家旅游局 2026 公告',url:'https://www.tatnews.org/2026/11/tat-announces-loi-krathong-2026-celebrations-in-ayutthaya-and-five-provinces/',note:'水灯节与天灯节不是完全相同的仪式。具体活动以当地公告为准。'},
+  1000:{months:[7],status:'2027 假期已报道 · 节目待定',when:'2027 年 7 月 24–31 日（民族团结进步节、火把节合并假期）',source:'凉山州政府办公室通知（凤凰网转载）',url:'https://feng.ifeng.com/c/8yh5rs9O4OI',note:'此为放假窗口，并非已确认的各县市庆典起止日期。'},
+  79:{months:[11,12],status:'2027 日期已公布',when:'2027 年 11 月 26 日–12 月 24 日',source:'纽伦堡圣诞集市官网',url:'https://www.christkindlesmarkt.de/en/',note:'出行前再次查验官网的开放时间。'},
+  526:{months:[12],status:'固定纪念日 · 具体活动待定',when:'每年 12 月 12 日',source:'Visit Mexico 官方旅游介绍',url:'https://visitmexico.com/es/actividad/831',note:'朝圣与庆祝活动的具体安排以当地公告为准。'}
+};
+for(const f of DATA){const update=DATE_REVIEW[f.id];if(update){if(update.name)f.name=update.name;if(update.desc)f.desc=update.desc;f.month=update.months[0]}}
+function monthsFor(f){return DATE_REVIEW[f.id]?.months||[f.month]}
+function monthLabel(f){return monthsFor(f).map(m=>MONTHS[m-1]||'月份待核实').join(' / ')}
+function eventDate(f){return DATE_REVIEW[f.id]?.when||('参考 '+monthLabel(f)+' · 具体日期待核实')}
+function eventStatus(f){return DATE_REVIEW[f.id]?.status||'日期待核实'}
+function dateSection(f){const d=DATE_REVIEW[f.id];return '<div class="d-section date-section"><h4>日期与核验</h4><p class="date-status">'+eventStatus(f)+'</p><p>'+eventDate(f)+'</p>'+(d?'<p>'+d.note+'</p><a class="source" href="'+d.url+'" target="_blank" rel="noopener noreferrer">核验来源：'+d.source+' ›</a><p class="checked-date">查阅日期：2026-12-23</p>':'<p>原始条目的月份和介绍尚未逐条复核。若介绍含有 2026 年等往届日期，只能作历史资料参考；请勿据此订票。</p>')+'</div>'}
+
 // ==================== STATE ====================
 var DATA_MAP={};
 for(var _i=0;_i<DATA.length;_i++){DATA_MAP[DATA[_i].id]=DATA[_i]}
@@ -401,7 +478,7 @@ let deferredPrompt=null;
 
 // ==================== INIT ====================
 window.addEventListener('DOMContentLoaded',function(){
-  initMap();doSwitch('calendar');updateBadge();registerSW();
+  if(typeof L!=='undefined')initMap();else document.getElementById('map').textContent='地图暂不可用，仍可使用日历与活动列表。';doSwitch('calendar');updateBadge();registerSW();
   window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;document.getElementById('installBtn').style.display='inline-block';setTimeout(function(){document.getElementById('installBanner').classList.add('show')},3000)});
 });
 
@@ -420,30 +497,34 @@ function doSwitch(tab){
   document.querySelector('.map-wrap').style.display=tab==='calendar'?'none':'flex';
   document.getElementById('calView').style.display=tab==='calendar'?'block':'none';
   document.getElementById('sidebar').style.display=tab==='calendar'?'none':'';
-  document.getElementById('sidebar').classList.remove('mobile-show');
-  if(tab==='map'){currentCatFilter=null;renderSidebar();setTimeout(function(){if(map)map.invalidateSize()},80)}
+  showMobileList(false);
+  if(tab==='map'){currentCatFilter=null;renderSidebar();updateMarkers();setTimeout(function(){if(map)map.invalidateSize()},80)}
   else if(tab==='calendar'){renderCalendar()}
-  else if(tab==='wishlist'){renderWishlist()}
-  else if(tab.indexOf('cat_')===0){currentCatFilter=tab.substring(4);renderSidebar();updateMarkers()}
+  else if(tab==='wishlist'){renderWishlist();showMobileList(true);setTimeout(function(){if(map)map.invalidateSize()},80)}
+  else if(tab.indexOf('cat_')===0){currentCatFilter=tab.substring(4);renderSidebar();updateMarkers();showMobileList(true);setTimeout(function(){if(map)map.invalidateSize()},80)}
+  document.getElementById('listToggle').setAttribute('aria-expanded',document.getElementById('sidebar').classList.contains('mobile-show')?'true':'false');
 }
 
 // ==================== MAP ====================
+function showMobileList(open){const sidebar=document.getElementById('sidebar');sidebar.classList.toggle('mobile-show',open);document.getElementById('listToggle').textContent=open?'关闭列表':'活动列表';document.getElementById('listToggle').setAttribute('aria-expanded',String(open))}
+function toggleMobileList(){showMobileList(!document.getElementById('sidebar').classList.contains('mobile-show'))}
 function initMap(){
-  map=L.map('map',{zoomControl:true,attributionControl:false}).setView([25,10],2);
-  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18}).addTo(map);
+  map=L.map('map',{zoomControl:true,attributionControl:true}).setView([25,10],2);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',referrerPolicy:'strict-origin-when-cross-origin'}).addTo(map);
   for(var i=0;i<DATA.length;i++){
     var f=DATA[i];
     var catInfo=CATS[f.cat];
     var color=catInfo?catInfo.color:'#666';
     var r=Math.max(4,3+(f.intl||1)*1.2);
     var m=L.circleMarker([f.lat,f.lng],{radius:r,fillColor:color,color:'#fff',weight:1,fillOpacity:0.85}).addTo(map);
-    m.bindPopup('<div class="popup-title">'+f.name+'</div><div class="popup-meta">📍 '+f.loc+' · '+MONTHS[f.month]+'</div><div class="popup-cat" style="background:'+color+';color:#000">'+catInfo.icon+' '+catInfo.label+'</div>');
+    m.bindPopup('<div class="popup-title">'+f.name+'</div><div class="popup-meta">📍 '+f.loc+' · '+monthLabel(f)+'</div><div class="popup-cat" style="background:'+color+';color:#000">'+catInfo.icon+' '+catInfo.label+'</div>');
     (function(item,marker){marker.on('click',function(){openDetail(item)})})(f,m);
     markers[f.id]=m;
   }
 }
 
 function updateMarkers(){
+  if(!map)return;
   var cat=currentCatFilter;
   for(var i=0;i<DATA.length;i++){
     var f=DATA[i];
@@ -452,7 +533,7 @@ function updateMarkers(){
   }
 }
 
-function flyTo(f){map.flyTo([f.lat,f.lng],6,{duration:1.2});setTimeout(function(){if(markers[f.id])markers[f.id].openPopup()},1300)}
+function flyTo(f){if(!map)return;map.flyTo([f.lat,f.lng],6,{duration:1.2});setTimeout(function(){if(markers[f.id])markers[f.id].openPopup()},1300)}
 
 // ==================== SIDEBAR ====================
 function renderSidebar(){
@@ -468,9 +549,7 @@ function renderSidebar(){
   var byMonth={};
   for(var m=0;m<12;m++)byMonth[m]=[];
   for(var i=0;i<list.length;i++){
-    var mo=list[i].month;
-    if(typeof mo!=='number'||mo<0||mo>11)mo=0;
-    byMonth[mo].push(list[i]);
+    for (const mo of monthsFor(list[i])) if (Number.isInteger(mo) && mo>=1 && mo<=12) byMonth[mo-1].push(list[i]);
   }
 
   var html='<div class="cat-legend">';
@@ -508,40 +587,30 @@ function buildCard(f){
   var stars='';
   for(var s=0;s<(f.intl||1);s++)stars+='★';
   for(var s=stars.length;s<5;s++)stars+='☆';
-  return '<div class="f-card" data-id="'+f.id+'" onclick="openDetail(DATA_MAP['+f.id+'])"><span class="cat-dot" style="background:'+c+'"></span><button class="fav'+(isFav?' active':'')+'" onclick="event.stopPropagation();toggleFav('+f.id+')">'+(isFav?'♥':'♡')+'</button><div class="f-top"><span class="f-name">'+f.name+'</span></div><div class="f-meta"><span>📍 '+f.loc+'</span><span class="crowd" style="'+crowdCls+'">'+f.crowd+'</span></div><div class="f-meta" style="margin-top:4px"><span>📅 '+MONTHS[f.month]+'</span><span>⭐'+stars+'</span></div></div>';
+  return '<div class="f-card" data-id="'+f.id+'" onclick="openDetail(DATA_MAP['+f.id+'])"><span class="cat-dot" style="background:'+c+'"></span><button class="fav'+(isFav?' active':'')+'" onclick="event.stopPropagation();toggleFav('+f.id+')">'+(isFav?'♥':'♡')+'</button><div class="f-top"><span class="f-name">'+f.name+'</span></div><div class="f-meta"><span>📍 '+f.loc+'</span><span class="crowd" style="'+crowdCls+'">'+f.crowd+'</span></div><div class="f-meta" style="margin-top:4px"><span>📅 ' +monthLabel(f)+' · '+eventStatus(f)+'</span><span>⭐'+stars+'</span></div></div>';
 }
 
 // ==================== CALENDAR ====================
+function pickMonth(m){currentMonth=m;renderCalendar()}
+function openFestival(id){doSwitch('map');setTimeout(()=>openDetail(DATA_MAP[id]),150)}
+function calendarCard(f){
+  return '<button class="calendar-feature" onclick="openFestival('+f.id+')"><span class="calendar-date">'+eventStatus(f)+'</span><strong>'+f.name+'</strong><span class="calendar-location">'+f.loc+'</span><span class="calendar-when">'+eventDate(f)+'</span></button>';
+}
 function renderCalendar(){
   var cv=document.getElementById('calView');
-  var now=new Date();
-  var m=now.getMonth();
-  var y=now.getFullYear();
-  // get this month's events, sort by intl descending
-  var items=[];
-  for(var i=0;i<DATA.length;i++){if(DATA[i].month===m)items.push(DATA[i])}
-  items.sort(function(a,b){return(b.intl||1)-(a.intl||1)});
-  var top=items.slice(0,4);
-  // hero section
-  var html='<div class="hero-section"><div class="hero-overlay"><div class="hero-month">'+EN_MONTHS[m]+' '+y+'</div><div class="hero-sub">This Month\'s Highlights</div><div class="hero-badge">🌍 '+DATA.length+' Events Worldwide</div></div></div>';
-  // highlight cards
-  html+='<div class="hl-wrap"><div class="hl-title">PICK OF THE MONTH</div><div class="hl-grid">';
-  for(var i=0;i<top.length;i++){
-    var f=top[i],catInfo=CATS[f.cat]||{color:'#666',icon:'?'};
-    var stars='';for(var s=0;s<(f.intl||1);s++)stars+='★';for(var s=stars.length;s<5;s++)stars+='☆';
-    var c=catInfo.color||'#666';
-    var bgStyle='background:'+c;
-    html+='<div class="hl-card" style="'+bgStyle+'" onclick="doSwitch(\'map\');setTimeout(function(){openDetail(DATA_MAP['+f.id+'])},300)"><div class="hl-overlay"></div><div class="hl-body"><div class="hl-tag" style="background:'+catInfo.color+'">'+catInfo.icon+' '+catInfo.label+'</div><div class="hl-name">'+f.name+'</div><div class="hl-loc">📍 '+f.loc+'</div><span class="hl-intl">⭐ '+stars+'</span></div></div>';
-  }
-  html+='</div>';
-  if(items.length>4){
-    html+='<button class="view-all" onclick="doSwitch(\'map\')">View All '+items.length+' Events →</button>';
-  }
-  html+='</div>';
-  cv.scrollTop=0;
-  cv.innerHTML=html;
+  var m=currentMonth;
+  var items=DATA.filter(f=>monthsFor(f).includes(m+1)).sort((a,b)=>Number(!!DATE_REVIEW[b.id])-Number(!!DATE_REVIEW[a.id])||(b.intl||1)-(a.intl||1));
+  var html='<div class="wander-home"><header class="wander-intro"><p class="wander-kicker">游荡者日历 / WANDER CALENDAR</p><h1>为一个节日，<br>去一个远方。</h1><p>从世界各地的民间庆典、宗教仪式与文化活动，找到下一段旅行的理由。</p></header>';
+  html+='<section class="wander-section"><h2>值得专程去</h2><p class="wander-muted">第一批核验中的活动：历史日期与下一届公告分开记录。</p><div class="calendar-feature-grid">';
+  for(const id of [21,1000,46,2,509])html+=calendarCard(DATA_MAP[id]);
+  html+='</div></section><section class="wander-section" id="month-planner"><h2>按月份寻找旅行灵感</h2><div class="month-pills" role="group" aria-label="月份">';
+  for(var i=0;i<12;i++)html+='<button onclick="pickMonth('+i+')" aria-pressed="'+(i===m)+'" class="'+(i===m?'active':'')+'">'+MONTHS[i]+'</button>';
+  html+='</div><h3>'+MONTHS[m]+' · '+items.length+' 个活动线索</h3><p class="wander-muted">月份仅供初步规划；具体日期和来源见详情。</p><div class="calendar-feature-grid">';
+  for(const f of items)html+=calendarCard(f);
+  if(!items.length)html+='<p class="wander-muted">暂无该月份的记录，后续继续补充。</p>';
+  html+='</div></section></div>';
+  const before=cv.scrollTop;cv.innerHTML=html;cv.scrollTop=before;
 }
-
 // ==================== WISHLIST ====================
 function toggleFav(id){
   var idx=wishlist.indexOf(id);
@@ -576,8 +645,8 @@ function openDetail(f){
   var ap=f.airport||'anywhere';
   var googleUrl='https://www.google.com/travel/flights?q=flights+from+PEK+to+'+encodeURIComponent(dest);
   var skyUrl='https://www.skyscanner.net/transport/flights/peky/'+ap+'/';
-  document.getElementById('detailContent').innerHTML='<div class="d-cat" style="background:'+catInfo.color+';color:#000">'+catInfo.icon+' '+catInfo.label+'</div><div class="d-name">'+f.name+'</div><div class="d-loc">📍 '+f.loc+'</div><div class="d-section"><h4>简介</h4><p>'+f.desc+'</p></div><div class="d-section"><h4>信息</h4><div class="d-tags"><span class="d-tag">📅 '+MONTHS[f.month]+'</span><span class="d-tag">👥 '+f.crowd+'</span><span class="d-tag">🌍 国际热度 <span class="d-stars">'+stars+'</span></span><span class="d-tag">🛂 '+f.visa+'</span></div></div><div class="d-section"><h4>查看机票</h4><div class="flight-btns"><a href="'+googleUrl+'" target="_blank" class="flight-btn gf">🌐 Google Flights</a><a href="'+skyUrl+'" target="_blank" class="flight-btn sc">🔮 Skyscanner</a></div></div><div style="margin-top:16px;text-align:center"><button onclick="toggleFav('+f.id+')" style="font-size:24px;transition:.2s;'+(isFav?'color:var(--pink)':'opacity:.4')+'">'+(isFav?'♥ 已收藏':'♡ 加入心愿单')+'</button></div>';
-  d.classList.add('show');flyTo(f);
+  document.getElementById('detailContent').innerHTML='<div class="d-cat" style="background:'+catInfo.color+';color:#000">'+catInfo.icon+' '+catInfo.label+'</div><div class="d-name">'+f.name+'</div><div class="d-loc">📍 '+f.loc+'</div><div class="d-section"><h4>简介</h4><p>'+f.desc+'</p></div>'+dateSection(f)+'<div class="d-section"><h4>其他信息（原始参考）</h4><div class="d-tags"><span class="d-tag">📅 '+monthLabel(f)+'</span><span class="d-tag">👥 '+f.crowd+'</span><span class="d-tag">🌍 国际热度 <span class="d-stars">'+stars+'</span></span><span class="d-tag">出入境条件请查官方使领馆</span></div></div><div class="d-section"><h4>机票比价（北京出发示例）</h4><div class="flight-btns"><a href="'+googleUrl+'" target="_blank" class="flight-btn gf">🌐 Google Flights</a><a href="'+skyUrl+'" target="_blank" class="flight-btn sc">🔮 Skyscanner</a></div></div><div style="margin-top:16px;text-align:center"><button onclick="toggleFav('+f.id+')" style="font-size:24px;transition:.2s;'+(isFav?'color:var(--pink)':'opacity:.4')+'">'+(isFav?'♥ 已收藏':'♡ 加入心愿单')+'</button></div>';
+  showMobileList(false);d.classList.add('show');if(map)map.invalidateSize();flyTo(f);
 }
 function closeDetail(){document.getElementById('detail').classList.remove('show')}
 
