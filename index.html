@@ -206,6 +206,9 @@ body{display:flex;flex-direction:column}
 .detail-inner{clear:none}
 @media(min-width:769px){.detail{z-index:2}}
 .festival-photo{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:#1f302a;margin-bottom:4px}.photo-credit{font-size:11px;color:#b9c9bd;line-height:1.55}.festival-photo-detail{margin:14px 0}.festival-photo-detail img{width:100%;height:auto;border-radius:8px;display:block}.festival-photo-detail figcaption{font-size:12px;line-height:1.6;color:var(--text2);margin-top:5px}.festival-photo-detail a{color:inherit;text-decoration:underline}
+
+/* Editorial calendar, separate from the existing map palette. */
+#calView{background:#f4f0e7!important;color:#292d27}.wander-home{max-width:1180px;padding:24px 28px 64px}.wander-intro{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;border:0;border-radius:0;background:#233a30;overflow:hidden}.wander-copy{padding:42px 32px}.wander-copy>p:not(.wander-kicker){color:#e3ddcf;line-height:1.8;margin-top:16px}.wander-hero-photo{margin:0;position:relative;min-width:0;display:flex;flex-direction:column;background:#233a30}.wander-hero-photo img{width:100%;height:100%;min-height:260px;object-fit:cover}.wander-hero-photo figcaption{font-size:11px;color:#e3ddcf;padding:8px 12px}.wander-hero-photo a{color:inherit}.wander-section h2{color:#293a30}.wander-muted,.calendar-location{color:#58635a}.calendar-feature{background:transparent;color:#292d27;border:0;border-top:1px solid #b9b8a9;border-radius:0;padding:14px 0}.calendar-feature:hover,.calendar-feature:focus-visible{border-color:#8b4c30}.calendar-date{color:#805035}.calendar-when{color:#424b42}.calendar-feature-grid{gap:24px}.month-pills{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}.month-pills button{background:transparent;color:#293a30;border:1px solid #b9b8a9;border-radius:0;padding:8px 2px}.month-pills button.active{background:#293a30;color:white;border-color:#293a30}.wander-map-link{display:inline-block;color:#293a30;text-decoration:underline;padding:12px 0}.wander-home .photo-credit{color:#58635a}.wander-section{margin-top:36px}@media(max-width:700px){.wander-home{padding:14px 16px 40px}.wander-intro{grid-template-columns:1fr}.wander-copy{padding:24px 20px}.wander-hero-photo img{height:220px;min-height:0}.month-pills{grid-template-columns:repeat(6,minmax(0,1fr))}.calendar-feature-grid{gap:16px}}
 </style>
 </head>
 <body>
@@ -625,15 +628,15 @@ function renderCalendar(){
   var cv=document.getElementById('calView');
   var m=currentMonth;
   var items=DATA.filter(f=>monthsFor(f).includes(m+1)).sort((a,b)=>Number(!!DATE_REVIEW[b.id])-Number(!!DATE_REVIEW[a.id])||(b.intl||1)-(a.intl||1));
-  var html='<div class="wander-home"><header class="wander-intro"><p class="wander-kicker">游荡者日历 / WANDER CALENDAR</p><h1>为一个节日，<br>去一个远方。</h1><p>从世界各地的民间庆典、宗教仪式与文化活动，找到下一段旅行的理由。</p><a class="wander-plan" href="#month-planner">按月份规划假期 ↓</a></header>';
-  html+='<section class="wander-section"><h2>值得专程去</h2><p class="wander-muted">真实往届摄影与已核验的日期，帮助你找到下一次旅行的理由。</p><div class="calendar-feature-grid">';
-  for(const id of [46,2,509,21,1000,1001,1002])html+=calendarCard(DATA_MAP[id],true);
-  html+='</div></section><section class="wander-section" id="month-planner"><h2>按月份寻找旅行灵感</h2><div class="month-pills" role="group" aria-label="月份">';
+  var html='<div class="wander-home"><header class="wander-intro"><div class="wander-copy"><p class="wander-kicker">WANDER CALENDAR · 2027</p><h1>为一个节日，<br>去一个地方。</h1><p>从世界各地的民间庆典、宗教仪式与文化活动，找到下一段旅行的理由。</p><a class="wander-plan" href="#month-planner">按月份规划假期 ↓</a></div><figure class="wander-hero-photo"><img src="photos/kandy.webp" alt="康提佛牙节巡游现场，2006年" width="700" height="467"><figcaption>康提佛牙节 · 2006 · <a href="https://commons.wikimedia.org/wiki/File:Esala_Perahera_(Procession)_2006,_Kandy,_Sri_Lanka.jpg" target="_blank" rel="noopener noreferrer">S B / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></figcaption></figure></header>';
+  html+='<section class="wander-section" id="month-planner"><h2>2027 · 旅行日历</h2><p class="wander-muted">按月份寻找活动线索。未公布的日期不作为订票依据。</p><div class="month-pills" role="group" aria-label="月份">';
   for(var i=0;i<12;i++)html+='<button onclick="pickMonth('+i+')" aria-pressed="'+(i===m)+'" class="'+(i===m?'active':'')+'">'+MONTHS[i]+'</button>';
-  html+='</div><h3>'+MONTHS[m]+' · '+items.length+' 个活动线索</h3><p class="wander-muted">月份仅供初步规划；具体日期和来源见详情。</p><div class="calendar-feature-grid">';
+  html+='</div><h3>'+MONTHS[m]+' · '+items.length+' 个活动线索</h3><div class="calendar-feature-grid">';
   for(const f of items)html+=calendarCard(f);
   if(!items.length)html+='<p class="wander-muted">暂无该月份的记录，后续继续补充。</p>';
-  html+='</div></section></div>';
+  html+='</div></section><section class="wander-section"><h2>值得专程前往</h2><p class="wander-muted">编辑精选 · 往届真实摄影 · 日期以详情来源为准</p><div class="calendar-feature-grid">';
+  for(const id of [46,2,509,21,1000,1001,1002])if(DATA_MAP[id])html+=calendarCard(DATA_MAP[id],true);
+  html+='</div><button class="wander-map-link" onclick="doSwitch(\'map\')">打开世界节庆地图 →</button></section></div>';
   const before=cv.scrollTop;cv.innerHTML=html;cv.scrollTop=before;
 }
 // ==================== WISHLIST ====================
