@@ -1,0 +1,43 @@
+{
+  "records": [
+    {
+      "en": "Buhurt International World Championships",
+      "zh": "世界中世纪全甲格斗锦标赛",
+      "country": "Italy",
+      "place": "Lucca",
+      "months": [
+        5
+      ],
+      "start": "2027-05-13",
+      "end": "2027-05-16",
+      "dateStatus": "organizer announcement",
+      "sources": [
+        "https://www.youtube.com/watch?v=afKcFzTP6nI",
+        "https://www.buhurtinternational.com/blogs"
+      ],
+      "zhDescription": "各国选手在卢卡历史城墙附近参加个人及团体全甲格斗竞技。",
+      "enDescription": "International competitors take part in individual and team armored combat near Lucca's historic city walls.",
+      "dedupNote": "Separate event identity from Battle of the Nations; historical BOTN 2027 edition unverified."
+    },
+    {
+      "en": "World Beard and Moustache Championships",
+      "zh": "世界胡须锦标赛",
+      "country": "United Kingdom",
+      "place": "Blackpool",
+      "months": [
+        8
+      ],
+      "start": "2027-08-13",
+      "end": "2027-08-16",
+      "dateStatus": "confirmed by association and host",
+      "sources": [
+        "https://www.worldbeardandmoustacheassociation.org/wbmc",
+        "https://wbmc27.com/whats-on-in-blackpool/"
+      ],
+      "zhDescription": "国际胡须造型竞赛，涵盖自然、自由造型及创意制作类别。",
+      "enDescription": "An international facial hair competition featuring natural, freestyle and crafted categories."
+    }
+  ],
+  "photoStatus": "pending individual license verification",
+  "published": false
+}
