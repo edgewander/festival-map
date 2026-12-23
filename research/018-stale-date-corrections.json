@@ -1,0 +1,80 @@
+{
+  "checked": "2026-12-23",
+  "records": [
+    {
+      "id": 201,
+      "en": "Venice Carnival",
+      "zh": "威尼斯狂欢节",
+      "country": "Italy",
+      "place": "Venice",
+      "months": [
+        1,
+        2
+      ],
+      "start": "2027-01-23",
+      "end": "2027-02-09",
+      "source": "https://carnevale.venezia.it/en/full-program/",
+      "zhDescription": "面具、水上巡游与街头戏剧。",
+      "enDescription": "Masks, water parades and street theatre.",
+      "dateScope": "festival",
+      "dateStatus": "official",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 207,
+      "en": "Nice Carnival",
+      "zh": "尼斯狂欢节",
+      "country": "France",
+      "place": "Nice",
+      "months": [
+        2
+      ],
+      "start": "2027-02-09",
+      "end": "2027-02-28",
+      "source": "https://www.nicecarnaval.com/en/2027-edition/",
+      "zhDescription": "大型花车、灯光巡游和鲜花巡游。",
+      "enDescription": "Elaborate floats, illuminated parades and flower processions.",
+      "dateScope": "festival",
+      "dateStatus": "official",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 222,
+      "en": "Sydney Gay and Lesbian Mardi Gras",
+      "zh": "悉尼同性恋狂欢节",
+      "country": "Australia",
+      "place": "Sydney",
+      "months": [
+        2,
+        3
+      ],
+      "start": "2027-02-12",
+      "end": "2027-03-07",
+      "source": "https://www.mardigras.org.au/2027-festival/",
+      "zhDescription": "社区文化活动与3月6日大型夜间巡游。",
+      "enDescription": "Community cultural events and a major nighttime parade on 6 March.",
+      "dateScope": "festival",
+      "dateStatus": "official",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 200,
+      "en": "Rio Carnival",
+      "zh": "里约狂欢节",
+      "country": "Brazil",
+      "place": "Rio de Janeiro",
+      "months": [
+        2
+      ],
+      "start": "2027-02-07",
+      "end": "2027-02-09",
+      "source": "https://liesa.org.br/carnaval/horario-dos-desfiles.html",
+      "zhDescription": "桑巴学校特别组竞演，2月13日冠军巡游。",
+      "enDescription": "Special Group samba school parades, followed by the champions' parade on 13 February.",
+      "dateScope": "Special Group parade only; not full carnival dates",
+      "dateStatus": "official",
+      "photoStatus": "pending"
+    }
+  ],
+  "published": false
+}
