@@ -1,0 +1,44 @@
+{
+  "checked": "2026-12-24",
+  "base": "research/018-stale-date-corrections.json",
+  "status": "source_metadata_verified_visual_review_pending",
+  "published": false,
+  "records": [
+    {
+      "id": 201,
+      "photo": "Carnival of Venice 2023 05.jpg",
+      "author": "Naturpuur",
+      "date": "2023-02-16",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Carnival_of_Venice_2023_05.jpg"
+    },
+    {
+      "id": 200,
+      "photo": "Carnival in Río de Janeiro at Sambadrome (54730388869).jpg",
+      "author": "Ronald Woan",
+      "date": "2012-02-21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Carnival_in_R%C3%ADo_de_Janeiro_at_Sambadrome_(54730388869).jpg",
+      "width": 5184,
+      "height": 3456
+    },
+    {
+      "id": 200,
+      "photo": "Carnival Parade in Rio - Sambadrome Monday Night 21.jpg",
+      "author": "Brian Stacey",
+      "date": "2013-02-12",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Carnival_Parade_in_Rio_-_Sambadrome_Monday_Night_21.jpg",
+      "width": 2048,
+      "height": 1363
+    }
+  ],
+  "remaining": [
+    207,
+    222
+  ],
+  "notes": "Attribution, license link and modification notice required; share-alike applies to adaptations where applicable. No image bytes downloaded. Repository-wide deduplication pending."
+}
