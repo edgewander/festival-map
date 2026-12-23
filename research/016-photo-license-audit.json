@@ -1,0 +1,78 @@
+{
+  "records": [
+    {
+      "event": "Theyyam",
+      "file": "Rakthachamundi Theyyam.jpg",
+      "author": "Pprprapoil",
+      "date": "2025-05-01",
+      "license": "CC0 1.0",
+      "width": 2368,
+      "height": 4208,
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Rakthachamundi_Theyyam.jpg",
+      "status": "license metadata verified; visual inspection pending",
+      "attribution": "Pprprapoil / Wikimedia Commons / CC0 1.0",
+      "published": false
+    },
+    {
+      "event": "Theyyam",
+      "file": "Theyyam of Kerala 8.jpg",
+      "author": "Shagil Kannur",
+      "date": "2020-01-14",
+      "license": "CC BY-SA 4.0",
+      "width": 3369,
+      "height": 5055,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Theyyam_of_Kerala_8.jpg",
+      "status": "license metadata verified; visual inspection pending",
+      "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0",
+      "published": false
+    },
+    {
+      "event": "Theyyam",
+      "file": "Theyyam of Kerala .jpg",
+      "author": "Shagil Kannur",
+      "date": "2020-01-15",
+      "license": "CC BY-SA 4.0",
+      "width": 4820,
+      "height": 3215,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Theyyam_of_Kerala_.jpg",
+      "status": "license metadata verified; visual inspection pending",
+      "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 4.0",
+      "published": false
+    },
+    {
+      "event": "Theyyam",
+      "file": "Theyyam of Kerala by Shagil Kannur (144).jpg",
+      "author": "Shagil Kannur",
+      "date": "2021-02-22",
+      "license": "CC BY-SA 3.0",
+      "width": 1620,
+      "height": 1080,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Theyyam_of_Kerala_by_Shagil_Kannur_(144).jpg",
+      "status": "license metadata verified; visual inspection pending",
+      "attribution": "Shagil Kannur / Wikimedia Commons / CC BY-SA 3.0",
+      "published": false
+    },
+    {
+      "event": "World Beard and Moustache Championships",
+      "file": "Beard and Mustache Championships - Flickr - GregTheBusker.jpg",
+      "author": "Greg Schechter",
+      "date": "2015-10-03",
+      "license": "CC BY 2.0",
+      "width": 4096,
+      "height": 3040,
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Beard_and_Mustache_Championships_-_Flickr_-_GregTheBusker.jpg",
+      "status": "license metadata verified; visual inspection pending",
+      "attribution": "Greg Schechter / Wikimedia Commons / CC BY 2.0",
+      "published": false
+    }
+  ],
+  "unresolved": [
+    "Frozen Dead Guy Days: no licensed file located in initial search"
+  ],
+  "notes": "Prefer landscape images for cards. Verify visual content before publication; indicate cropping and preserve applicable license."
+}
