@@ -1,0 +1,101 @@
+{
+  "status": "unverified discovery leads; links are starting points, not verified evidence; check aliases and dates before counting as new candidates",
+  "candidates": [
+    {
+      "en": "Rainforest World Music Festival",
+      "zh": "雨林世界音乐节",
+      "location": "马来西亚·砂拉越",
+      "highlight": "雨林环境中的跨文化音乐与工作坊",
+      "source": "https://rwmf.net/",
+      "score": null
+    },
+    {
+      "en": "Festival au Désert / Festival sur le Niger",
+      "zh": "尼日尔河艺术节",
+      "location": "马里·塞古",
+      "highlight": "河畔音乐与艺术；仅研究塞古活动",
+      "source": "https://festivalsegou.org/",
+      "score": null
+    },
+    {
+      "en": "Fes Festival of World Sacred Music",
+      "zh": "非斯世界神圣音乐节",
+      "location": "摩洛哥·非斯",
+      "highlight": "历史建筑中的跨宗教音乐",
+      "source": "https://fesfestival.com/",
+      "score": null
+    },
+    {
+      "en": "Boryeong Mud Festival",
+      "zh": "保宁泥浆节",
+      "location": "韩国·保宁",
+      "highlight": "集体泥浆游戏",
+      "source": "https://www.mudfestival.or.kr/",
+      "score": null
+    },
+    {
+      "en": "Phi Ta Khon",
+      "zh": "鬼面节",
+      "location": "泰国·丹赛",
+      "highlight": "彩绘鬼面与村落巡游",
+      "source": "https://www.tourismthailand.org/",
+      "score": null
+    },
+    {
+      "en": "Yanshui Beehive Fireworks",
+      "zh": "盐水蜂炮",
+      "location": "中国台湾·台南",
+      "highlight": "密集蜂炮与民间信仰；风险独立核查",
+      "source": "https://www.taiwan.net.tw/",
+      "score": null
+    },
+    {
+      "en": "Dajia Mazu Pilgrimage",
+      "zh": "大甲妈祖绕境",
+      "location": "中国台湾",
+      "highlight": "长距离社区朝圣",
+      "source": "https://www.taiwan.net.tw/",
+      "score": null
+    },
+    {
+      "en": "Kumbh Mela alternative: Thrissur Pooram",
+      "zh": "特里苏尔普拉姆节",
+      "location": "印度·喀拉拉",
+      "highlight": "大型鼓乐与仪式；动物福利待查",
+      "source": "https://www.keralatourism.org/",
+      "score": null
+    },
+    {
+      "en": "Hornbill Festival",
+      "zh": "犀鸟节",
+      "location": "印度·那加兰邦",
+      "highlight": "多民族歌舞与传统竞技",
+      "source": "https://tourism.nagaland.gov.in/",
+      "score": null
+    },
+    {
+      "en": "Bregenz Festival",
+      "zh": "布雷根茨艺术节",
+      "location": "奥地利",
+      "highlight": "湖上巨型歌剧舞台",
+      "source": "https://bregenzerfestspiele.com/",
+      "score": null
+    },
+    {
+      "en": "Oerol",
+      "zh": "乌罗尔艺术节",
+      "location": "荷兰·泰尔斯海灵岛",
+      "highlight": "岛屿景观中的场域戏剧",
+      "source": "https://oerol.nl/",
+      "score": null
+    },
+    {
+      "en": "Festival of the Giant Omelette",
+      "zh": "巨型煎蛋节",
+      "location": "法国·贝西埃尔",
+      "highlight": "集体烹饪与社区聚餐",
+      "source": "https://www.bessieres.fr/",
+      "score": null
+    }
+  ]
+}
