@@ -209,6 +209,14 @@ body{display:flex;flex-direction:column}
 
 /* Editorial calendar, separate from the existing map palette. */
 #calView{background:#f4f0e7!important;color:#292d27}.wander-home{max-width:1180px;padding:24px 28px 64px}.wander-intro{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;border:0;border-radius:0;background:#233a30;overflow:hidden}.wander-copy{padding:42px 32px}.wander-copy>p:not(.wander-kicker){color:#e3ddcf;line-height:1.8;margin-top:16px}.wander-hero-photo{margin:0;position:relative;min-width:0;display:flex;flex-direction:column;background:#233a30}.wander-hero-photo img{width:100%;height:100%;min-height:260px;object-fit:cover}.wander-hero-photo figcaption{font-size:11px;color:#e3ddcf;padding:8px 12px}.wander-hero-photo a{color:inherit}.wander-section h2{color:#293a30}.wander-muted,.calendar-location{color:#58635a}.calendar-feature{background:transparent;color:#292d27;border:0;border-top:1px solid #b9b8a9;border-radius:0;padding:14px 0}.calendar-feature:hover,.calendar-feature:focus-visible{border-color:#8b4c30}.calendar-date{color:#805035}.calendar-when{color:#424b42}.calendar-feature-grid{gap:24px}.month-pills{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}.month-pills button{background:transparent;color:#293a30;border:1px solid #b9b8a9;border-radius:0;padding:8px 2px}.month-pills button.active{background:#293a30;color:white;border-color:#293a30}.wander-map-link{display:inline-block;color:#293a30;text-decoration:underline;padding:12px 0}.wander-home .photo-credit{color:#58635a}.wander-section{margin-top:36px}@media(max-width:700px){.wander-home{padding:14px 16px 40px}.wander-intro{grid-template-columns:1fr}.wander-copy{padding:24px 20px}.wander-hero-photo img{height:220px;min-height:0}.month-pills{grid-template-columns:repeat(6,minmax(0,1fr))}.calendar-feature-grid{gap:16px}}
+/* Monthly editorial cards: use verified photographs wherever available. */
+#month-planner .calendar-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+#month-planner .calendar-feature{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;align-content:start;min-height:110px}
+#month-planner .calendar-feature:has(.festival-photo){grid-template-columns:minmax(100px,36%) minmax(0,1fr);column-gap:14px}
+#month-planner .festival-photo{grid-column:1;grid-row:1/5;aspect-ratio:4/3;width:100%;height:auto;margin:0}
+#month-planner .calendar-feature:has(.festival-photo) :is(.calendar-date,strong,.calendar-location,.calendar-when){grid-column:2}
+#month-planner .photo-credit{grid-column:1/-1;grid-row:5}
+@media(max-width:700px){#month-planner .calendar-feature-grid{grid-template-columns:minmax(0,1fr);gap:0}#month-planner .calendar-feature{min-height:0}}
 </style>
 <link rel="alternate" hreflang="en" href="https://edgewander.github.io/festival-map/en.html">
 </head>
@@ -623,7 +631,7 @@ function pickMonth(m){currentMonth=m;renderCalendar()}
 function openFestival(id){doSwitch('map');setTimeout(()=>openDetail(DATA_MAP[id]),150)}
 function photoMarkup(f,detail=false){const p=FESTIVAL_PHOTOS[f.id];if(!p)return '';const image='<img class="festival-photo" src="photos/'+p.file+'.webp" width="700" height="467" alt="'+p.alt+'" decoding="async" loading="lazy">';return detail?'<figure class="festival-photo-detail">'+image+'<figcaption>'+p.alt+' · <a href="'+p.page+'" target="_blank" rel="noopener noreferrer">'+p.credit+' / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a> · WebP 缩放，页面裁切展示</figcaption></figure>':image+'<span class="photo-credit">'+p.credit+' · CC BY 2.0（详情含来源）</span>'}
 function calendarCard(f,featured=false){
-  return '<button class="calendar-feature" onclick="openFestival('+f.id+')">'+(featured?photoMarkup(f):'')+'<span class="calendar-date">'+eventStatus(f)+'</span><strong>'+f.name+'</strong><span class="calendar-location">'+f.loc+'</span><span class="calendar-when">'+eventDate(f)+'</span></button>';
+  return '<button class="calendar-feature" onclick="openFestival('+f.id+')">'+photoMarkup(f)+'<span class="calendar-date">'+eventStatus(f)+'</span><strong>'+f.name+'</strong><span class="calendar-location">'+f.loc+'</span><span class="calendar-when">'+eventDate(f)+'</span></button>';
 }
 function renderCalendar(){
   var cv=document.getElementById('calView');
