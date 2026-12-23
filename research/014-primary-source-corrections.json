@@ -1,0 +1,45 @@
+{
+  "records": [
+    {
+      "en": "Frozen Dead Guy Days",
+      "zh": "冰冻人节",
+      "country": "United States",
+      "place": "Estes Park, Colorado",
+      "months": [
+        4
+      ],
+      "start": "2027-04-09",
+      "end": "2027-04-11",
+      "status": "confirmed",
+      "sources": [
+        "https://frozendeadguydays.com/",
+        "https://frozendeadguydays.com/coffin-races/",
+        "https://www.visitestespark.com/events-calendar/frozen-dead-guy-days/"
+      ],
+      "zhDescription": "以人体低温保存故事为起源的另类社区节庆，包含棺材竞赛、化装和现场音乐。",
+      "enDescription": "An eccentric community festival inspired by a cryopreservation story, featuring coffin races, costumes and live music."
+    },
+    {
+      "en": "Fête des Vignerons",
+      "status": "archive outside 2027; next date not announced",
+      "sources": [
+        "https://confreriedesvignerons.ch/la-prochaine-fete/",
+        "https://confreriedesvignerons.ch/les-fetes-des-vignerons/"
+      ]
+    },
+    {
+      "en": "Hamlet Highlights",
+      "zh": "哈姆雷特城堡演出",
+      "country": "Denmark",
+      "place": "Kronborg Castle, Helsingør",
+      "status": "separate event; page heading 2027-06-25 to 2027-09-29 conflicts with older schedule text; verify before publication",
+      "sources": [
+        "https://kronborg.dk/en/events/hamlet-highlights"
+      ],
+      "zhDescription": "在哈姆雷特故事背景地的城堡观看短篇戏剧演出。",
+      "enDescription": "Short live dramatic scenes in the castle associated with Hamlet."
+    }
+  ],
+  "photoStatus": "pending",
+  "published": false
+}
