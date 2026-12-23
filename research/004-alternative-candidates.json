@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "status": "provisional candidates, not formal ratings",
+  "candidates": [
+    {
+      "en": "AfrikaBurn",
+      "zh": "南非AfrikaBurn",
+      "country": "South Africa",
+      "date": "2027-04-26/2027-05-02",
+      "source": "https://www.afrikaburn.com/the-organisation/about/",
+      "score": null,
+      "status": "candidate"
+    },
+    {
+      "en": "Nowhere",
+      "zh": "西班牙Nowhere",
+      "country": "Spain",
+      "date": "July, 2027 unconfirmed",
+      "source": "https://www.goingnowhere.org/event/",
+      "score": null,
+      "status": "candidate"
+    },
+    {
+      "en": "World Bodypainting Festival",
+      "zh": "世界人体彩绘艺术节",
+      "country": "Multiple countries",
+      "date": "2027 multiple editions",
+      "source": "https://bodypainting-festival.com/en",
+      "score": null,
+      "status": "candidate"
+    },
+    {
+      "en": "World Bog Snorkelling Championship",
+      "zh": "世界泥沼浮潜锦标赛",
+      "country": "Wales, UK",
+      "date": "August, 2027 unconfirmed",
+      "source": "https://entry.green-events.co.uk/?wbs_main=",
+      "score": null,
+      "status": "candidate"
+    },
+    {
+      "en": "FiraTàrrega",
+      "zh": "塔雷加街头戏剧节",
+      "country": "Spain",
+      "date": "September, 2027 unconfirmed",
+      "source": "https://patrimoni.gencat.cat/en/collection/fira-de-teatre-al-carrer-de-tarrega",
+      "score": null,
+      "status": "candidate"
+    }
+  ]
+}
