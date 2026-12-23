@@ -1,0 +1,164 @@
+{
+  "records": [
+    {
+      "en": "Guérewol",
+      "zh": "格雷沃尔节",
+      "country": "Niger",
+      "months": [
+        9
+      ],
+      "dateStatus": "season only; access and location unresolved",
+      "source": "https://www.festivalcodex.com/festival/gerewol/",
+      "zhDescription": "沃达贝人的舞蹈与求偶传统",
+      "enDescription": "Wodaabe dance and courtship traditions",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Kyrgyz traditional horse games",
+      "zh": "吉尔吉斯传统马术大会",
+      "country": "Kyrgyzstan",
+      "months": [
+        6,
+        8
+      ],
+      "dateStatus": "2027-06-29; 2027-08-03; additional Tamchy horse games and birds of prey 2027-06-24; 2027-08-22",
+      "source": "https://cbtkyrgyzstan.kg/events/",
+      "zhDescription": "传统马术竞技与猎鹰展示",
+      "enDescription": "Traditional equestrian contests and falconry",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Shab-e-Barat at Sufi shrines",
+      "zh": "苏菲圣陵纪念活动",
+      "country": "Pakistan",
+      "months": [],
+      "dateStatus": "specific public event not established",
+      "source": null,
+      "zhDescription": "宗教纪念活动，具体场所待定",
+      "enDescription": "Religious observances; specific venue unresolved",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Yingge dance celebrations",
+      "zh": "潮汕英歌舞",
+      "country": "China",
+      "months": [],
+      "dateStatus": "specific procession schedule pending",
+      "source": null,
+      "zhDescription": "集体民间舞阵",
+      "enDescription": "Collective folk dance processions",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Theyyam",
+      "zh": "泰亚姆仪式",
+      "country": "India",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "dateStatus": "season confirmed; temple dates approximate",
+      "source": "https://www.keralatourism.org/theyyamcalendar/",
+      "zhDescription": "北喀拉拉神灵扮演仪式",
+      "enDescription": "Ritual embodiment of deities in northern Kerala",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Fête des Vignerons",
+      "zh": "葡萄种植者节",
+      "country": "Switzerland",
+      "months": [],
+      "dateStatus": "nonannual; 2027 edition not established",
+      "source": null,
+      "zhDescription": "葡萄种植文化的大型社区演出",
+      "enDescription": "Large community performance celebrating winegrowing",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "International Festival of Living Statues",
+      "zh": "活人雕塑节",
+      "country": "Netherlands",
+      "months": [],
+      "dateStatus": "2027 edition not established",
+      "source": null,
+      "zhDescription": "街头人体雕塑表演",
+      "enDescription": "Street performances by living statues",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "International Highline Meeting",
+      "zh": "高空扁带聚会",
+      "country": "Italy",
+      "months": [],
+      "dateStatus": "2027 edition not established",
+      "source": null,
+      "zhDescription": "高山扁带运动聚会",
+      "enDescription": "Mountain highlining gathering",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Battle of the Nations",
+      "zh": "中世纪全甲格斗赛事",
+      "country": null,
+      "months": [],
+      "dateStatus": "current organizer and venue unresolved",
+      "source": null,
+      "zhDescription": "历史盔甲竞技",
+      "enDescription": "Historical armored combat competition",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Sinterklaas arrival",
+      "zh": "圣尼古拉斯抵达庆典",
+      "country": "Netherlands",
+      "months": [
+        11
+      ],
+      "dateStatus": "2027-11-13 inferred from recurrence; host city unconfirmed",
+      "source": "https://www.stnicholascenter.org/around-the-world/festivals/official-entry",
+      "zhDescription": "乘船抵达与街头巡游",
+      "enDescription": "Ceremonial arrival by boat and street parade",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Helsingør Shakespeare Festival",
+      "zh": "赫尔辛格莎士比亚戏剧节",
+      "country": "Denmark",
+      "months": [],
+      "dateStatus": "2027 edition not established",
+      "source": null,
+      "zhDescription": "城堡戏剧演出",
+      "enDescription": "Theatrical performances in a castle setting",
+      "photoStatus": "not verified",
+      "publication": false
+    },
+    {
+      "en": "Frozen Dead Guy Days",
+      "zh": "冰冻人节",
+      "country": "United States",
+      "months": [],
+      "dateStatus": "2027 edition not established",
+      "source": null,
+      "zhDescription": "以黑色幽默为主题的社区活动",
+      "enDescription": "Community event featuring macabre humor",
+      "photoStatus": "not verified",
+      "publication": false
+    }
+  ],
+  "method": "Source-backed findings where available; null source indicates unresolved lead, not verified. No front-end publication."
+}
