@@ -1,0 +1,69 @@
+{
+  "checked": "2026-12-23",
+  "publication": false,
+  "records": [
+    {
+      "zh": "世界胡须锦标赛",
+      "en": "World Beard and Moustache Championships",
+      "country": "United Kingdom",
+      "place": "Blackpool",
+      "months": [
+        8
+      ],
+      "date": "2027-08-13/2027-08-16",
+      "status": "announced",
+      "desc": "两年一届的胡须造型竞赛，参赛者以不同类别展示面部毛发造型。",
+      "english": "A biennial competition showcasing creative facial hair styles across multiple categories.",
+      "source": "https://sites.google.com/view/wbmc/home",
+      "secondary": "https://www.worldbeardchampionships.com/history",
+      "photoStatus": "pending",
+      "ratingStatus": "pending"
+    },
+    {
+      "zh": "圣菲国际民间艺术市场",
+      "en": "International Folk Art Market",
+      "country": "United States",
+      "place": "Santa Fe, New Mexico",
+      "months": [
+        7
+      ],
+      "date": "2027-07-08/2027-07-11",
+      "status": "announced",
+      "desc": "来自世界各地的民间艺术家在铁路公园展示和销售传统手工艺。",
+      "english": "Folk artists from around the world present and sell traditional crafts at Santa Fe Railyard Park.",
+      "source": "https://folkartmarket.org/home",
+      "photoStatus": "pending",
+      "ratingStatus": "pending"
+    },
+    {
+      "zh": "柏林灯光节",
+      "en": "Festival of Lights",
+      "country": "Germany",
+      "place": "Berlin",
+      "months": [
+        10
+      ],
+      "date": "October reference",
+      "status": "pending",
+      "desc": "城市地标成为投影和灯光装置的展示空间。",
+      "english": "Landmarks become canvases for projection art and light installations.",
+      "source": "https://www.visitberlin.de/en/berlin-weeks",
+      "photoStatus": "pending",
+      "ratingStatus": "pending"
+    },
+    {
+      "zh": "世界游牧民族运动会",
+      "en": "World Nomad Games",
+      "country": "Russia",
+      "place": "Kazan",
+      "months": [],
+      "date": "2028, dates pending",
+      "status": "outside_2027",
+      "desc": "汇集传统竞技、马术及游牧文化展示的国际活动。",
+      "english": "An international gathering of traditional sports, equestrian games and nomadic culture.",
+      "source": "https://worldnomadgames.org/en/kazan2028",
+      "photoStatus": "pending",
+      "ratingStatus": "pending"
+    }
+  ]
+}
