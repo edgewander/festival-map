@@ -1,0 +1,110 @@
+{
+  "status": "Unverified leads from general knowledge; no web verification or scores. Confirm dates, public access, aliases and security separately. Two broad leads require specific event identification.",
+  "candidates": [
+    {
+      "en": "Qoyllur Rit'i",
+      "zh": "星雪节",
+      "location": "秘鲁·库斯科地区",
+      "highlight": "高山朝圣、舞蹈与安第斯信仰",
+      "score": null
+    },
+    {
+      "en": "Fiesta de la Tirana",
+      "zh": "拉蒂拉纳节",
+      "location": "智利·塔拉帕卡",
+      "highlight": "沙漠村镇的宗教舞蹈与假面",
+      "score": null
+    },
+    {
+      "en": "Festival de las Máscaras de Hatillo",
+      "zh": "阿蒂略假面节",
+      "location": "波多黎各",
+      "highlight": "怪诞服饰与街头巡游",
+      "score": null
+    },
+    {
+      "en": "Festival de Barriletes Gigantes",
+      "zh": "巨型风筝节",
+      "location": "危地马拉·苏姆潘戈",
+      "highlight": "亡灵纪念与巨型纸风筝",
+      "score": null
+    },
+    {
+      "en": "Festival de Parintins",
+      "zh": "帕林廷斯民俗节",
+      "location": "巴西·亚马孙州",
+      "highlight": "两大民俗团队的巨型舞台竞演",
+      "score": null
+    },
+    {
+      "en": "FESPACO",
+      "zh": "瓦加杜古泛非电影电视节",
+      "location": "布基纳法索",
+      "highlight": "非洲电影与城市文化聚会",
+      "score": null
+    },
+    {
+      "en": "Festival of the Sahara",
+      "zh": "杜兹撒哈拉节",
+      "location": "突尼斯",
+      "highlight": "沙漠传统竞技与游牧文化",
+      "score": null
+    },
+    {
+      "en": "Moussem of Tan-Tan",
+      "zh": "坦坦穆塞姆节",
+      "location": "摩洛哥",
+      "highlight": "游牧民族聚会与传统歌舞",
+      "score": null
+    },
+    {
+      "en": "Meskel",
+      "zh": "真十字架节",
+      "location": "埃塞俄比亚",
+      "highlight": "大型篝火与宗教歌舞",
+      "score": null
+    },
+    {
+      "en": "Fête du Vodoun / Vodun Days",
+      "zh": "伏都文化节",
+      "location": "贝宁·维达",
+      "highlight": "宗教音乐、舞蹈及公开仪式",
+      "score": null
+    },
+    {
+      "en": "World Nomad Games",
+      "zh": "世界游牧民族运动会",
+      "location": "举办地随届次变化",
+      "highlight": "传统马术与游牧竞技",
+      "score": null
+    },
+    {
+      "en": "Kyrgyz traditional horse games",
+      "zh": "吉尔吉斯传统马术节庆",
+      "location": "吉尔吉斯斯坦",
+      "highlight": "待定位具体公开节庆",
+      "score": null
+    },
+    {
+      "en": "Shab-e-Barat at Sufi shrines",
+      "zh": "苏菲圣陵公开纪念活动",
+      "location": "巴基斯坦",
+      "highlight": "待定位具体圣陵与公开活动",
+      "score": null
+    },
+    {
+      "en": "Urs of Lal Shahbaz Qalandar",
+      "zh": "拉尔·沙赫巴兹·卡兰达尔乌尔斯节",
+      "location": "巴基斯坦·塞赫万",
+      "highlight": "苏菲朝圣与达玛尔舞",
+      "score": null
+    },
+    {
+      "en": "Jerash Festival",
+      "zh": "杰拉什文化艺术节",
+      "location": "约旦",
+      "highlight": "古罗马遗址中的音乐与表演",
+      "score": null
+    }
+  ]
+}
