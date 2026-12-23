@@ -1,0 +1,3683 @@
+{
+  "stats": {
+    "total": 258,
+    "uniqueIds": 258,
+    "mentions2026": 21,
+    "sourceFieldPresent": 74,
+    "englishFieldPresent": 74
+  },
+  "limitations": "Static source inventory only; English and photo data may exist in separate files. No claim of independent verification.",
+  "records": [
+    {
+      "id": 200,
+      "name": "里约狂欢节",
+      "location": "巴西·里约热内卢",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 201,
+      "name": "威尼斯狂欢节",
+      "location": "意大利·威尼斯",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 202,
+      "name": "纽奥良狂欢节",
+      "location": "美国·纽奥良",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 203,
+      "name": "诺丁山狂欢节",
+      "location": "英国·伦敦",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 204,
+      "name": "特内里费狂欢节",
+      "location": "西班牙·特内里费",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 205,
+      "name": "奥鲁罗狂欢节",
+      "location": "玻利维亚·奥鲁罗",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 206,
+      "name": "科隆狂欢节",
+      "location": "德国·科隆",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 207,
+      "name": "尼斯狂欢节",
+      "location": "法国·尼斯",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 208,
+      "name": "巴塞尔狂欢节",
+      "location": "瑞士·巴塞尔",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 209,
+      "name": "特立尼达狂欢节",
+      "location": "特立尼达·西班牙港",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 210,
+      "name": "伊姆斯特鬼魅舞",
+      "location": "奥地利·伊姆斯特",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 211,
+      "name": "班什狂欢节",
+      "location": "比利时·班什",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 212,
+      "name": "阿尔斯特狂欢节",
+      "location": "比利时·阿尔斯特",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 213,
+      "name": "累西腓弗雷沃",
+      "location": "巴西·累西腓",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 214,
+      "name": "捷克忏悔节巡游",
+      "location": "捷克·赫林斯科",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 215,
+      "name": "黑白狂欢节",
+      "location": "哥伦比亚·帕斯托",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 216,
+      "name": "卡斯塔夫响铃节",
+      "location": "克罗地亚·卡斯塔夫",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 217,
+      "name": "格朗维尔狂欢节",
+      "location": "法国·格朗维尔",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 218,
+      "name": "莫哈奇Busó鬼节",
+      "location": "匈牙利·莫哈奇",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 219,
+      "name": "蒙得维的亚狂欢节",
+      "location": "乌拉圭·蒙得维的亚",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 220,
+      "name": "莫比尔狂欢节",
+      "location": "美国·莫比尔",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 221,
+      "name": "果阿狂欢节",
+      "location": "印度·果阿",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 222,
+      "name": "悉尼同性恋狂欢节",
+      "location": "澳大利亚·悉尼",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 223,
+      "name": "柏林狂欢节",
+      "location": "德国·柏林",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 224,
+      "name": "巴兰基亚狂欢节",
+      "location": "哥伦比亚·巴兰基亚",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 225,
+      "name": "埃尔卡亚俄狂欢节",
+      "location": "委内瑞拉·埃尔卡亚俄",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 226,
+      "name": "维亚雷焦狂欢节",
+      "location": "意大利·维亚雷焦",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 2,
+      "name": "天灯节",
+      "location": "泰国·清迈",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 3,
+      "name": "洒红节",
+      "location": "印度·马图拉",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 4,
+      "name": "墨西哥亡灵节",
+      "location": "墨西哥·瓦哈卡",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 7,
+      "name": "那达慕大会",
+      "location": "蒙古·乌兰巴托",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 8,
+      "name": "雪节",
+      "location": "日本·札幌",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 9,
+      "name": "泼水节",
+      "location": "泰国·曼谷",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 10,
+      "name": "巴西六月节",
+      "location": "巴西·累西腓",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 68,
+      "name": "日本花火大会季",
+      "location": "日本·东京",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 70,
+      "name": "胡里节（尼泊尔版）",
+      "location": "尼泊尔·加德满都",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 79,
+      "name": "纽伦堡圣诞集市",
+      "location": "德国·纽伦堡",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 80,
+      "name": "万圣节",
+      "location": "美国·纽约",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 100,
+      "name": "泼水节（缅甸版）",
+      "location": "缅甸·仰光",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 500,
+      "name": "棒打男人节",
+      "location": "印度·巴萨纳",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 501,
+      "name": "巴士底日",
+      "location": "法国·巴黎",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 502,
+      "name": "慕尼黑啤酒节",
+      "location": "德国·慕尼黑",
+      "months": [
+        9
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 503,
+      "name": "复活节",
+      "location": "梵蒂冈·罗马",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 504,
+      "name": "光明节",
+      "location": "以色列·耶路撒冷",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 505,
+      "name": "主显节",
+      "location": "西班牙·马德里",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 506,
+      "name": "威尼斯电影节",
+      "location": "意大利·威尼斯",
+      "months": [
+        9
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 507,
+      "name": "悉尼跨年灯光秀",
+      "location": "澳大利亚·悉尼",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 508,
+      "name": "斋月开斋",
+      "location": "阿联酋·迪拜",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 509,
+      "name": "泰国水灯节",
+      "location": "泰国·清迈",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 11,
+      "name": "北极光季",
+      "location": "挪威·特罗姆瑟",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 12,
+      "name": "日本樱花季",
+      "location": "日本·东京",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 13,
+      "name": "塞伦盖蒂动物迁徙",
+      "location": "坦桑尼亚·塞伦盖蒂",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 14,
+      "name": "荷兰郁金香季",
+      "location": "荷兰·利瑟",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 15,
+      "name": "帝王蝶迁徙",
+      "location": "墨西哥·米却肯",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 18,
+      "name": "冰岛午夜太阳",
+      "location": "冰岛·雷克雅未克",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 19,
+      "name": "肯尼亚动物大迁徙",
+      "location": "肯尼亚·马赛马拉",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 20,
+      "name": "鲁冰花季",
+      "location": "新西兰·蒂卡波",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 90,
+      "name": "北极熊之都",
+      "location": "加拿大·丘吉尔",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 91,
+      "name": "蓝冰洞穴",
+      "location": "冰岛·瓦特纳",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 92,
+      "name": "鲸鱼迁徙季",
+      "location": "南非·赫曼努斯",
+      "months": [
+        9
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 93,
+      "name": "迁徙蝙蝠季",
+      "location": "赞比亚·卡桑卡",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 95,
+      "name": "红叶季",
+      "location": "日本·京都",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 96,
+      "name": "鲑鱼洄游",
+      "location": "美国·阿拉斯加",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 97,
+      "name": "大堡礁浮潜季",
+      "location": "澳大利亚·凯恩斯",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 98,
+      "name": "撒丁岛海龟季",
+      "location": "意大利·卡利亚里",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 99,
+      "name": "加拿大枫叶季",
+      "location": "加拿大·魁北克",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 50,
+      "name": "卫塞节",
+      "location": "尼泊尔·蓝毗尼",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 21,
+      "name": "萨满大会",
+      "location": "蒙古·乌兰巴托",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": true,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 22,
+      "name": "卡尔加里牛仔节",
+      "location": "加拿大·卡尔加里",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 23,
+      "name": "相扑大赛",
+      "location": "日本·东京",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 24,
+      "name": "图阿雷格集会",
+      "location": "马里·廷巴克图",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 25,
+      "name": "锡耶纳赛马节",
+      "location": "意大利·锡耶纳",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 26,
+      "name": "祇园祭",
+      "location": "日本·京都",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 54,
+      "name": "同仁六月会",
+      "location": "中国·青海同仁",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 57,
+      "name": "法雅节",
+      "location": "西班牙·瓦伦西亚",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 65,
+      "name": "猎鹰节",
+      "location": "蒙古·巴彦乌勒盖",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 69,
+      "name": "叠人塔节",
+      "location": "西班牙·巴塞罗那",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 73,
+      "name": "塞维利亚四月节",
+      "location": "西班牙·塞维利亚",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 74,
+      "name": "太平洋文化节",
+      "location": "新西兰·奥克兰",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 101,
+      "name": "奔牛节",
+      "location": "西班牙·潘普洛纳",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 103,
+      "name": "查帕雷狂欢节",
+      "location": "玻利维亚·奥鲁罗",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 104,
+      "name": "大阪天神祭",
+      "location": "日本·大阪",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 105,
+      "name": "谢肉节",
+      "location": "俄罗斯·莫斯科",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 106,
+      "name": "巧克力节",
+      "location": "比利时·布鲁日",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 107,
+      "name": "智利新酒节",
+      "location": "智利·圣地亚哥",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 511,
+      "name": "泰国宋干节",
+      "location": "泰国·曼谷",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 512,
+      "name": "巴厘岛Nyepi沉默日",
+      "location": "印尼·巴厘岛",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 28,
+      "name": "Tomorrowland",
+      "location": "比利时·Boom",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 29,
+      "name": "Fuji Rock Festival",
+      "location": "日本·苗场",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 30,
+      "name": "春游音乐节",
+      "location": "中国·成都",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 31,
+      "name": "清迈爵士音乐节",
+      "location": "泰国·清迈",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 32,
+      "name": "科切拉",
+      "location": "美国·印第奥",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 75,
+      "name": "桑给巴尔音乐节",
+      "location": "坦桑尼亚·桑给巴尔",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 110,
+      "name": "Glastonbury",
+      "location": "英国·格拉斯顿伯里",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 111,
+      "name": "Sonar Festival",
+      "location": "西班牙·巴塞罗那",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 112,
+      "name": "Roskilde Festival",
+      "location": "丹麦·罗斯基勒",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 113,
+      "name": "Ultra Music",
+      "location": "美国·迈阿密",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 115,
+      "name": "Wacken Open Air",
+      "location": "德国·瓦肯",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 116,
+      "name": "Rock in Rio",
+      "location": "巴西·里约热内卢",
+      "months": [
+        9
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 117,
+      "name": "Exit Festival",
+      "location": "塞尔维亚·诺维萨德",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 118,
+      "name": "蒙特勒爵士音乐节",
+      "location": "瑞士·蒙特勒",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 120,
+      "name": "京都国际音乐节",
+      "location": "日本·京都",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 121,
+      "name": "沙漠音乐节",
+      "location": "摩洛哥·马拉喀什",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 122,
+      "name": "冰岛电波音乐节",
+      "location": "冰岛·雷克雅未克",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 124,
+      "name": "新加坡海滩电音节",
+      "location": "新加坡·圣淘沙",
+      "months": [
+        9
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 513,
+      "name": "蒙特勒冬季爵士",
+      "location": "瑞士·蒙特勒",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 514,
+      "name": "东京迷幻爵士节",
+      "location": "日本·东京",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 515,
+      "name": "布拉格信号音乐节",
+      "location": "捷克·布拉格",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 516,
+      "name": "布里斯班电音节",
+      "location": "澳大利亚·布里斯班",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 33,
+      "name": "濑户内海艺术节",
+      "location": "日本·直岛",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 34,
+      "name": "越后妻有大地艺术节",
+      "location": "日本·越后汤泽",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 35,
+      "name": "威尼斯双年展",
+      "location": "意大利·威尼斯",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 36,
+      "name": "卡塞尔文献展",
+      "location": "德国·卡塞尔",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 37,
+      "name": "明斯特雕塑展",
+      "location": "德国·明斯特",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 58,
+      "name": "爱丁堡边缘艺术节",
+      "location": "英国·爱丁堡",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 130,
+      "name": "阿维尼翁戏剧节",
+      "location": "法国·阿维尼翁",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 131,
+      "name": "悉尼灯光节",
+      "location": "澳大利亚·悉尼",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 133,
+      "name": "约翰内斯堡艺博会",
+      "location": "南非·约翰内斯堡",
+      "months": [
+        9
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 134,
+      "name": "横滨三年展",
+      "location": "日本·横滨",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 519,
+      "name": "新西兰艺术节",
+      "location": "新西兰·惠灵顿",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 39,
+      "name": "火人节",
+      "location": "美国·黑岩沙漠",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 40,
+      "name": "番茄大战",
+      "location": "西班牙·布尼奥尔",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 41,
+      "name": "奶酪滚坡节",
+      "location": "英国·格洛斯特",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 42,
+      "name": "猴子自助餐节",
+      "location": "泰国·华富里",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 44,
+      "name": "橘子大战",
+      "location": "意大利·伊夫雷亚",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 53,
+      "name": "安哥拉监狱牛仔竞技",
+      "location": "美国·路易斯安那",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 150,
+      "name": "爱尔兰Cosplay大赛",
+      "location": "爱尔兰·都柏林",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 151,
+      "name": "巴伐利亚泥地赛跑",
+      "location": "德国·韦特劳",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 154,
+      "name": "秘鲁豚鼠选美节",
+      "location": "秘鲁·瓦拉斯",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 155,
+      "name": "英国哑剧赛跑",
+      "location": "英国·伊尔克利",
+      "months": [
+        9
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 157,
+      "name": "苏格兰泥地游泳赛",
+      "location": "英国·斯特灵",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 158,
+      "name": "爱尔兰山羊之王加冕",
+      "location": "爱尔兰·基拉尼",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 160,
+      "name": "佛罗伦萨无规则赛",
+      "location": "意大利·佛罗伦萨",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 161,
+      "name": "鸵鸟赛跑节",
+      "location": "南非·奥茨胡恩",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 162,
+      "name": "布达佩斯泥地节",
+      "location": "匈牙利·维拉尼",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 521,
+      "name": "加拿大松鼠日",
+      "location": "加拿大·艾伯塔",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 522,
+      "name": "印尼猴子面具节",
+      "location": "印尼·巴厘岛",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 523,
+      "name": "英国篝火之夜",
+      "location": "英国·刘易斯",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 524,
+      "name": "泰国泥地节",
+      "location": "泰国·黎府",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 45,
+      "name": "圣周",
+      "location": "西班牙·塞维利亚",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 46,
+      "name": "佛牙节",
+      "location": "斯里兰卡·康提",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 47,
+      "name": "开斋节",
+      "location": "土耳其·伊斯坦布尔",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 48,
+      "name": "罗瓦涅米圣诞季",
+      "location": "芬兰·罗瓦涅米",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 49,
+      "name": "晒佛节",
+      "location": "中国·塔尔寺",
+      "months": [
+        2
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 51,
+      "name": "排灯节",
+      "location": "印度·斋浦尔",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 52,
+      "name": "布施节",
+      "location": "老挝·琅勃拉邦",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 55,
+      "name": "秘鲁太阳节",
+      "location": "秘鲁·库斯科",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 60,
+      "name": "大阪天神祭",
+      "location": "日本·大阪",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 63,
+      "name": "缅甸灵灯节",
+      "location": "缅甸·仰光",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 66,
+      "name": "Timkat主显节",
+      "location": "埃塞俄比亚·贡德尔",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 67,
+      "name": "拉利贝拉圣诞",
+      "location": "埃塞俄比亚·拉利贝拉",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 71,
+      "name": "泰国素食节",
+      "location": "泰国·普吉岛",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 170,
+      "name": "白夜节",
+      "location": "俄罗斯·圣彼得堡",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 171,
+      "name": "麦加朝觐",
+      "location": "沙特·麦加",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 173,
+      "name": "印度大壶节",
+      "location": "印度·阿拉哈巴德",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 174,
+      "name": "日本七五三节",
+      "location": "日本·东京",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 175,
+      "name": "老挝宋干节",
+      "location": "老挝·万象",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 525,
+      "name": "逾越节",
+      "location": "以色列·耶路撒冷",
+      "months": [
+        4
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 526,
+      "name": "瓜达卢佩圣母节",
+      "location": "墨西哥·墨西哥城",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 527,
+      "name": "埃塞俄比亚圣诞",
+      "location": "埃塞俄比亚·拉利贝拉",
+      "months": [
+        1
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 528,
+      "name": "那空潘水的蜡烛节",
+      "location": "泰国·那空潘",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 529,
+      "name": "巴厘岛神庙庆典",
+      "location": "印尼·巴厘岛",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 600,
+      "name": "旧金山Pride",
+      "location": "美国·旧金山",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 601,
+      "name": "世界裸体骑行",
+      "location": "英国·伦敦",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 602,
+      "name": "旧金山爱的盛夏裸体游行",
+      "location": "美国·旧金山",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 603,
+      "name": "柏林克里斯托弗街日",
+      "location": "德国·柏林",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 604,
+      "name": "圣保罗Pride",
+      "location": "巴西·圣保罗",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 605,
+      "name": "马德里Orgullo",
+      "location": "西班牙·马德里",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 606,
+      "name": "台北Pride",
+      "location": "中国·台北",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 607,
+      "name": "阿姆斯特丹Pride",
+      "location": "荷兰·阿姆斯特丹",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 608,
+      "name": "波特兰自行车裸骑",
+      "location": "美国·波特兰",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 609,
+      "name": "纽约Pride",
+      "location": "美国·纽约",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 610,
+      "name": "伦敦Pride",
+      "location": "英国·伦敦",
+      "months": [
+        7
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 611,
+      "name": "巴黎Pride",
+      "location": "法国·巴黎",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 612,
+      "name": "悉尼Mardi Gras",
+      "location": "澳大利亚·悉尼",
+      "months": [
+        3
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 613,
+      "name": "蒙特利尔Pride",
+      "location": "加拿大·蒙特利尔",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 614,
+      "name": "泰国Pride",
+      "location": "泰国·曼谷",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 615,
+      "name": "墨西哥Pride",
+      "location": "墨西哥·墨西哥城",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 616,
+      "name": "柏林色情电影节",
+      "location": "德国·柏林",
+      "months": [
+        10
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 617,
+      "name": "日本虹色游行",
+      "location": "日本·东京",
+      "months": [
+        5
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 618,
+      "name": "奥斯陆Pride",
+      "location": "挪威·奥斯陆",
+      "months": [
+        6
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 619,
+      "name": "哥本哈根Pride",
+      "location": "丹麦·哥本哈根",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 620,
+      "name": "开普敦Pride",
+      "location": "南非·开普敦",
+      "months": [
+        11
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 621,
+      "name": "世界内衣骑行",
+      "location": "英国·伦敦",
+      "months": [
+        8
+      ],
+      "source": null,
+      "hasEnglish": false,
+      "contains2026": false,
+      "dateStatus": "not independently verified",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1007,
+      "name": "苏罗瓦节 Surova",
+      "location": "保加利亚·佩尔尼克地区",
+      "months": [
+        1
+      ],
+      "source": "https://ich.unesco.org/en/RL/surova-folk-feast-in-pernik-region-00968",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1008,
+      "name": "勒琴山谷假面节 Tschäggättä",
+      "location": "瑞士·勒琴山谷",
+      "months": [
+        2
+      ],
+      "source": "https://www.loetschental.ch/en/pleasure-culture/tschaeggaettae-loetschental-136",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1009,
+      "name": "伊查佩克内节 Ichapekene Piesta",
+      "location": "玻利维亚·圣伊格纳西奥德莫克索斯",
+      "months": [
+        5,
+        7
+      ],
+      "source": "https://ich.unesco.org/en/RL/ichapekene-piesta-the-biggest-festival-of-san-ignacio-de-moxos-00627?RL=00627",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1010,
+      "name": "帕图姆节 La Patum de Berga",
+      "location": "西班牙·贝尔加",
+      "months": [
+        5
+      ],
+      "source": "https://www.spain.info/en/calendar/fiesta-patum-berga/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1011,
+      "name": "戈罗卡大会 Goroka Show",
+      "location": "巴布亚新几内亚·戈罗卡",
+      "months": [
+        9
+      ],
+      "source": "https://papuanewguinea.travel/events/goroka-show/",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1012,
+      "name": "设得兰火祭 Up Helly Aa",
+      "location": "英国·设得兰群岛勒威克",
+      "months": [
+        1
+      ],
+      "source": "https://www.shetland.org/visit/events/lerwick-uha",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1013,
+      "name": "比斯凯特节 Bisket Jatra",
+      "location": "尼泊尔·巴克塔普尔",
+      "months": [
+        4
+      ],
+      "source": "https://www.film.gov.np/media/filmgov/uploads/Filming_in_Nepal_final_low_res-2020_ZVpSwKx.pdf#page=184",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1014,
+      "name": "安提瓜圣周 Holy Week in Antigua Guatemala",
+      "location": "危地马拉·安提瓜",
+      "months": [
+        3,
+        4
+      ],
+      "source": "https://visitguatemala.gt/en/blog/holy-week-antigua-guatemala/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1015,
+      "name": "圣潘乔节 Fiesta de San Pacho",
+      "location": "哥伦比亚·基布多",
+      "months": [
+        9,
+        10
+      ],
+      "source": "https://ich.unesco.org/fr/RL/le-festival-de-saint-francois-d-assise-quibdo-00640",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1016,
+      "name": "芒通柠檬节 Fête du Citron",
+      "location": "法国·芒通",
+      "months": [
+        2
+      ],
+      "source": "https://www.fete-du-citron.com/-programme-.html",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1017,
+      "name": "普诺圣烛节 Virgen de la Candelaria",
+      "location": "秘鲁·普诺",
+      "months": [
+        2
+      ],
+      "source": "https://ich.unesco.org/fr/RL/la-fete-de-la-virgen-de-la-candelaria-de-puno-00956",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1018,
+      "name": "强卡努节 Junkanoo",
+      "location": "巴哈马·拿骚",
+      "months": [
+        1,
+        12
+      ],
+      "source": "https://www.bahamas.com/fr/blog/junkanoo-in-the-bahamas-the-music-groups-and-christmas-celebrations",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "mixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1019,
+      "name": "青森睡魔祭 Aomori Nebuta Festival",
+      "location": "日本·青森",
+      "months": [
+        8
+      ],
+      "source": "https://aomori-tourism.com/en/spot/detail_15.html",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1020,
+      "name": "高山春祭 Takayama Spring Festival",
+      "location": "日本·高山",
+      "months": [
+        4
+      ],
+      "source": "https://www.japan.travel/en/spot/151/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1021,
+      "name": "高山秋祭 Takayama Autumn Festival",
+      "location": "日本·高山",
+      "months": [
+        10
+      ],
+      "source": "https://www.hida.jp/french/festivalsandevents/4000382.html",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1022,
+      "name": "星雪节 Qoyllur Rit’i Pilgrimage",
+      "location": "秘鲁·库斯科地区（参考城市）",
+      "months": [
+        5,
+        6
+      ],
+      "source": "https://ich.unesco.org/fr/RL/le-pelerinage-au-sanctuaire-du-seigneur-de-qoyllurit-i-00567?RL=00567",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1023,
+      "name": "拉蒂拉纳节 Fiesta de La Tirana",
+      "location": "智利·拉蒂拉纳",
+      "months": [
+        7
+      ],
+      "source": "https://chile.travel/en/events/la-tirana-2026/",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1024,
+      "name": "帕林廷斯民俗节 Festival de Parintins",
+      "location": "巴西·帕林廷斯",
+      "months": [
+        6
+      ],
+      "source": "https://festivaldeparintins.art.br/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1025,
+      "name": "伏都文化节 Vodun Days",
+      "location": "贝宁·维达",
+      "months": [
+        1
+      ],
+      "source": "https://vodundays.bj/en/about-us-vodun-days/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1026,
+      "name": "真十字架节 Meskel",
+      "location": "埃塞俄比亚·亚的斯亚贝巴",
+      "months": [
+        9
+      ],
+      "source": "https://ich.unesco.org/en/RL/demera-bonfire-lighting-that-marks-the-end-of-the-annual-finding-of-the-true-holy-cross-of-jesus-christ-celebrations-00858",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1027,
+      "name": "长洲太平清醮 Cheung Chau Bun Festival",
+      "location": "中国·香港长洲",
+      "months": [
+        4,
+        5
+      ],
+      "source": "https://www.discoverhongkong.com/eng/neighbourhoods/outlying-islands/cheung-chau-island-hopping.html",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1028,
+      "name": "大宝森节 Thaipusam at Batu Caves",
+      "location": "马来西亚·黑风洞",
+      "months": [
+        1,
+        2
+      ],
+      "source": "https://www.malaysia.travel/index.php/events/thaipusam-4",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1029,
+      "name": "普里神车节 Ratha Jatra",
+      "location": "印度·普里",
+      "months": [
+        6,
+        7
+      ],
+      "source": "https://odishatourism.gov.in/en/best-time-to-visit",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1030,
+      "name": "杜尔迦女神节 Durga Puja",
+      "location": "印度·加尔各答",
+      "months": [
+        9,
+        10
+      ],
+      "source": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1031,
+      "name": "圣血巡游 Procession of the Holy Blood",
+      "location": "比利时·布鲁日",
+      "months": [
+        5
+      ],
+      "source": "https://www.bloedprocessiebrugge.be/en/practical-information",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1032,
+      "name": "葡萄酒大战 Batalla del Vino",
+      "location": "西班牙·阿罗",
+      "months": [
+        6
+      ],
+      "source": "https://www.spain.info/en/destination/haro/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1033,
+      "name": "哥特文化聚会 Wave-Gotik-Treffen",
+      "location": "德国·莱比锡",
+      "months": [
+        5
+      ],
+      "source": "https://wavegotik.de/english/info/info.php",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1034,
+      "name": "雨林世界音乐节 Rainforest World Music Festival",
+      "location": "马来西亚·砂拉越文化村",
+      "months": [
+        6
+      ],
+      "source": "https://rwmf.net/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1035,
+      "name": "丹赛鬼面节 Phi Ta Khon",
+      "location": "泰国·黎府丹赛",
+      "months": [
+        6,
+        7
+      ],
+      "source": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/512704",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1036,
+      "name": "犀鸟节 Hornbill Festival",
+      "location": "印度·那加兰邦基萨马",
+      "months": [
+        12
+      ],
+      "source": "https://ipr.nagaland.gov.in/index.php/niis-news/president-murmu-highlights-nagalands-cultural-heritage-unity-and-sustainable-development-at-27th-hornbill-festival",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1037,
+      "name": "布雷根茨艺术节 Bregenz Festival",
+      "location": "奥地利·布雷根茨",
+      "months": [
+        7,
+        8
+      ],
+      "source": "https://bregenzerfestspiele.com/en/2027-festival-programme",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1038,
+      "name": "乌罗尔艺术节 Oerol Festival",
+      "location": "荷兰·泰尔斯海灵岛",
+      "months": [
+        6
+      ],
+      "source": "https://oerol.nl/en/faq/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1039,
+      "name": "加尔玛节 Garma Festival",
+      "location": "澳大利亚·阿纳姆地古尔库拉（参考地区）",
+      "months": [
+        7,
+        8
+      ],
+      "source": "https://yyf.com.au/garma-festival/about-garma-festival/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1040,
+      "name": "鹿特丹夏季狂欢节 Rotterdam Summer Carnival",
+      "location": "荷兰·鹿特丹",
+      "months": [
+        7
+      ],
+      "source": "https://www.zomercarnaval.org/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1041,
+      "name": "保宁泥浆节 Boryeong Mud Festival",
+      "location": "韩国·保宁大川海滩",
+      "months": [
+        7,
+        8
+      ],
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=586&vcontsId=96386",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1042,
+      "name": "陆地跳水仪式 Naghol / Land Diving",
+      "location": "瓦努阿图·彭特科斯特岛",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1043,
+      "name": "卡诺杜巴尔节 Durbar in Kano",
+      "location": "尼日利亚·卡诺",
+      "months": [
+        3,
+        5
+      ],
+      "source": "https://ich.unesco.org/en/decisions/19.COM/7.B.51",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1044,
+      "name": "沃莱塔新年 Gifaataa",
+      "location": "埃塞俄比亚·沃莱塔索多",
+      "months": [
+        9,
+        10
+      ],
+      "source": "https://ich.unesco.org/en/RL/gifaataa-wolaita-people-new-year-festival-02315",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1045,
+      "name": "桑戈节 Sango Festival",
+      "location": "尼日利亚·奥约",
+      "months": [
+        8
+      ],
+      "source": "https://ich.unesco.org/en/RL/sango-festival-oyo-01974?RL=01974",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1046,
+      "name": "安道尔夏至火祭 Falles and Fallaires",
+      "location": "安道尔·安道尔城",
+      "months": [
+        6
+      ],
+      "source": "https://visitandorra.com/fr/activites/fallas-et-fallaires-d-andorre/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1047,
+      "name": "世界人体彩绘节意大利场 World Bodypainting Festival Italy",
+      "location": "意大利·维皮泰诺",
+      "months": [
+        7
+      ],
+      "source": "https://bodypainting-festival.com/en",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1048,
+      "name": "世界泥沼浮潜锦标赛 World Bog Snorkelling Championships",
+      "location": "英国·威尔士兰蒂德韦尔斯",
+      "months": [
+        8
+      ],
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1049,
+      "name": "塔雷加街头戏剧节 FiraTàrrega",
+      "location": "西班牙·塔雷加",
+      "months": [
+        9
+      ],
+      "source": "https://www.in-situ.info/firatarrega",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1050,
+      "name": "尼日尔河艺术节 Ségou’Art – Festival sur le Niger",
+      "location": "马里·塞古",
+      "months": [
+        2
+      ],
+      "source": "https://www.fondationfestivalsurleniger.org/segou-art/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1051,
+      "name": "非斯世界神圣音乐节 Fes Festival of World Sacred Music",
+      "location": "摩洛哥·非斯",
+      "months": [
+        6
+      ],
+      "source": "https://fesfestival.com/2026-/programme/",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1052,
+      "name": "盐水蜂炮 Yanshui Beehive Fireworks",
+      "location": "中国·台湾台南盐水",
+      "months": [
+        2
+      ],
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1053,
+      "name": "大甲妈祖绕境 Dajia Mazu Pilgrimage",
+      "location": "中国·台湾台中大甲",
+      "months": [
+        4,
+        5
+      ],
+      "source": "https://taiwangods.moi.gov.tw/html/landscape_EN/1_0011.aspx?i=39",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1054,
+      "name": "特里苏尔普拉姆节 Thrissur Pooram",
+      "location": "印度·喀拉拉特里苏尔",
+      "months": [
+        4
+      ],
+      "source": "https://www.keralatourism.org/festivalcalendar/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1055,
+      "name": "巨型煎蛋节 Fête de l’Omelette Géante",
+      "location": "法国·贝西埃尔",
+      "months": [
+        3,
+        4
+      ],
+      "source": "https://tourisme-valaigo.fr/en/bessieres/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1056,
+      "name": "阿蒂略假面节 Festival de las Máscaras de Hatillo",
+      "location": "波多黎各·阿蒂略",
+      "months": [
+        12
+      ],
+      "source": "https://www.discoverpuertorico.com/article/annual-festivals-puerto-rico",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "fixed",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1057,
+      "name": "瓦加杜古泛非电影电视节 FESPACO",
+      "location": "布基纳法索·瓦加杜古",
+      "months": [
+        3
+      ],
+      "source": "https://fespaco.bf/conditions-dinscription-et-de-selection-officielle-de-la-30e-edition-du-fespaco-2027/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1058,
+      "name": "杜兹撒哈拉节 Festival International du Sahara de Douz",
+      "location": "突尼斯·杜兹",
+      "months": [
+        12
+      ],
+      "source": "https://festivaldouz.org/fr/news/douz-festival-58-new-dates-23-26-december-2026",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1059,
+      "name": "坦坦穆塞姆节 Moussem of Tan-Tan",
+      "location": "摩洛哥·坦坦",
+      "months": [
+        10,
+        11
+      ],
+      "source": "https://snrtnews.com/fr/article/sous-le-signe-de-la-fete-de-lunite-le-moussem-de-tan-tan-annonce-ses-nouvelles-dates",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1060,
+      "name": "拉尔·沙赫巴兹·卡兰达尔乌尔斯节 Urs of Lal Shahbaz Qalandar",
+      "location": "巴基斯坦·信德省塞赫万",
+      "months": [
+        1,
+        2
+      ],
+      "source": "https://www.app.com.pk/domestic/cm-sindh-performs-closing-ceremony-of-qalandar-urs/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1061,
+      "name": "杰拉什文化艺术节 Jerash Festival of Culture and Arts",
+      "location": "约旦·杰拉什",
+      "months": [
+        7,
+        8
+      ],
+      "source": "https://fr.visitjordan.com/Wheretogo/Jerash",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1062,
+      "name": "平溪天灯节 Pingxi Sky Lantern Festival",
+      "location": "中国·台湾新北平溪",
+      "months": [
+        2
+      ],
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082039&sNo=0002019",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1063,
+      "name": "拉萨雪顿节 Shoton Festival",
+      "location": "中国·西藏拉萨",
+      "months": [
+        8,
+        9
+      ],
+      "source": "https://wlt.xizang.gov.cn/xccx/lytg/202608/t20260813_553847.html",
+      "hasEnglish": true,
+      "contains2026": true,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1064,
+      "name": "苗族姊妹节 Miao Sisters’ Meal Festival",
+      "location": "中国·贵州台江",
+      "months": [
+        4
+      ],
+      "source": "https://www.eguizhou.gov.cn/2025-03/28/c_1081638.htm",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1065,
+      "name": "江贝拉康寺节 Jambay Lhakhang Drup",
+      "location": "不丹·布姆唐",
+      "months": [
+        11
+      ],
+      "source": "https://a.storyblok.com/f/171618/x/882184a9e7/tentative_festival_dates_2027-1.pdf#page=2",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1066,
+      "name": "卡塔拉伽马节 Kataragama Esala Festival",
+      "location": "斯里兰卡·卡塔拉伽马",
+      "months": [
+        7
+      ],
+      "source": "https://www.srilanka.travel/festivals_year_around",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1067,
+      "name": "跳婴节 Fiesta del Colacho",
+      "location": "西班牙·卡斯特里略德穆尔西亚",
+      "months": [
+        5,
+        6
+      ],
+      "source": "https://www.burgos.es/provincia/cultura/fiestas/fiesta-del-colacho",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1068,
+      "name": "Boom 艺术音乐节 Boom Festival",
+      "location": "葡萄牙·伊达尼亚新镇湖区",
+      "months": [
+        7
+      ],
+      "source": "https://www.boomfestival.org/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1069,
+      "name": "背妻世界锦标赛 Wife-carrying World Championship",
+      "location": "芬兰·松卡耶尔维",
+      "months": [
+        7
+      ],
+      "source": "https://eukonkanto.fi/en/front-page",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1070,
+      "name": "空气吉他世界锦标赛 Air Guitar World Championships",
+      "location": "芬兰·奥卢",
+      "months": [
+        8
+      ],
+      "source": "https://airguitarworldchampionships.com/en/2027-schedule/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1071,
+      "name": "维斯比中世纪周 Medieval Week",
+      "location": "瑞典·维斯比",
+      "months": [
+        8
+      ],
+      "source": "https://gotland.com/events/medeltidsveckan-2026/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1072,
+      "name": "约维克维京节 Jorvik Viking Festival",
+      "location": "英国·约克",
+      "months": [
+        2
+      ],
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1073,
+      "name": "登城节 Fête de l’Escalade",
+      "location": "瑞士·日内瓦",
+      "months": [
+        12
+      ],
+      "source": "https://www.geneve.com/fr/que-faire/histoire-culture/fete-de-lescalade",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1074,
+      "name": "里昂灯光节 Fête des Lumières",
+      "location": "法国·里昂",
+      "months": [
+        12
+      ],
+      "source": "https://www.grandlyon.com/mes-services-au-quotidien/decouvrir-sortir-saerer/la-fete-des-lumieres",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1075,
+      "name": "欧里亚克街头戏剧节 Festival international de théâtre de rue d’Aurillac",
+      "location": "法国·欧里亚克",
+      "months": [
+        8
+      ],
+      "source": "https://www.aurillac.fr/festival-aurillac/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1076,
+      "name": "沙隆街头艺术节 Chalon dans la rue",
+      "location": "法国·索恩河畔沙隆",
+      "months": [
+        7
+      ],
+      "source": "https://www.chalondanslarue.com/fr/nos-activites/le-festival/presentation",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1077,
+      "name": "动力雕塑大赛 Kinetic Grand Championship",
+      "location": "美国·加利福尼亚阿卡塔",
+      "months": [
+        5
+      ],
+      "source": "https://www.visitcalifornia.com/event/kinetic-grand-championship/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1078,
+      "name": "美人鱼大游行 Mermaid Parade",
+      "location": "美国·纽约科尼岛",
+      "months": [
+        6
+      ],
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "pending",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1079,
+      "name": "全国牛仔诗歌聚会 National Cowboy Poetry Gathering",
+      "location": "美国·内华达埃尔科",
+      "months": [
+        1
+      ],
+      "source": "https://www.nationalcowboypoetrygathering.org/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    },
+    {
+      "id": 1080,
+      "name": "世界街头艺人节 World Buskers Festival",
+      "location": "新西兰·基督城",
+      "months": [
+        1
+      ],
+      "source": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "hasEnglish": true,
+      "contains2026": false,
+      "dateStatus": "announced",
+      "photoStatus": "requires file-level audit",
+      "auditStatus": "inventory only"
+    }
+  ],
+  "photoEvidence": [
+    {
+      "event": "Kurentovanje",
+      "file": "https://commons.wikimedia.org/wiki/File:Kurenti_na_Ptuju.jpg",
+      "author": "Andrejj",
+      "date": "2004-02",
+      "license": "CC BY-SA 3.0",
+      "dimensions": [
+        2048,
+        1360
+      ]
+    },
+    {
+      "event": "Kurentovanje",
+      "file": "https://commons.wikimedia.org/wiki/File:Kurentovanje_Ptuj_2023_Kurent_with_handkerchiefs.jpg",
+      "author": "Salome mi",
+      "date": "2023-02-18",
+      "license": "CC BY-SA 4.0",
+      "dimensions": [
+        3024,
+        4032
+      ]
+    },
+    {
+      "event": "Goroka Show",
+      "file": "https://commons.wikimedia.org/wiki/File:Goroka_Show_-_Lastra.jpg",
+      "author": "Anselmo Lastra",
+      "date": "2007-09-14",
+      "license": "CC BY 2.0",
+      "dimensions": [
+        2000,
+        1333
+      ]
+    }
+  ]
+}
