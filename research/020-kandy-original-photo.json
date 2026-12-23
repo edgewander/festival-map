@@ -1,0 +1,43 @@
+{
+  "checked": "2026-12-24",
+  "published": false,
+  "records": [
+    {
+      "en": "Kandy Esala Perahera",
+      "zh": "康提佛牙节",
+      "country": "Sri Lanka",
+      "place": "Kandy",
+      "months": [
+        7,
+        8
+      ],
+      "start": null,
+      "end": null,
+      "dateStatus": "official_2027_pending",
+      "estimatedWindow": [
+        "2027-08-07",
+        "2027-08-17"
+      ],
+      "estimateSource": "https://www.destinationceylon.com/kandy-esala-perahera/",
+      "previousOfficialDates": [
+        "2026-08-18",
+        "2026-08-28"
+      ],
+      "source": "https://sridaladamaligawa.lk/kandy-esala-perahera/",
+      "calendarSource": "https://www.moha.gov.lk/web/images/latest_document/government_holidays/2027/2027_E_1793874668.pdf",
+      "zhDescription": "为礼敬佛牙舍利而举行的年度宗教庆典，夜间巡游汇集传统舞者、鼓手与宗教仪式。",
+      "enDescription": "An annual religious festival honouring the Sacred Tooth Relic, with nighttime processions featuring traditional dancers, drummers and religious ceremonies.",
+      "photo": {
+        "originalFilename": "斯里兰卡 康提佛牙节.webp",
+        "source": "Project owner's original photograph supplied in chat",
+        "license": "Copyright retained by photographer; permission granted for festival-map website use",
+        "captureDate": null,
+        "captionZh": "康提佛牙节夜间舞蹈与鼓乐巡游",
+        "captionEn": "Dancers and drummers in the nighttime Kandy Esala Perahera procession",
+        "assetStatus": "received_in_chat_not_uploaded",
+        "visualReview": "completed"
+      }
+    }
+  ],
+  "dedupStatus": "repository-wide matching pending"
+}
