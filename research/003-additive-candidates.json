@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-23",
+  "policy": "Additive candidate collection; not final ratings or publication. Prior discussion sources require verification. No numeric scores until sufficient evidence.",
+  "candidates": [
+    {
+      "zh": "苏罗瓦节",
+      "en": "Surova",
+      "country": "保加利亚",
+      "highlight": "村落夜间假面篝火",
+      "source": "prior 001",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "库伦特狂欢节",
+      "en": "Kurentovanje",
+      "country": "斯洛文尼亚",
+      "highlight": "牛铃假面迎春",
+      "source": "prior 001",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "勒琴山谷假面节",
+      "en": "Tschäggättä",
+      "country": "瑞士",
+      "highlight": "雪地木雕假面",
+      "source": "prior 001",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "男鹿柴灯祭",
+      "en": "Namahage Sedo",
+      "country": "日本",
+      "highlight": "雪夜鬼面神社",
+      "source": "prior 002",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "伊查佩克内节",
+      "en": "Ichapekene Piesta",
+      "country": "玻利维亚",
+      "highlight": "假面舞与巴洛克音乐",
+      "source": "prior 002",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "帕图姆节",
+      "en": "La Patum",
+      "country": "西班牙",
+      "highlight": "广场火焰舞",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "戈罗卡大会",
+      "en": "Goroka Show",
+      "country": "巴布亚新几内亚",
+      "highlight": "部落歌舞服饰",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "设得兰火祭",
+      "en": "Up Helly Aa",
+      "country": "英国",
+      "highlight": "火炬长船",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "格雷沃尔节",
+      "en": "Guérewol",
+      "country": "尼日尔",
+      "highlight": "求偶舞蹈；访问条件待核",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "陆地跳水仪式",
+      "en": "Naghol",
+      "country": "瓦努阿图",
+      "highlight": "传统高台跳跃",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "比斯凯特节",
+      "en": "Bisket Jatra",
+      "country": "尼泊尔",
+      "highlight": "神车巡游",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "卡诺杜巴尔节",
+      "en": "Durbar",
+      "country": "尼日利亚",
+      "highlight": "宫廷骑马巡游",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2024?hub=66489",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "危地马拉圣周",
+      "en": "Semana Santa",
+      "country": "危地马拉",
+      "highlight": "花毯与宗教巡游",
+      "source": "https://www.unesco.org/en/articles/intangible-cultural-heritage-unesco-inscribes-47-elements",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "沃莱塔新年",
+      "en": "Gifaataa",
+      "country": "埃塞俄比亚",
+      "highlight": "篝火歌舞骑马",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2025",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "桑戈节",
+      "en": "Sango Festival",
+      "country": "尼日利亚",
+      "highlight": "约鲁巴仪式鼓乐",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2023?hub=79845",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "鹿特丹夏季狂欢节",
+      "en": "Rotterdam Summer Carnival",
+      "country": "荷兰",
+      "highlight": "跨文化街头巡游",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2023?hub=79845",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "圣潘乔节",
+      "en": "San Pacho",
+      "country": "哥伦比亚",
+      "highlight": "非裔社区巡游与河流仪式",
+      "source": "https://ich.unesco.org/doc/src/Leaflet-2012_inscriptions-EN.pdf",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "芒通柠檬节",
+      "en": "Fête du Citron",
+      "country": "法国",
+      "highlight": "巨型柑橘雕塑",
+      "source": "https://www.nationalgeographic.com/travel/article/quirky-coastal-celebrations-around-the-world",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "普诺圣烛节",
+      "en": "Candelaria",
+      "country": "秘鲁",
+      "highlight": "高原集体舞蹈",
+      "source": "https://www.nationalgeographic.com/travel/article/quirky-coastal-celebrations-around-the-world",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "比利牛斯夏至火祭",
+      "en": "Pyrenean fire festivals",
+      "country": "安道尔/法国/西班牙",
+      "highlight": "山间火炬下行",
+      "source": "https://www.youtube.com/watch?v=PcUd9AShVyc",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "巴哈马强卡努",
+      "en": "Junkanoo",
+      "country": "巴哈马",
+      "highlight": "大型手工服饰与街舞",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2023?hub=66369",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "加尔玛节",
+      "en": "Garma",
+      "country": "澳大利亚",
+      "highlight": "原住民艺术与文化交流",
+      "source": "https://www.australia.com/en/things-to-do/aboriginal-australia/indigenous-art-experiences.html",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "青森睡魔祭",
+      "en": "Aomori Nebuta",
+      "country": "日本",
+      "highlight": "巨型发光灯车",
+      "source": "https://www.bunka.go.jp/english/report/publication/pdf/pamphlet_en_05.pdf",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "高山春祭",
+      "en": "Takayama Spring Festival",
+      "country": "日本",
+      "highlight": "传统山车",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    },
+    {
+      "zh": "高山秋祭",
+      "en": "Takayama Autumn Festival",
+      "country": "日本",
+      "highlight": "传统山车",
+      "source": "prior discussion",
+      "status": "candidate",
+      "score": null
+    }
+  ]
+}
