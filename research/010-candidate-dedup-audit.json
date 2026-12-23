@@ -1,0 +1,878 @@
+{
+  "method": "Normalized name substring comparison against index.html and expansion-02/03; matches are provisional, unmatched aliases require manual review; no deletion or publication",
+  "records": [
+    {
+      "en": "Surova",
+      "zh": "苏罗瓦节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "保加利亚",
+      "source": "prior 001",
+      "highlight": "村落夜间假面篝火",
+      "match": true
+    },
+    {
+      "en": "Kurentovanje",
+      "zh": "库伦特狂欢节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "斯洛文尼亚",
+      "source": "prior 001",
+      "highlight": "牛铃假面迎春",
+      "match": true
+    },
+    {
+      "en": "Tschäggättä",
+      "zh": "勒琴山谷假面节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "瑞士",
+      "source": "prior 001",
+      "highlight": "雪地木雕假面",
+      "match": true
+    },
+    {
+      "en": "Namahage Sedo",
+      "zh": "男鹿柴灯祭",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "日本",
+      "source": "prior 002",
+      "highlight": "雪夜鬼面神社",
+      "match": true
+    },
+    {
+      "en": "Ichapekene Piesta",
+      "zh": "伊查佩克内节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "玻利维亚",
+      "source": "prior 002",
+      "highlight": "假面舞与巴洛克音乐",
+      "match": true
+    },
+    {
+      "en": "La Patum",
+      "zh": "帕图姆节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "西班牙",
+      "source": "prior discussion",
+      "highlight": "广场火焰舞",
+      "match": true
+    },
+    {
+      "en": "Goroka Show",
+      "zh": "戈罗卡大会",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "巴布亚新几内亚",
+      "source": "prior discussion",
+      "highlight": "部落歌舞服饰",
+      "match": true
+    },
+    {
+      "en": "Up Helly Aa",
+      "zh": "设得兰火祭",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "英国",
+      "source": "prior discussion",
+      "highlight": "火炬长船",
+      "match": true
+    },
+    {
+      "en": "Guérewol",
+      "zh": "格雷沃尔节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "尼日尔",
+      "source": "prior discussion",
+      "highlight": "求偶舞蹈；访问条件待核",
+      "match": false
+    },
+    {
+      "en": "Naghol",
+      "zh": "陆地跳水仪式",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "瓦努阿图",
+      "source": "prior discussion",
+      "highlight": "传统高台跳跃",
+      "match": true
+    },
+    {
+      "en": "Bisket Jatra",
+      "zh": "比斯凯特节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "尼泊尔",
+      "source": "prior discussion",
+      "highlight": "神车巡游",
+      "match": true
+    },
+    {
+      "en": "Durbar",
+      "zh": "卡诺杜巴尔节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "尼日利亚",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2024?hub=66489",
+      "highlight": "宫廷骑马巡游",
+      "match": true
+    },
+    {
+      "en": "Semana Santa",
+      "zh": "危地马拉圣周",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "危地马拉",
+      "source": "https://www.unesco.org/en/articles/intangible-cultural-heritage-unesco-inscribes-47-elements",
+      "highlight": "花毯与宗教巡游",
+      "match": false
+    },
+    {
+      "en": "Gifaataa",
+      "zh": "沃莱塔新年",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "埃塞俄比亚",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2025",
+      "highlight": "篝火歌舞骑马",
+      "match": true
+    },
+    {
+      "en": "Sango Festival",
+      "zh": "桑戈节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "尼日利亚",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2023?hub=79845",
+      "highlight": "约鲁巴仪式鼓乐",
+      "match": true
+    },
+    {
+      "en": "Rotterdam Summer Carnival",
+      "zh": "鹿特丹夏季狂欢节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "荷兰",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2023?hub=79845",
+      "highlight": "跨文化街头巡游",
+      "match": true
+    },
+    {
+      "en": "San Pacho",
+      "zh": "圣潘乔节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "哥伦比亚",
+      "source": "https://ich.unesco.org/doc/src/Leaflet-2012_inscriptions-EN.pdf",
+      "highlight": "非裔社区巡游与河流仪式",
+      "match": true
+    },
+    {
+      "en": "Fête du Citron",
+      "zh": "芒通柠檬节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "法国",
+      "source": "https://www.nationalgeographic.com/travel/article/quirky-coastal-celebrations-around-the-world",
+      "highlight": "巨型柑橘雕塑",
+      "match": true
+    },
+    {
+      "en": "Candelaria",
+      "zh": "普诺圣烛节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "秘鲁",
+      "source": "https://www.nationalgeographic.com/travel/article/quirky-coastal-celebrations-around-the-world",
+      "highlight": "高原集体舞蹈",
+      "match": true
+    },
+    {
+      "en": "Pyrenean fire festivals",
+      "zh": "比利牛斯夏至火祭",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "安道尔/法国/西班牙",
+      "source": "https://www.youtube.com/watch?v=PcUd9AShVyc",
+      "highlight": "山间火炬下行",
+      "match": false
+    },
+    {
+      "en": "Junkanoo",
+      "zh": "巴哈马强卡努",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "巴哈马",
+      "source": "https://www.unesco.org/en/intangible-cultural-heritage/committee-2023?hub=66369",
+      "highlight": "大型手工服饰与街舞",
+      "match": true
+    },
+    {
+      "en": "Garma",
+      "zh": "加尔玛节",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "澳大利亚",
+      "source": "https://www.australia.com/en/things-to-do/aboriginal-australia/indigenous-art-experiences.html",
+      "highlight": "原住民艺术与文化交流",
+      "match": true
+    },
+    {
+      "en": "Aomori Nebuta",
+      "zh": "青森睡魔祭",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "日本",
+      "source": "https://www.bunka.go.jp/english/report/publication/pdf/pamphlet_en_05.pdf",
+      "highlight": "巨型发光灯车",
+      "match": true
+    },
+    {
+      "en": "Takayama Spring Festival",
+      "zh": "高山春祭",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "日本",
+      "source": "prior discussion",
+      "highlight": "传统山车",
+      "match": true
+    },
+    {
+      "en": "Takayama Autumn Festival",
+      "zh": "高山秋祭",
+      "sourceFile": "research/003-additive-candidates.json",
+      "location": "日本",
+      "source": "prior discussion",
+      "highlight": "传统山车",
+      "match": true
+    },
+    {
+      "en": "AfrikaBurn",
+      "zh": "南非AfrikaBurn",
+      "sourceFile": "research/004-alternative-candidates.json",
+      "location": "South Africa",
+      "source": "https://www.afrikaburn.com/the-organisation/about/",
+      "highlight": null,
+      "match": true
+    },
+    {
+      "en": "Nowhere",
+      "zh": "西班牙Nowhere",
+      "sourceFile": "research/004-alternative-candidates.json",
+      "location": "Spain",
+      "source": "https://www.goingnowhere.org/event/",
+      "highlight": null,
+      "match": false
+    },
+    {
+      "en": "World Bodypainting Festival",
+      "zh": "世界人体彩绘艺术节",
+      "sourceFile": "research/004-alternative-candidates.json",
+      "location": "Multiple countries",
+      "source": "https://bodypainting-festival.com/en",
+      "highlight": null,
+      "match": true
+    },
+    {
+      "en": "World Bog Snorkelling Championship",
+      "zh": "世界泥沼浮潜锦标赛",
+      "sourceFile": "research/004-alternative-candidates.json",
+      "location": "Wales, UK",
+      "source": "https://entry.green-events.co.uk/?wbs_main=",
+      "highlight": null,
+      "match": true
+    },
+    {
+      "en": "FiraTàrrega",
+      "zh": "塔雷加街头戏剧节",
+      "sourceFile": "research/004-alternative-candidates.json",
+      "location": "Spain",
+      "source": "https://patrimoni.gencat.cat/en/collection/fira-de-teatre-al-carrer-de-tarrega",
+      "highlight": null,
+      "match": true
+    },
+    {
+      "en": "Rainforest World Music Festival",
+      "zh": "雨林世界音乐节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "马来西亚·砂拉越",
+      "source": "https://rwmf.net/",
+      "highlight": "雨林环境中的跨文化音乐与工作坊",
+      "match": true
+    },
+    {
+      "en": "Festival au Désert / Festival sur le Niger",
+      "zh": "尼日尔河艺术节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "马里·塞古",
+      "source": "https://festivalsegou.org/",
+      "highlight": "河畔音乐与艺术；仅研究塞古活动",
+      "match": true
+    },
+    {
+      "en": "Fes Festival of World Sacred Music",
+      "zh": "非斯世界神圣音乐节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "摩洛哥·非斯",
+      "source": "https://fesfestival.com/",
+      "highlight": "历史建筑中的跨宗教音乐",
+      "match": true
+    },
+    {
+      "en": "Boryeong Mud Festival",
+      "zh": "保宁泥浆节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "韩国·保宁",
+      "source": "https://www.mudfestival.or.kr/",
+      "highlight": "集体泥浆游戏",
+      "match": true
+    },
+    {
+      "en": "Phi Ta Khon",
+      "zh": "鬼面节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "泰国·丹赛",
+      "source": "https://www.tourismthailand.org/",
+      "highlight": "彩绘鬼面与村落巡游",
+      "match": true
+    },
+    {
+      "en": "Yanshui Beehive Fireworks",
+      "zh": "盐水蜂炮",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "中国台湾·台南",
+      "source": "https://www.taiwan.net.tw/",
+      "highlight": "密集蜂炮与民间信仰；风险独立核查",
+      "match": true
+    },
+    {
+      "en": "Dajia Mazu Pilgrimage",
+      "zh": "大甲妈祖绕境",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "中国台湾",
+      "source": "https://www.taiwan.net.tw/",
+      "highlight": "长距离社区朝圣",
+      "match": true
+    },
+    {
+      "en": "Kumbh Mela alternative: Thrissur Pooram",
+      "zh": "特里苏尔普拉姆节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "印度·喀拉拉",
+      "source": "https://www.keralatourism.org/",
+      "highlight": "大型鼓乐与仪式；动物福利待查",
+      "match": true
+    },
+    {
+      "en": "Hornbill Festival",
+      "zh": "犀鸟节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "印度·那加兰邦",
+      "source": "https://tourism.nagaland.gov.in/",
+      "highlight": "多民族歌舞与传统竞技",
+      "match": true
+    },
+    {
+      "en": "Bregenz Festival",
+      "zh": "布雷根茨艺术节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "奥地利",
+      "source": "https://bregenzerfestspiele.com/",
+      "highlight": "湖上巨型歌剧舞台",
+      "match": true
+    },
+    {
+      "en": "Oerol",
+      "zh": "乌罗尔艺术节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "荷兰·泰尔斯海灵岛",
+      "source": "https://oerol.nl/",
+      "highlight": "岛屿景观中的场域戏剧",
+      "match": true
+    },
+    {
+      "en": "Festival of the Giant Omelette",
+      "zh": "巨型煎蛋节",
+      "sourceFile": "research/005-discovery-leads.json",
+      "location": "法国·贝西埃尔",
+      "source": "https://www.bessieres.fr/",
+      "highlight": "集体烹饪与社区聚餐",
+      "match": true
+    },
+    {
+      "en": "Qoyllur Rit'i",
+      "zh": "星雪节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "秘鲁·库斯科地区",
+      "source": null,
+      "highlight": "高山朝圣、舞蹈与安第斯信仰",
+      "match": true
+    },
+    {
+      "en": "Fiesta de la Tirana",
+      "zh": "拉蒂拉纳节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "智利·塔拉帕卡",
+      "source": null,
+      "highlight": "沙漠村镇的宗教舞蹈与假面",
+      "match": true
+    },
+    {
+      "en": "Festival de las Máscaras de Hatillo",
+      "zh": "阿蒂略假面节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "波多黎各",
+      "source": null,
+      "highlight": "怪诞服饰与街头巡游",
+      "match": true
+    },
+    {
+      "en": "Festival de Barriletes Gigantes",
+      "zh": "巨型风筝节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "危地马拉·苏姆潘戈",
+      "source": null,
+      "highlight": "亡灵纪念与巨型纸风筝",
+      "match": true
+    },
+    {
+      "en": "Festival de Parintins",
+      "zh": "帕林廷斯民俗节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "巴西·亚马孙州",
+      "source": null,
+      "highlight": "两大民俗团队的巨型舞台竞演",
+      "match": true
+    },
+    {
+      "en": "FESPACO",
+      "zh": "瓦加杜古泛非电影电视节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "布基纳法索",
+      "source": null,
+      "highlight": "非洲电影与城市文化聚会",
+      "match": true
+    },
+    {
+      "en": "Festival of the Sahara",
+      "zh": "杜兹撒哈拉节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "突尼斯",
+      "source": null,
+      "highlight": "沙漠传统竞技与游牧文化",
+      "match": true
+    },
+    {
+      "en": "Moussem of Tan-Tan",
+      "zh": "坦坦穆塞姆节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "摩洛哥",
+      "source": null,
+      "highlight": "游牧民族聚会与传统歌舞",
+      "match": true
+    },
+    {
+      "en": "Meskel",
+      "zh": "真十字架节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "埃塞俄比亚",
+      "source": null,
+      "highlight": "大型篝火与宗教歌舞",
+      "match": true
+    },
+    {
+      "en": "Fête du Vodoun / Vodun Days",
+      "zh": "伏都文化节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "贝宁·维达",
+      "source": null,
+      "highlight": "宗教音乐、舞蹈及公开仪式",
+      "match": true
+    },
+    {
+      "en": "World Nomad Games",
+      "zh": "世界游牧民族运动会",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "举办地随届次变化",
+      "source": null,
+      "highlight": "传统马术与游牧竞技",
+      "match": false
+    },
+    {
+      "en": "Kyrgyz traditional horse games",
+      "zh": "吉尔吉斯传统马术节庆",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "吉尔吉斯斯坦",
+      "source": null,
+      "highlight": "待定位具体公开节庆",
+      "match": false
+    },
+    {
+      "en": "Shab-e-Barat at Sufi shrines",
+      "zh": "苏菲圣陵公开纪念活动",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "巴基斯坦",
+      "source": null,
+      "highlight": "待定位具体圣陵与公开活动",
+      "match": false
+    },
+    {
+      "en": "Urs of Lal Shahbaz Qalandar",
+      "zh": "拉尔·沙赫巴兹·卡兰达尔乌尔斯节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "巴基斯坦·塞赫万",
+      "source": null,
+      "highlight": "苏菲朝圣与达玛尔舞",
+      "match": true
+    },
+    {
+      "en": "Jerash Festival",
+      "zh": "杰拉什文化艺术节",
+      "sourceFile": "research/006-regional-leads.json",
+      "location": "约旦",
+      "source": null,
+      "highlight": "古罗马遗址中的音乐与表演",
+      "match": true
+    },
+    {
+      "en": "Yanshui alternative: Pingxi Sky Lantern Festival",
+      "zh": "平溪天灯节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "中国台湾·新北",
+      "source": null,
+      "highlight": "山城集体放灯",
+      "match": true
+    },
+    {
+      "en": "Cheung Chau Bun Festival",
+      "zh": "长洲太平清醮",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "中国香港",
+      "source": null,
+      "highlight": "飘色巡游与抢包山",
+      "match": true
+    },
+    {
+      "en": "Yingge dance celebrations",
+      "zh": "潮汕英歌舞节庆",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "中国广东",
+      "source": null,
+      "highlight": "集体舞阵；需定位具体活动",
+      "match": false
+    },
+    {
+      "en": "Torch Festival of the Yi",
+      "zh": "彝族火把节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "中国四川凉山",
+      "source": null,
+      "highlight": "火把、歌舞、传统竞技",
+      "match": true
+    },
+    {
+      "en": "Shoton Festival",
+      "zh": "雪顿节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "中国西藏拉萨",
+      "source": null,
+      "highlight": "展佛与藏戏",
+      "match": true
+    },
+    {
+      "en": "Miao Sisters' Meal Festival",
+      "zh": "苗族姊妹节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "中国贵州台江",
+      "source": null,
+      "highlight": "盛装、歌舞与交往传统",
+      "match": true
+    },
+    {
+      "en": "Thaipusam",
+      "zh": "大宝森节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "马来西亚·黑风洞",
+      "source": null,
+      "highlight": "朝圣与身体仪式",
+      "match": true
+    },
+    {
+      "en": "Rath Yatra",
+      "zh": "普里神车节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "印度·普里",
+      "source": null,
+      "highlight": "巨型神车与集体朝圣",
+      "match": true
+    },
+    {
+      "en": "Durga Puja",
+      "zh": "杜尔迦女神节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "印度·加尔各答",
+      "source": null,
+      "highlight": "遍布城市的临时艺术神殿",
+      "match": true
+    },
+    {
+      "en": "Theyyam",
+      "zh": "泰亚姆仪式",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "印度·北喀拉拉",
+      "source": null,
+      "highlight": "神灵扮演、火焰与舞蹈；需定位公开仪式",
+      "match": false
+    },
+    {
+      "en": "Jambay Lhakhang Drup",
+      "zh": "江贝拉康节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "不丹·布姆唐",
+      "source": null,
+      "highlight": "寺院舞蹈与夜间仪式",
+      "match": true
+    },
+    {
+      "en": "Esala alternative: Perahera of Kataragama",
+      "zh": "卡塔拉伽马节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "斯里兰卡",
+      "source": null,
+      "highlight": "多宗教朝圣与巡游",
+      "match": true
+    },
+    {
+      "en": "Procession of the Holy Blood",
+      "zh": "圣血巡游",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "比利时·布鲁日",
+      "source": null,
+      "highlight": "历史宗教戏剧巡游",
+      "match": true
+    },
+    {
+      "en": "Fête des Vignerons",
+      "zh": "葡萄种植者节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "瑞士·沃韦",
+      "source": null,
+      "highlight": "罕见的巨型社区演出；非年度活动",
+      "match": false
+    },
+    {
+      "en": "Battle of the Oranges alternative: Batalla del Vino",
+      "zh": "葡萄酒大战",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "西班牙·阿罗",
+      "source": null,
+      "highlight": "集体泼洒葡萄酒",
+      "match": true
+    },
+    {
+      "en": "El Colacho",
+      "zh": "跳婴节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "西班牙·卡斯特里略德穆尔西亚",
+      "source": null,
+      "highlight": "独特民间宗教仪式",
+      "match": true
+    },
+    {
+      "en": "Wave-Gotik-Treffen",
+      "zh": "哥特文化聚会",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "德国·莱比锡",
+      "source": null,
+      "highlight": "另类音乐、服饰与城市文化",
+      "match": true
+    },
+    {
+      "en": "Boom Festival",
+      "zh": "Boom艺术音乐节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "葡萄牙",
+      "source": null,
+      "highlight": "临时社区、迷幻艺术与音乐",
+      "match": true
+    },
+    {
+      "en": "Fusion Festival",
+      "zh": "Fusion音乐艺术节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "德国·拉尔茨",
+      "source": null,
+      "highlight": "旧机场中的另类艺术社区",
+      "match": false
+    },
+    {
+      "en": "International Festival of Living Statues",
+      "zh": "活人雕塑节",
+      "sourceFile": "research/007-cultural-leads.json",
+      "location": "荷兰·阿纳姆",
+      "source": null,
+      "highlight": "身体表演；举办状态待查",
+      "match": false
+    },
+    {
+      "en": "World Beard and Moustache Championships",
+      "zh": "世界胡须锦标赛",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "举办地变化",
+      "source": null,
+      "highlight": "身体造型与幽默",
+      "match": false
+    },
+    {
+      "en": "World Wife Carrying Championship",
+      "zh": "背妻世界锦标赛",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "芬兰·松卡耶尔维",
+      "source": null,
+      "highlight": "趣味障碍竞技",
+      "match": true
+    },
+    {
+      "en": "World Air Guitar Championships",
+      "zh": "空气吉他世界锦标赛",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "芬兰·奥卢",
+      "source": null,
+      "highlight": "荒诞音乐表演",
+      "match": true
+    },
+    {
+      "en": "International Highline Meeting",
+      "zh": "高空扁带聚会",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "意大利·多洛米蒂",
+      "source": null,
+      "highlight": "高山空间与身体挑战；具体届次待核",
+      "match": false
+    },
+    {
+      "en": "Battle of the Nations",
+      "zh": "中世纪全甲格斗赛事",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "举办地变化",
+      "source": null,
+      "highlight": "历史盔甲竞技；现行赛事待核",
+      "match": false
+    },
+    {
+      "en": "Medieval Week",
+      "zh": "维斯比中世纪周",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "瑞典·哥特兰岛",
+      "source": null,
+      "highlight": "古城历史角色扮演",
+      "match": true
+    },
+    {
+      "en": "Jorvik Viking Festival",
+      "zh": "约维克维京节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "英国·约克",
+      "source": null,
+      "highlight": "历史重演与城市活动",
+      "match": true
+    },
+    {
+      "en": "Fête de l'Escalade",
+      "zh": "登城节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "瑞士·日内瓦",
+      "source": null,
+      "highlight": "历史服饰与火炬巡游",
+      "match": true
+    },
+    {
+      "en": "Sinterklaas arrival",
+      "zh": "圣尼古拉斯抵达庆典",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "荷兰",
+      "source": null,
+      "highlight": "水上抵达与街头戏剧；文化争议待核",
+      "match": false
+    },
+    {
+      "en": "Fête des Lumières",
+      "zh": "里昂灯光节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "法国·里昂",
+      "source": null,
+      "highlight": "城市建筑光影艺术",
+      "match": true
+    },
+    {
+      "en": "Festival of Lights Berlin",
+      "zh": "柏林灯光节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "德国·柏林",
+      "source": null,
+      "highlight": "城市建筑投影艺术",
+      "match": false
+    },
+    {
+      "en": "Festival International de Théâtre de Rue d'Aurillac",
+      "zh": "欧里亚克街头戏剧节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "法国·欧里亚克",
+      "source": null,
+      "highlight": "公共空间实验戏剧",
+      "match": true
+    },
+    {
+      "en": "Chalon dans la rue",
+      "zh": "沙隆街头艺术节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "法国·索恩河畔沙隆",
+      "source": null,
+      "highlight": "街头戏剧与装置",
+      "match": true
+    },
+    {
+      "en": "Helsingør Shakespeare Festival",
+      "zh": "赫尔辛格莎士比亚戏剧节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "丹麦·赫尔辛格",
+      "source": null,
+      "highlight": "城堡戏剧；现行举办状态待核",
+      "match": false
+    },
+    {
+      "en": "Kinetic Grand Championship",
+      "zh": "动力雕塑大赛",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "美国·加利福尼亚洪堡县",
+      "source": null,
+      "highlight": "自制艺术车辆跨地形竞技",
+      "match": true
+    },
+    {
+      "en": "Frozen Dead Guy Days",
+      "zh": "冰冻人节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "美国·科罗拉多",
+      "source": null,
+      "highlight": "棺材竞赛与黑色幽默",
+      "match": false
+    },
+    {
+      "en": "Mermaid Parade",
+      "zh": "美人鱼大游行",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "美国·科尼岛",
+      "source": null,
+      "highlight": "民间身体艺术与海滨狂欢",
+      "match": true
+    },
+    {
+      "en": "Santa Fe International Folk Art Market",
+      "zh": "圣菲国际民间艺术市场",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "美国·圣菲",
+      "source": null,
+      "highlight": "全球手工艺人与文化交流",
+      "match": false
+    },
+    {
+      "en": "National Cowboy Poetry Gathering",
+      "zh": "全国牛仔诗歌聚会",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "美国·埃尔科",
+      "source": null,
+      "highlight": "诗歌、音乐与牧场文化",
+      "match": true
+    },
+    {
+      "en": "World Buskers Festival",
+      "zh": "世界街头艺人节",
+      "sourceFile": "research/008-performance-leads.json",
+      "location": "新西兰·基督城",
+      "source": null,
+      "highlight": "街头杂技与喜剧；现行名称待核",
+      "match": true
+    }
+  ]
+}
