@@ -217,7 +217,7 @@ body{display:flex;flex-direction:column}
 #month-planner .calendar-feature:has(.festival-photo) :is(.calendar-date,strong,.calendar-location,.calendar-when){grid-column:2}
 #month-planner .photo-credit{grid-column:1/-1;grid-row:5}
 @media(max-width:700px){#month-planner .calendar-feature-grid{grid-template-columns:minmax(0,1fr);gap:0}#month-planner .calendar-feature{min-height:0}}
-.editorial-reason{font-size:13px;line-height:1.65;color:#58635a;margin-top:4px}</style>
+.editorial-reason{font-size:13px;line-height:1.65;color:#58635a;margin-top:4px}.monthly-more{margin-top:20px;border-top:1px solid #b9b8a9;padding-top:8px}.monthly-more p{margin:0 0 12px}#month-planner .editorial-reason{grid-column:1/-1;grid-row:auto}</style>
 <link rel="alternate" hreflang="en" href="https://edgewander.github.io/festival-map/en.html">
 </head>
 <body>
@@ -627,23 +627,27 @@ function buildCard(f){
 }
 
 // ==================== CALENDAR ====================
-function pickMonth(m){currentMonth=m;renderCalendar()}
+function pickMonth(m){currentMonth=m;showAllMonthly=false;renderCalendar()}
 function openFestival(id){doSwitch('map');setTimeout(()=>openDetail(DATA_MAP[id]),150)}
 function photoMarkup(f,detail=false){const p=FESTIVAL_PHOTOS[f.id];if(!p)return '';const image='<img class="festival-photo" src="photos/'+p.file+'.webp" width="700" height="467" alt="'+p.alt+'" decoding="async" loading="lazy">';return detail?'<figure class="festival-photo-detail">'+image+'<figcaption>'+p.alt+' · <a href="'+p.page+'" target="_blank" rel="noopener noreferrer">'+p.credit+' / Wikimedia Commons</a> · <a href="'+p.licenseUrl+'" target="_blank" rel="noopener noreferrer">'+p.license+'</a> · WebP 缩放，页面裁切展示</figcaption></figure>':image+'<span class="photo-credit">'+p.credit+' · '+p.license+'（详情含来源）</span>'}
 const EDITORIAL_REASONS={"2":"古城灯笼与兰纳寺庙传统，让节日不止于放飞天灯。","21":"跨国萨满传统的交流现场，兼有仪式与文化讨论。","46":"鼓乐、舞蹈与佛牙寺巡游交织，是观察斯里兰卡宗教传统的窗口。","509":"沿河放水灯的民间仪式，与同期天灯节形成不同的体验。","1000":"以彝族火文化为核心，适合关注地方传统与社区庆典的旅行者。","1001":"格纳瓦音乐与跨文化合作演出，连接摩洛哥地方传统和世界音乐。","1002":"以弗拉门戈演出与课程为核心，适合深入体验安达卢西亚表演文化。"};
 function calendarCard(f,featured=false){
   return '<button class="calendar-feature" onclick="openFestival('+f.id+')">'+photoMarkup(f)+'<span class="calendar-date">'+eventStatus(f)+'</span><strong>'+f.name+'</strong><span class="calendar-location">'+f.loc+'</span><span class="calendar-when">'+eventDate(f)+'</span>'+(featured&&EDITORIAL_REASONS[f.id]?'<span class="editorial-reason">'+EDITORIAL_REASONS[f.id]+'</span>':'')+'</button>';
 }
+let showAllMonthly=false;
+function toggleMonthly(){showAllMonthly=!showAllMonthly;renderCalendar()}
 function renderCalendar(){
   var cv=document.getElementById('calView');
   var m=currentMonth;
   var items=DATA.filter(f=>monthsFor(f).includes(m+1)).sort((a,b)=>Number(!!DATE_REVIEW[b.id])-Number(!!DATE_REVIEW[a.id])||(b.intl||1)-(a.intl||1));
+  const reviewed=items.filter(f=>DATE_REVIEW[f.id]);const unreviewed=items.filter(f=>!DATE_REVIEW[f.id]);
   var html='<div class="wander-home"><header class="wander-intro"><div class="wander-copy"><p class="wander-kicker">WANDER CALENDAR · 2027</p><h1>为一个节日，<br>去一个地方。</h1><p>从世界各地的民间庆典、宗教仪式与文化活动，找到下一段旅行的理由。</p><a class="wander-plan" href="#month-planner">按月份规划假期 ↓</a></div><figure class="wander-hero-photo"><img src="photos/kandy.webp" alt="康提佛牙节巡游现场，2006年" width="700" height="467"><figcaption>康提佛牙节 · 2006 · <a href="https://commons.wikimedia.org/wiki/File:Esala_Perahera_(Procession)_2006,_Kandy,_Sri_Lanka.jpg" target="_blank" rel="noopener noreferrer">S B / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></figcaption></figure></header>';
   html+='<section class="wander-section" id="month-planner"><h2>2027 · 旅行日历</h2><p class="wander-muted">按月份寻找活动线索。未公布的日期不作为订票依据。</p><div class="month-pills" role="group" aria-label="月份">';
   for(var i=0;i<12;i++)html+='<button onclick="pickMonth('+i+')" aria-pressed="'+(i===m)+'" class="'+(i===m?'active':'')+'">'+MONTHS[i]+'</button>';
-  html+='</div><h3>'+MONTHS[m]+' · '+items.length+' 个活动线索</h3><div class="calendar-feature-grid">';
-  for(const f of items)html+=calendarCard(f);
-  if(!items.length)html+='<p class="wander-muted">暂无该月份的记录，后续继续补充。</p>';
+  html+='</div><h3>'+MONTHS[m]+' · 已复核活动（'+reviewed.length+'）</h3><div class="calendar-feature-grid">';
+  for(const f of reviewed)html+=calendarCard(f,!!EDITORIAL_REASONS[f.id]);
+  if(!reviewed.length)html+='<p class="wander-muted">本月尚无已复核活动，正在逐步整理。</p>';
+  if(unreviewed.length){html+='</div><div class="monthly-more"><button class="wander-map-link" aria-expanded="'+showAllMonthly+'" onclick="toggleMonthly()">'+(showAllMonthly?'收起':'查看')+' '+unreviewed.length+' 条待复核活动线索 '+(showAllMonthly?'↑':'↓')+'</button><p class="wander-muted">这些记录尚未完成日期与内容核验，仅供探索参考。</p></div><div class="calendar-feature-grid">';if(showAllMonthly)for(const f of unreviewed)html+=calendarCard(f)}
   html+='</div></section><section class="wander-section"><h2>值得专程前往</h2><p class="wander-muted">编辑精选 · 往届真实摄影 · 日期以详情来源为准</p><div class="calendar-feature-grid">';
   for(const id of [46,2,509,21,1000,1001,1002])if(DATA_MAP[id])html+=calendarCard(DATA_MAP[id],true);
   html+='</div><button class="wander-map-link" onclick="doSwitch(\'map\')">打开世界节庆地图 →</button></section></div>';
