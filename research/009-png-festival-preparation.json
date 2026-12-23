@@ -1,0 +1,118 @@
+{
+  "checked": "2026-12-23",
+  "publication": false,
+  "dedup": "Goroka already in expansion-02; seven other names absent from previous bulk records",
+  "records": [
+    {
+      "name": "国家面具节",
+      "en": "National Mask Festival & Warwagira",
+      "place": "East New Britain",
+      "country": "Papua New Guinea",
+      "month": 7,
+      "date": "July reference",
+      "status": "2027 programme pending",
+      "zh": "面具表演呈现东新不列颠岛多个社区的传统文化。",
+      "english": "Mask performances showcase the traditions of communities in East New Britain.",
+      "source": "https://papuanewguinea.travel/cultural-tours/",
+      "photoStatus": "pending"
+    },
+    {
+      "name": "塞皮克河鳄鱼艺术节",
+      "en": "Sepik River Crocodile & Arts Festival",
+      "place": "Ambunti",
+      "country": "Papua New Guinea",
+      "month": 8,
+      "date": "5–7 August, annual rule; 2027 programme pending",
+      "status": "2027 programme pending",
+      "zh": "围绕鳄鱼文化展开的歌舞、独木舟竞赛与艺术展示。",
+      "english": "Dance, canoe racing and art celebrate the crocodile's cultural significance.",
+      "source": "https://papuanewguinea.travel/events/sepik-river-crocodile-arts-festival/",
+      "photoStatus": "pending"
+    },
+    {
+      "name": "哈根山文化节",
+      "en": "Mount Hagen Cultural Show",
+      "place": "Mount Hagen",
+      "country": "Papua New Guinea",
+      "month": 8,
+      "date": "August reference",
+      "status": "2027 programme pending",
+      "zh": "高地社区以传统装束、音乐与集体歌舞相聚。",
+      "english": "Highland communities gather for traditional dress, music and singsing performances.",
+      "source": "https://papuanewguinea.travel/cultural-tours/",
+      "photoStatus": "license metadata checked; visual selection and download pending",
+      "photos": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Mount_Hagen_Cultural_Show,_Papua_New_Guinea,_2009.jpg",
+          "author": "Yves Picq",
+          "year": 2009,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "width": 3168,
+          "height": 4752
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Mt_Hagen_Cultural_Show_PNG_2008_(cropped).jpg",
+          "author": "Jialiang Gao (peace-on-earth.org)",
+          "year": 2008,
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "width": 1200,
+          "height": 385
+        }
+      ]
+    },
+    {
+      "name": "恩加文化节",
+      "en": "Enga Cultural Show",
+      "place": "Wabag",
+      "country": "Papua New Guinea",
+      "month": 8,
+      "date": "August reference",
+      "status": "2027 programme pending",
+      "zh": "展示恩加地区的传统服饰、歌舞与文化传承。",
+      "english": "A showcase of Enga cultural traditions, ceremonial dress and performance.",
+      "source": "https://papuanewguinea.travel/cultural-tours/",
+      "photoStatus": "pending"
+    },
+    {
+      "name": "希里莫阿莱节",
+      "en": "Hiri Moale Festival",
+      "place": "Port Moresby",
+      "country": "Papua New Guinea",
+      "month": 9,
+      "date": "September reference; 2026: 8–13 September",
+      "status": "2027 programme pending",
+      "zh": "纪念莫图人的传统海上贸易航行与归航庆典。",
+      "english": "Celebrates historic Motuan trading voyages and the homecoming of sailing canoes.",
+      "source": "https://papuanewguinea.travel/events/hiri-moale-festival/",
+      "photoStatus": "pending"
+    },
+    {
+      "name": "马拉甘文化节",
+      "en": "Malagan Festival",
+      "place": "New Ireland",
+      "country": "Papua New Guinea",
+      "month": 9,
+      "date": "September reference",
+      "status": "2027 programme pending",
+      "zh": "当地传统文化节庆，具体公开仪式和活动内容待核。",
+      "english": "A local cultural festival; public programme and ceremonial access require confirmation.",
+      "source": "https://papuanewguinea.travel/cultural-tours/",
+      "photoStatus": "pending"
+    },
+    {
+      "name": "独木舟与鼓乐节",
+      "en": "National Kenu & Kundu Festival",
+      "place": "Alotau",
+      "country": "Papua New Guinea",
+      "month": 11,
+      "date": "November reference",
+      "status": "2027 programme pending",
+      "zh": "独木舟竞赛、传统鼓乐、舞蹈与艺术展示。",
+      "english": "Canoe racing, traditional drums, dance and arts in Milne Bay.",
+      "source": "https://papuanewguinea.travel/cultural-tours/",
+      "photoStatus": "pending"
+    }
+  ]
+}
