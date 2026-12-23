@@ -1,0 +1,66 @@
+{
+  "records": [
+    {
+      "en": "Summer solstice fire festivals in the Pyrenees",
+      "zh": "比利牛斯夏至火祭",
+      "countries": [
+        "Spain",
+        "France",
+        "Andorra"
+      ],
+      "months": [
+        6,
+        7
+      ],
+      "status": "2027 village schedules pending",
+      "sources": [
+        "https://ich.unesco.org/en/RL/summer-solstice-fire-festivals-in-the-pyrenees-01073",
+        "https://www.spain.info/en/calendar/fiestas-fire-summer-solstice-pyrenees/"
+      ],
+      "zhDescription": "村民持火炬从山坡下行，在村庄聚集庆祝夏至。",
+      "enDescription": "Villagers descend mountain slopes with flaming torches and gather to celebrate midsummer."
+    },
+    {
+      "en": "Nowhere / Elsewhere",
+      "zh": "西班牙另类艺术聚会",
+      "country": "Spain",
+      "months": [
+        6
+      ],
+      "status": "Original event discontinued; successor proposed dates unconfirmed; primary source verification pending",
+      "sources": [
+        "https://reviewmyretreat.com/nowhere-festival-spain",
+        "https://en.wikipedia.org/wiki/Nowhere_(event)"
+      ],
+      "zhDescription": "参与者共同营造临时艺术社区。",
+      "enDescription": "Participants collectively build a temporary artistic community."
+    },
+    {
+      "en": "Semana Santa Antigua",
+      "zh": "安提瓜圣周",
+      "country": "Guatemala",
+      "months": [
+        3
+      ],
+      "date": "2027-03-21/2027-03-28",
+      "status": "Liturgical dates; local programme pending; probable alias of existing Antigua Holy Week entry",
+      "sources": [
+        "https://visitantiguaguatemala.com/semana-santa/"
+      ],
+      "zhDescription": "宗教巡游经过铺设彩色锯末花毯的街道。",
+      "enDescription": "Religious processions pass through streets decorated with colourful sawdust carpets."
+    },
+    {
+      "en": "Fusion Festival",
+      "zh": "Fusion音乐艺术节",
+      "country": "Germany",
+      "months": [],
+      "status": "Secondary source reports no 2027 edition; organizer verification pending",
+      "sources": [
+        "https://thecatrave.com/fr/fusion-festival"
+      ]
+    }
+  ],
+  "photoStatus": "pending",
+  "published": false
+}
