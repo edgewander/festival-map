@@ -1,0 +1,57 @@
+{
+  "checked": "2026-12-24",
+  "published": false,
+  "records": [
+    {
+      "id": 1042,
+      "dateStatus": "seasonal_reference",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "2026 schedule only; 2027 exact village dates not verified",
+      "photoCandidateCategory": "https://commons.wikimedia.org/wiki/Category:Land_diving",
+      "photoStatus": "individual_license_pending"
+    },
+    {
+      "id": 1052,
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "dateStatus": "official_announced",
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019"
+    },
+    {
+      "id": 1053,
+      "dateStatus": "announcement_pending",
+      "expectedAnnouncement": "2027-02-20",
+      "source": "https://picnicstory.tw/dajia-mazu-pilgrimage-2027/",
+      "note": "Secondary source; temple confirmation required"
+    },
+    {
+      "id": 1065,
+      "start": "2027-11-14",
+      "end": "2027-11-17",
+      "dateStatus": "tentative",
+      "source": "https://www.bhutanyudruk.bt/wp-content/uploads/2026/02/tentative_festival_dates_2027-1.pdf"
+    },
+    {
+      "en": "Kandy Esala Perahera",
+      "dateStatus": "official_pending",
+      "source": "https://ouratravel.com/kandy-esala-perahera/",
+      "note": "Secondary source confirms no announcement as of November 7; existing estimate must not be presented as confirmed."
+    }
+  ],
+  "checkpoint": {
+    "batch": "expansion-03",
+    "dateEvidenceReviewed": [
+      1042,
+      1052,
+      1053,
+      1065
+    ],
+    "next": "Review remaining IDs 1043–1080 excluding reviewed IDs; check individual photo licenses and cross-dataset duplicates.",
+    "allComplete": false
+  }
+}
