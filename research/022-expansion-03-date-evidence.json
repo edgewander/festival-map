@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-25",
+  "records": [
+    {
+      "id": 1047,
+      "start": "2027-07-02",
+      "end": "2027-07-03",
+      "source": "https://bodypainting-festival.com/en/?id=118&option=com_sppagebuilder&view=page",
+      "evidence": "Italy edition specifically camouflage and facepainting; separate July 1 photo workshop.",
+      "status": "announced",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1048,
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "evidence": "Organizer lists date and entry.",
+      "status": "announced",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1071,
+      "start": "2027-08-08",
+      "end": "2027-08-15",
+      "source": "https://gotland.com/major-events-on-gotland/",
+      "evidence": "Destination tourism calendar explicitly lists 2027.",
+      "status": "announced",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1072,
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "evidence": "Organizer confirms dates.",
+      "status": "announced",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1080,
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "source": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "evidence": "Opening night Jan 21; main programme Jan 22–31.",
+      "status": "announced",
+      "photoStatus": "pending"
+    }
+  ],
+  "kandy": {
+    "status": "pending",
+    "estimated": "2027-08-07 to 2027-08-17",
+    "source": "https://www.moha.gov.lk/web/images/latest_document/government_holidays/2027/2027_E_1793874668.pdf",
+    "secondary": "https://www.roamerplanner.com/blog/kandy-esala-perahera-2027-dates-seats-plan-from-colombo",
+    "evidence": "Government calendar confirms Nikini Poya August 16, not festival dates. Estimate remains unconfirmed.",
+    "assetStatus": "not_uploaded"
+  },
+  "next": "Skip date IDs source_checked in 021 and 022; continue remaining dates and photo rights."
+}
