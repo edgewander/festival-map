@@ -1,0 +1,49 @@
+{
+  "checked": "2026-12-24",
+  "records": [
+    {
+      "id": 1042,
+      "en": "Naghol / Land Diving",
+      "country": "Vanuatu",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "dateStatus": "season_verified_2027_exact_pending",
+      "previousOfficialDates": [
+        "2026-04-04",
+        "2026-06-27"
+      ],
+      "estimatedSaturdayWindow": [
+        "2027-04-03",
+        "2027-06-26"
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "additionalSource": "https://images.impartmedia.com/vanuatu.travel/documents/Monthly-Product-Update-January-2026-FINAL.pdf#page=40",
+      "note": "2026 tourism office product update lists different weekdays by village/operator; do not treat Saturdays as universal or 2027 dates as confirmed.",
+      "zhDescription": "彭特科斯特岛的传统陆地跳水仪式与山药丰收及成年礼有关。不同社区举行仪式的日期有所不同，访客应提前确认当地安排。",
+      "enDescription": "A traditional land-diving ceremony on Pentecost Island associated with the yam harvest and rites of passage. Dates vary by community; visitors should confirm local arrangements.",
+      "photoStatus": "pending"
+    }
+  ],
+  "competitorLeads": [
+    {
+      "url": "https://www.festivalcodex.com/festival/naghol/",
+      "feature": "Seasonal recurrence distinguished from exact dates"
+    },
+    {
+      "url": "https://reasontogo.com/events/naghol-land-diving",
+      "feature": "Confirmed historical dates separated from projected future dates"
+    },
+    {
+      "url": "https://oiay.app/events/naghol-land-diving-pentecost",
+      "feature": "Date-based travel discovery; projected dates require independent verification"
+    }
+  ],
+  "checkpoint": {
+    "lastReviewedId": 1042,
+    "nextId": 1043,
+    "remaining": "Date, photo, license and dedup reviews incomplete; no frontend changes."
+  }
+}
