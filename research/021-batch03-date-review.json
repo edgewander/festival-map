@@ -1,0 +1,83 @@
+{
+  "checked": "2026-12-24",
+  "published": false,
+  "records": [
+    {
+      "id": 1042,
+      "dateStatus": "seasonal_2027_unconfirmed",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "Official page explicitly dated 2026-04-04 to 2026-06-27; do not reuse as 2027. Operator days vary.",
+      "secondary": "https://images.impartmedia.com/vanuatu.travel/documents/Monthly-Product-Update-January-2026-FINAL.pdf#page=40"
+    },
+    {
+      "id": 1052,
+      "dateStatus": "announced",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019",
+      "secondary": "https://www.yanshui.com.tw/custom_76284.html"
+    },
+    {
+      "id": 1053,
+      "dateStatus": "official_pending",
+      "months": [
+        4,
+        5
+      ],
+      "source": "https://taiwangods.moi.gov.tw/html/landscape_EN/1_0011.aspx?i=39",
+      "secondary": "https://taiwanwhatson.com/articles/mazu-pilgrimages-2027-guide/",
+      "note": "Third lunar month; expected announcement at Lantern Festival 2027-02-20, not pilgrimage date."
+    },
+    {
+      "id": 1073,
+      "dateStatus": "announced",
+      "start": "2027-12-10",
+      "end": "2027-12-12",
+      "source": "https://www.1602.ch/?Itemid=100&id=119&lang=fr&option=com_content&view=article",
+      "note": "Historical festival, distinct from running race Dec 4–5."
+    },
+    {
+      "id": 1078,
+      "dateStatus": "official_pending",
+      "months": [
+        6
+      ],
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "note": "Organizer explicitly says check back for 2027 info."
+    }
+  ],
+  "checkpoint": {
+    "reviewedIds": [
+      1042,
+      1052,
+      1053,
+      1073,
+      1078
+    ],
+    "nextIds": [
+      1043,
+      1044,
+      1045,
+      1046,
+      1049,
+      1051,
+      1058,
+      1059,
+      1060,
+      1061,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1074
+    ],
+    "photoReview": "pending",
+    "competitorCandidate": "https://www.festivalcodex.com/festival/naghol/"
+  }
+}
