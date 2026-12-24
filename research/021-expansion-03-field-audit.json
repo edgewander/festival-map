@@ -1,0 +1,567 @@
+{
+  "checkedAt": "2026-12-24",
+  "scope": "Field inventory only; not full external verification",
+  "sourceBlob": "7472a830213bc091780e164d2331f197a1d4f81f",
+  "records": [
+    {
+      "id": 1042,
+      "name": "陆地跳水仪式 Naghol / Land Diving",
+      "en": "Naghol / Land Diving",
+      "place": "Pentecost Island, Vanuatu",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "existingDate": "参考4–6月；2026年为周六活动",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1043,
+      "name": "卡诺杜巴尔节 Durbar in Kano",
+      "en": "Durbar in Kano",
+      "place": "Kano, Nigeria",
+      "months": [
+        3,
+        5
+      ],
+      "source": "https://ich.unesco.org/en/decisions/19.COM/7.B.51",
+      "existingDate": "参考3月、5月（两大伊斯兰节日）；当届待核",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1044,
+      "name": "沃莱塔新年 Gifaataa",
+      "en": "Gifaataa",
+      "place": "Wolaita Sodo, Ethiopia",
+      "months": [
+        9,
+        10
+      ],
+      "source": "https://ich.unesco.org/en/RL/gifaataa-wolaita-people-new-year-festival-02315",
+      "existingDate": "参考9月中旬–10月初",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1045,
+      "name": "桑戈节 Sango Festival",
+      "en": "Sango Festival",
+      "place": "Oyo, Nigeria",
+      "months": [
+        8
+      ],
+      "source": "https://ich.unesco.org/en/RL/sango-festival-oyo-01974?RL=01974",
+      "existingDate": "参考8月",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1046,
+      "name": "安道尔夏至火祭 Falles and Fallaires",
+      "en": "Falles and Fallaires",
+      "place": "Andorra la Vella, Andorra",
+      "months": [
+        6
+      ],
+      "source": "https://visitandorra.com/fr/activites/fallas-et-fallaires-d-andorre/",
+      "existingDate": "传统6月23日；奥尔迪诺6月28日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1047,
+      "name": "世界人体彩绘节意大利场 World Bodypainting Festival Italy",
+      "en": "World Bodypainting Festival Italy",
+      "place": "Vipiteno, Italy",
+      "months": [
+        7
+      ],
+      "source": "https://bodypainting-festival.com/en",
+      "existingDate": "2027年7月2–3日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1048,
+      "name": "世界泥沼浮潜锦标赛 World Bog Snorkelling Championships",
+      "en": "World Bog Snorkelling Championships",
+      "place": "Llanwrtyd Wells, United Kingdom",
+      "months": [
+        8
+      ],
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "existingDate": "2027年8月29日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1049,
+      "name": "塔雷加街头戏剧节 FiraTàrrega",
+      "en": "FiraTàrrega",
+      "place": "Tàrrega, Spain",
+      "months": [
+        9
+      ],
+      "source": "https://www.in-situ.info/firatarrega",
+      "existingDate": "参考9月第二周末",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1050,
+      "name": "尼日尔河艺术节 Ségou’Art – Festival sur le Niger",
+      "en": "Ségou’Art – Festival sur le Niger",
+      "place": "Ségou, Mali",
+      "months": [
+        2
+      ],
+      "source": "https://www.fondationfestivalsurleniger.org/segou-art/",
+      "existingDate": "2027年2月1–6日；河畔音乐会3–6日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1051,
+      "name": "非斯世界神圣音乐节 Fes Festival of World Sacred Music",
+      "en": "Fes Festival of World Sacred Music",
+      "place": "Fes, Morocco",
+      "months": [
+        6
+      ],
+      "source": "https://fesfestival.com/2026-/programme/",
+      "existingDate": "参考6月；2026年6月举办",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1052,
+      "name": "盐水蜂炮 Yanshui Beehive Fireworks",
+      "en": "Yanshui Beehive Fireworks",
+      "place": "Yanshui, Tainan, Taiwan",
+      "months": [
+        2
+      ],
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019",
+      "existingDate": "参考2027年元宵节（2月）",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1053,
+      "name": "大甲妈祖绕境 Dajia Mazu Pilgrimage",
+      "en": "Dajia Mazu Pilgrimage",
+      "place": "Dajia, Taichung, Taiwan",
+      "months": [
+        4,
+        5
+      ],
+      "source": "https://taiwangods.moi.gov.tw/html/landscape_EN/1_0011.aspx?i=39",
+      "existingDate": "农历三月；2027年公历参考4–5月",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1054,
+      "name": "特里苏尔普拉姆节 Thrissur Pooram",
+      "en": "Thrissur Pooram",
+      "place": "Thrissur, India",
+      "months": [
+        4
+      ],
+      "source": "https://www.keralatourism.org/festivalcalendar/",
+      "existingDate": "2027年4月17日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1055,
+      "name": "巨型煎蛋节 Fête de l’Omelette Géante",
+      "en": "Fête de l’Omelette Géante",
+      "place": "Bessières, France",
+      "months": [
+        3,
+        4
+      ],
+      "source": "https://tourisme-valaigo.fr/en/bessieres/",
+      "existingDate": "复活节周一；2027年为3月29日（按节日规则）",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1056,
+      "name": "阿蒂略假面节 Festival de las Máscaras de Hatillo",
+      "en": "Festival de las Máscaras de Hatillo",
+      "place": "Hatillo, Puerto Rico",
+      "months": [
+        12
+      ],
+      "source": "https://www.discoverpuertorico.com/article/annual-festivals-puerto-rico",
+      "existingDate": "传统12月28日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1057,
+      "name": "瓦加杜古泛非电影电视节 FESPACO",
+      "en": "FESPACO",
+      "place": "Ouagadougou, Burkina Faso",
+      "months": [
+        3
+      ],
+      "source": "https://fespaco.bf/conditions-dinscription-et-de-selection-officielle-de-la-30e-edition-du-fespaco-2027/",
+      "existingDate": "2027年3月20–27日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1058,
+      "name": "杜兹撒哈拉节 Festival International du Sahara de Douz",
+      "en": "Festival International du Sahara de Douz",
+      "place": "Douz, Tunisia",
+      "months": [
+        12
+      ],
+      "source": "https://festivaldouz.org/fr/news/douz-festival-58-new-dates-23-26-december-2026",
+      "existingDate": "参考12月；2026年12月23–26日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1059,
+      "name": "坦坦穆塞姆节 Moussem of Tan-Tan",
+      "en": "Moussem of Tan-Tan",
+      "place": "Tan-Tan, Morocco",
+      "months": [
+        10,
+        11
+      ],
+      "source": "https://snrtnews.com/fr/article/sous-le-signe-de-la-fete-de-lunite-le-moussem-de-tan-tan-annonce-ses-nouvelles-dates",
+      "existingDate": "仅参考2026年10月30日–11月3日；2027月份待核",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1060,
+      "name": "拉尔·沙赫巴兹·卡兰达尔乌尔斯节 Urs of Lal Shahbaz Qalandar",
+      "en": "Urs of Lal Shahbaz Qalandar",
+      "place": "Sehwan Sharif, Pakistan",
+      "months": [
+        1,
+        2
+      ],
+      "source": "https://www.app.com.pk/domestic/cm-sindh-performs-closing-ceremony-of-qalandar-urs/",
+      "existingDate": "参考1–2月；按伊斯兰历18舍尔邦月",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1061,
+      "name": "杰拉什文化艺术节 Jerash Festival of Culture and Arts",
+      "en": "Jerash Festival of Culture and Arts",
+      "place": "Jerash, Jordan",
+      "months": [
+        7,
+        8
+      ],
+      "source": "https://fr.visitjordan.com/Wheretogo/Jerash",
+      "existingDate": "参考7月下旬–8月初",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1062,
+      "name": "平溪天灯节 Pingxi Sky Lantern Festival",
+      "en": "Pingxi Sky Lantern Festival",
+      "place": "Pingxi, New Taipei, Taiwan",
+      "months": [
+        2
+      ],
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082039&sNo=0002019",
+      "existingDate": "2027年2月20、27日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1063,
+      "name": "拉萨雪顿节 Shoton Festival",
+      "en": "Shoton Festival",
+      "place": "Lhasa, Tibet, China",
+      "months": [
+        8,
+        9
+      ],
+      "source": "https://wlt.xizang.gov.cn/xccx/lytg/202608/t20260813_553847.html",
+      "existingDate": "参考8–9月；2026年8月举办",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1064,
+      "name": "苗族姊妹节 Miao Sisters’ Meal Festival",
+      "en": "Miao Sisters’ Meal Festival",
+      "place": "Taijiang, Guizhou, China",
+      "months": [
+        4
+      ],
+      "source": "https://www.eguizhou.gov.cn/2025-03/28/c_1081638.htm",
+      "existingDate": "参考4月；按农历传统",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1065,
+      "name": "江贝拉康寺节 Jambay Lhakhang Drup",
+      "en": "Jambay Lhakhang Drup",
+      "place": "Bumthang, Bhutan",
+      "months": [
+        11
+      ],
+      "source": "https://a.storyblok.com/f/171618/x/882184a9e7/tentative_festival_dates_2027-1.pdf#page=2",
+      "existingDate": "2027年11月14–17日（暂定表，待更新）",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1066,
+      "name": "卡塔拉伽马节 Kataragama Esala Festival",
+      "en": "Kataragama Esala Festival",
+      "place": "Kataragama, Sri Lanka",
+      "months": [
+        7
+      ],
+      "source": "https://www.srilanka.travel/festivals_year_around",
+      "existingDate": "参考7月；具体日期待核",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1067,
+      "name": "跳婴节 Fiesta del Colacho",
+      "en": "Fiesta del Colacho",
+      "place": "Castrillo de Murcia, Spain",
+      "months": [
+        5,
+        6
+      ],
+      "source": "https://www.burgos.es/provincia/cultura/fiestas/fiesta-del-colacho",
+      "existingDate": "圣体节后星期日；2027具体安排待核",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1068,
+      "name": "Boom 艺术音乐节 Boom Festival",
+      "en": "Boom Festival",
+      "place": "Idanha-a-Nova, Portugal",
+      "months": [
+        7
+      ],
+      "source": "https://www.boomfestival.org/",
+      "existingDate": "2027年7月18–25日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1069,
+      "name": "背妻世界锦标赛 Wife-carrying World Championship",
+      "en": "Wife-carrying World Championship",
+      "place": "Sonkajärvi, Finland",
+      "months": [
+        7
+      ],
+      "source": "https://eukonkanto.fi/en/front-page",
+      "existingDate": "2027年7月2–3日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1070,
+      "name": "空气吉他世界锦标赛 Air Guitar World Championships",
+      "en": "Air Guitar World Championships",
+      "place": "Oulu, Finland",
+      "months": [
+        8
+      ],
+      "source": "https://airguitarworldchampionships.com/en/2027-schedule/",
+      "existingDate": "2027年8月25–27日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1071,
+      "name": "维斯比中世纪周 Medieval Week",
+      "en": "Medieval Week",
+      "place": "Visby, Sweden",
+      "months": [
+        8
+      ],
+      "source": "https://gotland.com/events/medeltidsveckan-2026/",
+      "existingDate": "2027年8月8–15日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1072,
+      "name": "约维克维京节 Jorvik Viking Festival",
+      "en": "Jorvik Viking Festival",
+      "place": "York, United Kingdom",
+      "months": [
+        2
+      ],
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "existingDate": "2027年2月8–14日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1073,
+      "name": "登城节 Fête de l’Escalade",
+      "en": "Fête de l’Escalade",
+      "place": "Geneva, Switzerland",
+      "months": [
+        12
+      ],
+      "source": "https://www.geneve.com/fr/que-faire/histoire-culture/fete-de-lescalade",
+      "existingDate": "参考12月",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1074,
+      "name": "里昂灯光节 Fête des Lumières",
+      "en": "Fête des Lumières",
+      "place": "Lyon, France",
+      "months": [
+        12
+      ],
+      "source": "https://www.grandlyon.com/mes-services-au-quotidien/decouvrir-sortir-saerer/la-fete-des-lumieres",
+      "existingDate": "参考12月",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1075,
+      "name": "欧里亚克街头戏剧节 Festival international de théâtre de rue d’Aurillac",
+      "en": "Festival international de théâtre de rue d’Aurillac",
+      "place": "Aurillac, France",
+      "months": [
+        8
+      ],
+      "source": "https://www.aurillac.fr/festival-aurillac/",
+      "existingDate": "2027年8月18–21日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1076,
+      "name": "沙隆街头艺术节 Chalon dans la rue",
+      "en": "Chalon dans la rue",
+      "place": "Chalon-sur-Saône, France",
+      "months": [
+        7
+      ],
+      "source": "https://www.chalondanslarue.com/fr/nos-activites/le-festival/presentation",
+      "existingDate": "2027年7月22–25日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1077,
+      "name": "动力雕塑大赛 Kinetic Grand Championship",
+      "en": "Kinetic Grand Championship",
+      "place": "Arcata, California, United States",
+      "months": [
+        5
+      ],
+      "source": "https://www.visitcalifornia.com/event/kinetic-grand-championship/",
+      "existingDate": "2027年5月29–31日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1078,
+      "name": "美人鱼大游行 Mermaid Parade",
+      "en": "Mermaid Parade",
+      "place": "Coney Island, New York, United States",
+      "months": [
+        6
+      ],
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "existingDate": "参考夏季开始（6月）",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1079,
+      "name": "全国牛仔诗歌聚会 National Cowboy Poetry Gathering",
+      "en": "National Cowboy Poetry Gathering",
+      "place": "Elko, Nevada, United States",
+      "months": [
+        1
+      ],
+      "source": "https://www.nationalcowboypoetrygathering.org/",
+      "existingDate": "2027年1月25–30日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "existing_record_not_independently_rechecked"
+    },
+    {
+      "id": 1080,
+      "name": "世界街头艺人节 World Buskers Festival",
+      "en": "World Buskers Festival",
+      "place": "Christchurch, New Zealand",
+      "months": [
+        1
+      ],
+      "source": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "existingDate": "2027年1月21–31日",
+      "bilingualPresent": true,
+      "photoStatus": "pending",
+      "dateReview": "official_confirmed_2027-01-21_to_2027-01-31",
+      "dateSource": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "note": "Opening gala January 21; regular festival January 22–31. Tourism board photo credit J Noba is not a reuse license."
+    }
+  ],
+  "next": "Verify remaining dates and individual image licenses; do not repeat field inventory."
+}
