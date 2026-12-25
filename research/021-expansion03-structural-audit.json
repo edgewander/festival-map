@@ -1,0 +1,887 @@
+{
+  "checked": "2026-12-25",
+  "scope": "expansion-03",
+  "sourceBlob": "7472a830213bc091780e164d2331f197a1d4f81f",
+  "stage": "structural audit; not full external verification",
+  "records": [
+    {
+      "id": 1042,
+      "en": "Naghol / Land Diving",
+      "zh": "陆地跳水仪式 Naghol / Land Diving",
+      "place": "Pentecost Island, Vanuatu",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "existingDate": "April–June reference",
+      "existingStatus": "pending",
+      "zhDescription": "岛上社区的成年与丰收仪式，男子从传统木塔进行藤蔓跳跃。外来者以观看为主。",
+      "enDescription": "A traditional community ritual involving land diving from wooden towers, observed in southern Pentecost.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "season_verified_2027_exact_pending"
+      },
+      "dateEvidence": {
+        "official2026": [
+          "2026-04-04",
+          "2026-06-27"
+        ],
+        "season": "April–June",
+        "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+        "note": "2027 exact dates not established by official source; operator days vary."
+      }
+    },
+    {
+      "id": 1043,
+      "en": "Durbar in Kano",
+      "zh": "卡诺杜巴尔节 Durbar in Kano",
+      "place": "Kano, Nigeria",
+      "months": [
+        3,
+        5
+      ],
+      "source": "https://ich.unesco.org/en/decisions/19.COM/7.B.51",
+      "existingDate": "March and May reference; local edition pending",
+      "existingStatus": "pending",
+      "zhDescription": "宫廷骑马队伍、华丽装束与城市巡游形成独特的豪萨文化景观。具体公开巡游须核实。",
+      "enDescription": "Royal equestrian processions and elaborate costumes celebrate Hausa cultural heritage; verify local arrangements.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1044,
+      "en": "Gifaataa",
+      "zh": "沃莱塔新年 Gifaataa",
+      "place": "Wolaita Sodo, Ethiopia",
+      "months": [
+        9,
+        10
+      ],
+      "source": "https://ich.unesco.org/en/RL/gifaataa-wolaita-people-new-year-festival-02315",
+      "existingDate": "Mid-September to early October reference",
+      "existingStatus": "pending",
+      "zhDescription": "沃莱塔社区新年庆典，节日期间家家筹备篝火和食物，最后以马术、音乐和长辈祝福聚会。",
+      "enDescription": "The Wolaita New Year brings families together for bonfires, food, riding, music and blessings.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1045,
+      "en": "Sango Festival",
+      "zh": "桑戈节 Sango Festival",
+      "place": "Oyo, Nigeria",
+      "months": [
+        8
+      ],
+      "source": "https://ich.unesco.org/en/RL/sango-festival-oyo-01974?RL=01974",
+      "existingDate": "August reference",
+      "existingStatus": "pending",
+      "zhDescription": "约鲁巴传统新年节庆，围绕桑戈信仰的仪式、社区文化与宗教传承展开。",
+      "enDescription": "The Yoruba traditional New Year in Oyo is marked by Sango religious and community traditions.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1046,
+      "en": "Falles and Fallaires",
+      "zh": "安道尔夏至火祭 Falles and Fallaires",
+      "place": "Andorra la Vella, Andorra",
+      "months": [
+        6
+      ],
+      "source": "https://visitandorra.com/fr/activites/fallas-et-fallaires-d-andorre/",
+      "existingDate": "Traditional 23 June; Ordino 28 June",
+      "existingStatus": "fixed",
+      "zhDescription": "比利牛斯山地火祭的安道尔传统，社区传承火舞、篝火和圣约翰之夜庆典。",
+      "enDescription": "Andorran communities celebrate the Pyrenean midsummer fire tradition with falles and bonfires.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1047,
+      "en": "World Bodypainting Festival Italy",
+      "zh": "世界人体彩绘节意大利场 World Bodypainting Festival Italy",
+      "place": "Vipiteno, Italy",
+      "months": [
+        7
+      ],
+      "source": "https://bodypainting-festival.com/en",
+      "existingDate": "2–3 July 2027",
+      "existingStatus": "announced",
+      "zhDescription": "身体成为艺术媒介，意大利场以伪装彩绘与面部彩绘竞赛为特色。",
+      "enDescription": "An edition of the bodypainting festival focused on camouflage and facepainting art competitions.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1048,
+      "en": "World Bog Snorkelling Championships",
+      "zh": "世界泥沼浮潜锦标赛 World Bog Snorkelling Championships",
+      "place": "Llanwrtyd Wells, United Kingdom",
+      "months": [
+        8
+      ],
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "existingDate": "29 August 2027",
+      "existingStatus": "announced",
+      "zhDescription": "在威尔士泥沼进行别出心裁的浮潜竞技，兼具荒诞趣味和乡镇节日气氛。",
+      "enDescription": "An unusual competitive snorkelling event in a Welsh bog, with a lively rural festival atmosphere.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1049,
+      "en": "FiraTàrrega",
+      "zh": "塔雷加街头戏剧节 FiraTàrrega",
+      "place": "Tàrrega, Spain",
+      "months": [
+        9
+      ],
+      "source": "https://www.in-situ.info/firatarrega",
+      "existingDate": "Second weekend of September reference",
+      "existingStatus": "pending",
+      "zhDescription": "街道与公共空间成为表演场地，视觉戏剧、实验演出和非常规舞台艺术集中亮相。",
+      "enDescription": "Streets and public spaces host visual theatre, experimental performance and unconventional shows.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1050,
+      "en": "Ségou’Art – Festival sur le Niger",
+      "zh": "尼日尔河艺术节 Ségou’Art – Festival sur le Niger",
+      "place": "Ségou, Mali",
+      "months": [
+        2
+      ],
+      "source": "https://www.fondationfestivalsurleniger.org/segou-art/",
+      "existingDate": "1–6 February 2027; riverfront concerts 3–6 February",
+      "existingStatus": "announced",
+      "zhDescription": "尼日尔河畔的音乐和艺术聚会，聚焦马里及非洲创作者；出行与观众准入需另行核实。",
+      "enDescription": "A riverfront arts gathering showcasing Malian and African music and creativity; access needs separate verification.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1051,
+      "en": "Fes Festival of World Sacred Music",
+      "zh": "非斯世界神圣音乐节 Fes Festival of World Sacred Music",
+      "place": "Fes, Morocco",
+      "months": [
+        6
+      ],
+      "source": "https://fesfestival.com/2026-/programme/",
+      "existingDate": "June reference; held in June 2026",
+      "existingStatus": "pending",
+      "zhDescription": "不同宗教和音乐传统的艺术家在非斯历史建筑与花园中演出。",
+      "enDescription": "Musicians from diverse spiritual traditions perform in historic venues and gardens across Fes.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1052,
+      "en": "Yanshui Beehive Fireworks",
+      "zh": "盐水蜂炮 Yanshui Beehive Fireworks",
+      "place": "Yanshui, Tainan, Taiwan",
+      "months": [
+        2
+      ],
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019",
+      "existingDate": "February 2027 Lantern Festival reference",
+      "existingStatus": "pending",
+      "zhDescription": "以密集蜂炮和神轿巡游为特色的地方信仰庆典；参与规则及烟火安全要求须另查。",
+      "enDescription": "A local religious festival known for intense beehive fireworks and deity processions; check participation and safety rules.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1053,
+      "en": "Dajia Mazu Pilgrimage",
+      "zh": "大甲妈祖绕境 Dajia Mazu Pilgrimage",
+      "place": "Dajia, Taichung, Taiwan",
+      "months": [
+        4,
+        5
+      ],
+      "source": "https://taiwangods.moi.gov.tw/html/landscape_EN/1_0011.aspx?i=39",
+      "existingDate": "Third lunar month; April–May 2027 reference",
+      "existingStatus": "pending",
+      "zhDescription": "从镇澜宫出发的长距离朝圣，沿途社区迎接队伍并提供支持，体现地方宗教与民间互助。",
+      "enDescription": "A multi-day pilgrimage from Zhenlan Temple, supported by communities along the route.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1054,
+      "en": "Thrissur Pooram",
+      "zh": "特里苏尔普拉姆节 Thrissur Pooram",
+      "place": "Thrissur, India",
+      "months": [
+        4
+      ],
+      "source": "https://www.keralatourism.org/festivalcalendar/",
+      "existingDate": "17 April 2027",
+      "existingStatus": "announced",
+      "zhDescription": "神庙队伍竞演以大象仪仗、彩伞与传统鼓乐为特色；具体仪式和动物福利情况另行核实。",
+      "enDescription": "Temple groups stage elephant processions, ceremonial umbrellas and percussion; verify the current programme and animal-welfare context.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1055,
+      "en": "Fête de l’Omelette Géante",
+      "zh": "巨型煎蛋节 Fête de l’Omelette Géante",
+      "place": "Bessières, France",
+      "months": [
+        3,
+        4
+      ],
+      "source": "https://tourisme-valaigo.fr/en/bessieres/",
+      "existingDate": "Easter Monday; 29 March 2027 by annual rule",
+      "existingStatus": "fixed",
+      "zhDescription": "社区在公共空间共同制作巨型煎蛋，把日常食物变成一种大型民间聚会。",
+      "enDescription": "A community creates a giant omelette in public, transforming an everyday meal into a festive gathering.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1056,
+      "en": "Festival de las Máscaras de Hatillo",
+      "zh": "阿蒂略假面节 Festival de las Máscaras de Hatillo",
+      "place": "Hatillo, Puerto Rico",
+      "months": [
+        12
+      ],
+      "source": "https://www.discoverpuertorico.com/article/annual-festivals-puerto-rico",
+      "existingDate": "Traditional 28 December",
+      "existingStatus": "fixed",
+      "zhDescription": "色彩鲜艳的面具、戏服、装饰花车与街头音乐充满加勒比小镇。",
+      "enDescription": "Vivid masks, costumes, decorated floats and music fill the Caribbean town.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1057,
+      "en": "FESPACO",
+      "zh": "瓦加杜古泛非电影电视节 FESPACO",
+      "place": "Ouagadougou, Burkina Faso",
+      "months": [
+        3
+      ],
+      "source": "https://fespaco.bf/conditions-dinscription-et-de-selection-officielle-de-la-30e-edition-du-fespaco-2027/",
+      "existingDate": "20–27 March 2027",
+      "existingStatus": "announced",
+      "zhDescription": "非洲电影创作者与观众聚会，以放映、电影讨论与文化交流为核心；出行及入场条件需另核。",
+      "enDescription": "A major African cinema gathering with screenings and cultural exchange; verify travel and audience access separately.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1058,
+      "en": "Festival International du Sahara de Douz",
+      "zh": "杜兹撒哈拉节 Festival International du Sahara de Douz",
+      "place": "Douz, Tunisia",
+      "months": [
+        12
+      ],
+      "source": "https://festivaldouz.org/fr/news/douz-festival-58-new-dates-23-26-december-2026",
+      "existingDate": "December reference; 23–26 December in 2026",
+      "existingStatus": "pending",
+      "zhDescription": "沙丘间的游牧文化展示，传统技艺、婚俗、表演与撒哈拉生活方式是主要看点。",
+      "enDescription": "Nomadic heritage comes to life through cultural performances and traditional desert customs.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1059,
+      "en": "Moussem of Tan-Tan",
+      "zh": "坦坦穆塞姆节 Moussem of Tan-Tan",
+      "place": "Tan-Tan, Morocco",
+      "months": [
+        10,
+        11
+      ],
+      "source": "https://snrtnews.com/fr/article/sous-le-signe-de-la-fete-de-lunite-le-moussem-de-tan-tan-annonce-ses-nouvelles-dates",
+      "existingDate": "2026 reference 30 October–3 November; 2027 timing pending",
+      "existingStatus": "pending",
+      "zhDescription": "撒哈拉游牧社区聚会，展示畜牧传统、歌舞、物资交换和交流；时间并非固定。",
+      "enDescription": "A gathering of Saharan nomadic communities featuring cultural exchange, herding traditions and performances.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1060,
+      "en": "Urs of Lal Shahbaz Qalandar",
+      "zh": "拉尔·沙赫巴兹·卡兰达尔乌尔斯节 Urs of Lal Shahbaz Qalandar",
+      "place": "Sehwan Sharif, Pakistan",
+      "months": [
+        1,
+        2
+      ],
+      "source": "https://www.app.com.pk/domestic/cm-sindh-performs-closing-ceremony-of-qalandar-urs/",
+      "existingDate": "January–February reference; Islamic lunar calendar",
+      "existingStatus": "pending",
+      "zhDescription": "苏菲圣陵纪念日，来自多地信众汇聚，达玛尔舞和宗教纪念构成现场文化；开放安排须另核。",
+      "enDescription": "Devotees gather at the Sufi shrine for commemoration, devotional music and dhamal; verify local arrangements.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1061,
+      "en": "Jerash Festival of Culture and Arts",
+      "zh": "杰拉什文化艺术节 Jerash Festival of Culture and Arts",
+      "place": "Jerash, Jordan",
+      "months": [
+        7,
+        8
+      ],
+      "source": "https://fr.visitjordan.com/Wheretogo/Jerash",
+      "existingDate": "Late July to early August reference",
+      "existingStatus": "pending",
+      "zhDescription": "古罗马城市遗址成为演出场地，民间舞蹈、音乐、诗歌和戏剧在历史空间中上演。",
+      "enDescription": "Roman ruins provide a distinctive setting for music, dance, poetry and theatre.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1062,
+      "en": "Pingxi Sky Lantern Festival",
+      "zh": "平溪天灯节 Pingxi Sky Lantern Festival",
+      "place": "Pingxi, New Taipei, Taiwan",
+      "months": [
+        2
+      ],
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082039&sNo=0002019",
+      "existingDate": "20 and 27 February 2027",
+      "existingStatus": "announced",
+      "zhDescription": "山城的集体天灯活动与地方文化结合，观众须遵循现场放灯规则。",
+      "enDescription": "A mountain-town lantern celebration with collective releases under local event rules.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1063,
+      "en": "Shoton Festival",
+      "zh": "拉萨雪顿节 Shoton Festival",
+      "place": "Lhasa, Tibet, China",
+      "months": [
+        8,
+        9
+      ],
+      "source": "https://wlt.xizang.gov.cn/xccx/lytg/202608/t20260813_553847.html",
+      "existingDate": "August–September reference; held in August 2026",
+      "existingStatus": "pending",
+      "zhDescription": "以藏戏等传统表演及文化活动为看点，展佛活动和当届开放安排以当地公告为准。",
+      "enDescription": "Tibetan opera and cultural celebrations are central to the festival; check local religious and visitor arrangements.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1064,
+      "en": "Miao Sisters’ Meal Festival",
+      "zh": "苗族姊妹节 Miao Sisters’ Meal Festival",
+      "place": "Taijiang, Guizhou, China",
+      "months": [
+        4
+      ],
+      "source": "https://www.eguizhou.gov.cn/2025-03/28/c_1081638.htm",
+      "existingDate": "April reference; lunar tradition",
+      "existingStatus": "pending",
+      "zhDescription": "苗族社区盛装相聚，以传统歌舞、习俗与当代文化活动展示地方传承。",
+      "enDescription": "Miao communities gather in traditional dress for music, dance and cultural traditions.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1065,
+      "en": "Jambay Lhakhang Drup",
+      "zh": "江贝拉康寺节 Jambay Lhakhang Drup",
+      "place": "Bumthang, Bhutan",
+      "months": [
+        11
+      ],
+      "source": "https://a.storyblok.com/f/171618/x/882184a9e7/tentative_festival_dates_2027-1.pdf#page=2",
+      "existingDate": "14–17 November 2027 (tentative calendar)",
+      "existingStatus": "pending",
+      "zhDescription": "古寺祭典，传统假面舞、宗教舞蹈和夜间仪式交织；观察权限须与主办方确认。",
+      "enDescription": "An ancient temple festival featuring masked dances and religious ceremonies; verify visitor permissions.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1066,
+      "en": "Kataragama Esala Festival",
+      "zh": "卡塔拉伽马节 Kataragama Esala Festival",
+      "place": "Kataragama, Sri Lanka",
+      "months": [
+        7
+      ],
+      "source": "https://www.srilanka.travel/festivals_year_around",
+      "existingDate": "July reference",
+      "existingStatus": "pending",
+      "zhDescription": "南部圣地汇聚不同信仰的朝圣者，宗教巡游及传统仪式体现多元宗教文化。",
+      "enDescription": "Pilgrims of different faiths converge at the southern shrine for processions and religious rituals.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1067,
+      "en": "Fiesta del Colacho",
+      "zh": "跳婴节 Fiesta del Colacho",
+      "place": "Castrillo de Murcia, Spain",
+      "months": [
+        5,
+        6
+      ],
+      "source": "https://www.burgos.es/provincia/cultura/fiestas/fiesta-del-colacho",
+      "existingDate": "Sunday after Corpus Christi; programme pending",
+      "existingStatus": "pending",
+      "zhDescription": "色彩醒目的面具角色穿过村庄，参与传统婴儿祝福仪式。这是观看性质的地方宗教民俗。",
+      "enDescription": "A brightly costumed masked figure features in a village religious tradition involving blessings for infants.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1068,
+      "en": "Boom Festival",
+      "zh": "Boom 艺术音乐节 Boom Festival",
+      "place": "Idanha-a-Nova, Portugal",
+      "months": [
+        7
+      ],
+      "source": "https://www.boomfestival.org/",
+      "existingDate": "18–25 July 2027",
+      "existingStatus": "announced",
+      "zhDescription": "湖畔临时艺术社群，将音乐、视觉艺术、装置与参与者文化融为一体。",
+      "enDescription": "A lakeside temporary arts community combining music, visual installations and participatory culture.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1069,
+      "en": "Wife-carrying World Championship",
+      "zh": "背妻世界锦标赛 Wife-carrying World Championship",
+      "place": "Sonkajärvi, Finland",
+      "months": [
+        7
+      ],
+      "source": "https://eukonkanto.fi/en/front-page",
+      "existingDate": "2–3 July 2027",
+      "existingStatus": "announced",
+      "zhDescription": "双人搭档进行趣味障碍赛，村镇集市与庆祝活动共同构成夏日聚会。",
+      "enDescription": "Teams compete in an unusual obstacle race alongside a village market and celebration.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1070,
+      "en": "Air Guitar World Championships",
+      "zh": "空气吉他世界锦标赛 Air Guitar World Championships",
+      "place": "Oulu, Finland",
+      "months": [
+        8
+      ],
+      "source": "https://airguitarworldchampionships.com/en/2027-schedule/",
+      "existingDate": "25–27 August 2027",
+      "existingStatus": "announced",
+      "zhDescription": "来自各地的选手用夸张肢体、服装与舞台表达演奏不存在的吉他。",
+      "enDescription": "Performers use theatrical movement, costumes and stage presence to play imaginary guitars.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1071,
+      "en": "Medieval Week",
+      "zh": "维斯比中世纪周 Medieval Week",
+      "place": "Visby, Sweden",
+      "months": [
+        8
+      ],
+      "source": "https://gotland.com/events/medeltidsveckan-2026/",
+      "existingDate": "8–15 August 2027",
+      "existingStatus": "announced",
+      "zhDescription": "古城通过历史重演、传统技艺、服装和社区活动重现中世纪文化氛围。",
+      "enDescription": "The medieval town comes alive through historical re-enactment, crafts and community events.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1072,
+      "en": "Jorvik Viking Festival",
+      "zh": "约维克维京节 Jorvik Viking Festival",
+      "place": "York, United Kingdom",
+      "months": [
+        2
+      ],
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "existingDate": "8–14 February 2027",
+      "existingStatus": "announced",
+      "zhDescription": "历史营地、工艺工作坊、戏剧化重演与城市历史相结合，呈现维京时代的生活文化。",
+      "enDescription": "Living-history camps, crafts and theatrical re-enactment bring Viking-era York to life.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1073,
+      "en": "Fête de l’Escalade",
+      "zh": "登城节 Fête de l’Escalade",
+      "place": "Geneva, Switzerland",
+      "months": [
+        12
+      ],
+      "source": "https://www.geneve.com/fr/que-faire/histoire-culture/fete-de-lescalade",
+      "existingDate": "December reference",
+      "existingStatus": "pending",
+      "zhDescription": "以历史服装、纪念活动与城市传统为特色，古城街巷重新呈现日内瓦历史记忆。",
+      "enDescription": "A winter commemoration recalls Geneva's history through traditional costumes and city celebrations.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1074,
+      "en": "Fête des Lumières",
+      "zh": "里昂灯光节 Fête des Lumières",
+      "place": "Lyon, France",
+      "months": [
+        12
+      ],
+      "source": "https://www.grandlyon.com/mes-services-au-quotidien/decouvrir-sortir-saerer/la-fete-des-lumieres",
+      "existingDate": "December reference",
+      "existingStatus": "pending",
+      "zhDescription": "城市历史建筑与公共空间成为灯光艺术画布，观众可以步行欣赏多处光影作品。",
+      "enDescription": "Historic buildings and public spaces become canvases for light-based artworks.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1075,
+      "en": "Festival international de théâtre de rue d’Aurillac",
+      "zh": "欧里亚克街头戏剧节 Festival international de théâtre de rue d’Aurillac",
+      "place": "Aurillac, France",
+      "months": [
+        8
+      ],
+      "source": "https://www.aurillac.fr/festival-aurillac/",
+      "existingDate": "18–21 August 2027",
+      "existingStatus": "announced",
+      "zhDescription": "小城化为露天剧场，公共空间中的表演、身体艺术和实验戏剧汇聚。",
+      "enDescription": "A small city becomes an open-air theatre for performance and experimental street arts.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1076,
+      "en": "Chalon dans la rue",
+      "zh": "沙隆街头艺术节 Chalon dans la rue",
+      "place": "Chalon-sur-Saône, France",
+      "months": [
+        7
+      ],
+      "source": "https://www.chalondanslarue.com/fr/nos-activites/le-festival/presentation",
+      "existingDate": "22–25 July 2027",
+      "existingStatus": "announced",
+      "zhDescription": "街头戏剧、现场表演、数字艺术与城市空间结合，观众可以在城中探索不同作品。",
+      "enDescription": "Street theatre, live performance and digital arts transform the city into a public creative space.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1077,
+      "en": "Kinetic Grand Championship",
+      "zh": "动力雕塑大赛 Kinetic Grand Championship",
+      "place": "Arcata, California, United States",
+      "months": [
+        5
+      ],
+      "source": "https://www.visitcalifornia.com/event/kinetic-grand-championship/",
+      "existingDate": "29–31 May 2027",
+      "existingStatus": "announced",
+      "zhDescription": "自制人力艺术车辆跨越不同地形，工程、装置艺术和趣味竞赛相互结合。",
+      "enDescription": "Human-powered artistic vehicles cross varied terrain in a creative contest combining engineering and endurance.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1078,
+      "en": "Mermaid Parade",
+      "zh": "美人鱼大游行 Mermaid Parade",
+      "place": "Coney Island, New York, United States",
+      "months": [
+        6
+      ],
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "existingDate": "Early summer / June reference",
+      "existingStatus": "pending",
+      "zhDescription": "海滨社区艺术巡游，神话海洋人物、手工服饰、舞团、乐队与创意花车同场出现。",
+      "enDescription": "A seaside community art parade featuring fantastical marine characters, costumes, dancers and floats.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1079,
+      "en": "National Cowboy Poetry Gathering",
+      "zh": "全国牛仔诗歌聚会 National Cowboy Poetry Gathering",
+      "place": "Elko, Nevada, United States",
+      "months": [
+        1
+      ],
+      "source": "https://www.nationalcowboypoetrygathering.org/",
+      "existingDate": "25–30 January 2027",
+      "existingStatus": "announced",
+      "zhDescription": "围绕西部牧场生活的口述诗歌、歌曲和文化聚会，是理解牛仔传统的独特窗口。",
+      "enDescription": "Poetry, songs and storytelling illuminate the oral traditions of Western ranching communities.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    },
+    {
+      "id": 1080,
+      "en": "World Buskers Festival",
+      "zh": "世界街头艺人节 World Buskers Festival",
+      "place": "Christchurch, New Zealand",
+      "months": [
+        1
+      ],
+      "source": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "existingDate": "21–31 January 2027",
+      "existingStatus": "announced",
+      "zhDescription": "市中心不同演出地点汇聚街头艺人，杂技、喜剧和现场表演进入公共空间。",
+      "enDescription": "Street performers bring circus, comedy and live entertainment into public spaces across Christchurch.",
+      "photoStatus": "pending",
+      "audit": {
+        "bilingualPresent": true,
+        "monthsValid": true,
+        "sourcePresent": true,
+        "withinBatchDuplicate": false,
+        "dateVerification": "not_rechecked_this_run"
+      }
+    }
+  ],
+  "next": "Verify remaining dates and individual photo licenses; cross-batch dedup pending."
+}
