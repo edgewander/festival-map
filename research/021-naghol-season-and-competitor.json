@@ -1,0 +1,44 @@
+{
+  "checked": "2026-12-25",
+  "records": [
+    {
+      "id": 1042,
+      "dateStatus": "seasonal_reference_2027_exact_dates_unverified",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "supplement": "https://images.impartmedia.com/vanuatu.travel/documents/Monthly-Product-Update-January-2026-FINAL.pdf#page=40",
+      "note": "2026 tourism office event lists Saturdays April–June; separate official product update lists different weekdays by operator. Do not present Saturdays as universal or 2027 dates as announced.",
+      "zhDescription": "瓦努阿图彭特科斯特岛的传统陆地跳水仪式与山药丰收及成年礼有关。不同村落的活动安排有所差异，旅行前应确认具体日期。",
+      "enDescription": "Pentecost Island’s land-diving tradition is associated with the yam harvest and rites of passage. Schedules vary by community; confirm the specific ceremony before travelling.",
+      "photoStatus": "pending"
+    }
+  ],
+  "competitorLeads": [
+    {
+      "url": "https://www.festivalcodex.com/festival/naghol/",
+      "name": "Festival Codex",
+      "observed": "Country, category, month, recurrence type, attendance availability and source guidance; separates seasonal windows from exact dates."
+    },
+    {
+      "url": "https://oiay.app/events/naghol-land-diving-pentecost",
+      "name": "OIAY",
+      "observed": "Event detail, countdown, date-based discovery and travel context; exact projected dates require independent verification."
+    }
+  ],
+  "photoRightsNotes": [
+    {
+      "id": 1070,
+      "url": "https://airguitarworldchampionships.com/en/media-en/",
+      "status": "restricted_to_event_media_coverage_other_uses_require_permission",
+      "note": "Individual photographer credits required; no photo approved for reuse."
+    }
+  ],
+  "checkpoint": {
+    "next": "expansion-03 remaining unverified dates and individual photo rights",
+    "fullBatchComplete": false
+  }
+}
