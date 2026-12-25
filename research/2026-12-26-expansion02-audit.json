@@ -1,0 +1,443 @@
+{
+  "checkedAt": "2026-12-26",
+  "sourceBlob": "3d41a2fd1c7177fd25a679d46a7f0d1b65a0b3ff",
+  "scope": "35 expansion-02 records; structural audit only, not full external verification",
+  "rows": [
+    {
+      "id": 1007,
+      "name": "Surova",
+      "months": [
+        1
+      ],
+      "existingDateStatus": "fixed",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ich.unesco.org/en/RL/surova-folk-feast-in-pernik-region-00968"
+    },
+    {
+      "id": 1008,
+      "name": "Tschäggättä",
+      "months": [
+        2
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.loetschental.ch/en/pleasure-culture/tschaeggaettae-loetschental-136"
+    },
+    {
+      "id": 1009,
+      "name": "Ichapekene Piesta",
+      "months": [
+        5,
+        7
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ich.unesco.org/en/RL/ichapekene-piesta-the-biggest-festival-of-san-ignacio-de-moxos-00627?RL=00627"
+    },
+    {
+      "id": 1010,
+      "name": "La Patum de Berga",
+      "months": [
+        5
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.spain.info/en/calendar/fiesta-patum-berga/"
+    },
+    {
+      "id": 1011,
+      "name": "Goroka Show",
+      "months": [
+        9
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://papuanewguinea.travel/events/goroka-show/"
+    },
+    {
+      "id": 1012,
+      "name": "Up Helly Aa",
+      "months": [
+        1
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.shetland.org/visit/events/lerwick-uha"
+    },
+    {
+      "id": 1013,
+      "name": "Bisket Jatra",
+      "months": [
+        4
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.film.gov.np/media/filmgov/uploads/Filming_in_Nepal_final_low_res-2020_ZVpSwKx.pdf#page=184"
+    },
+    {
+      "id": 1014,
+      "name": "Holy Week in Antigua Guatemala",
+      "months": [
+        3,
+        4
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://visitguatemala.gt/en/blog/holy-week-antigua-guatemala/"
+    },
+    {
+      "id": 1015,
+      "name": "Fiesta de San Pacho",
+      "months": [
+        9,
+        10
+      ],
+      "existingDateStatus": "fixed",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ich.unesco.org/fr/RL/le-festival-de-saint-francois-d-assise-quibdo-00640"
+    },
+    {
+      "id": 1016,
+      "name": "Fête du Citron",
+      "months": [
+        2
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.fete-du-citron.com/-programme-.html"
+    },
+    {
+      "id": 1017,
+      "name": "Virgen de la Candelaria",
+      "months": [
+        2
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ich.unesco.org/fr/RL/la-fete-de-la-virgen-de-la-candelaria-de-puno-00956"
+    },
+    {
+      "id": 1018,
+      "name": "Junkanoo",
+      "months": [
+        1,
+        12
+      ],
+      "existingDateStatus": "mixed",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.bahamas.com/fr/blog/junkanoo-in-the-bahamas-the-music-groups-and-christmas-celebrations"
+    },
+    {
+      "id": 1019,
+      "name": "Aomori Nebuta Festival",
+      "months": [
+        8
+      ],
+      "existingDateStatus": "fixed",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://aomori-tourism.com/en/spot/detail_15.html"
+    },
+    {
+      "id": 1020,
+      "name": "Takayama Spring Festival",
+      "months": [
+        4
+      ],
+      "existingDateStatus": "fixed",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.japan.travel/en/spot/151/"
+    },
+    {
+      "id": 1021,
+      "name": "Takayama Autumn Festival",
+      "months": [
+        10
+      ],
+      "existingDateStatus": "fixed",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.hida.jp/french/festivalsandevents/4000382.html"
+    },
+    {
+      "id": 1022,
+      "name": "Qoyllur Rit’i Pilgrimage",
+      "months": [
+        5,
+        6
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ich.unesco.org/fr/RL/le-pelerinage-au-sanctuaire-du-seigneur-de-qoyllurit-i-00567?RL=00567"
+    },
+    {
+      "id": 1023,
+      "name": "Fiesta de La Tirana",
+      "months": [
+        7
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://chile.travel/en/events/la-tirana-2026/"
+    },
+    {
+      "id": 1024,
+      "name": "Festival de Parintins",
+      "months": [
+        6
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://festivaldeparintins.art.br/"
+    },
+    {
+      "id": 1025,
+      "name": "Vodun Days",
+      "months": [
+        1
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://vodundays.bj/en/about-us-vodun-days/"
+    },
+    {
+      "id": 1026,
+      "name": "Meskel",
+      "months": [
+        9
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ich.unesco.org/en/RL/demera-bonfire-lighting-that-marks-the-end-of-the-annual-finding-of-the-true-holy-cross-of-jesus-christ-celebrations-00858"
+    },
+    {
+      "id": 1027,
+      "name": "Cheung Chau Bun Festival",
+      "months": [
+        4,
+        5
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.discoverhongkong.com/eng/neighbourhoods/outlying-islands/cheung-chau-island-hopping.html"
+    },
+    {
+      "id": 1028,
+      "name": "Thaipusam at Batu Caves",
+      "months": [
+        1,
+        2
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.malaysia.travel/index.php/events/thaipusam-4"
+    },
+    {
+      "id": 1029,
+      "name": "Ratha Jatra",
+      "months": [
+        6,
+        7
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://odishatourism.gov.in/en/best-time-to-visit"
+    },
+    {
+      "id": 1030,
+      "name": "Durga Puja",
+      "months": [
+        9,
+        10
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703"
+    },
+    {
+      "id": 1031,
+      "name": "Procession of the Holy Blood",
+      "months": [
+        5
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.bloedprocessiebrugge.be/en/practical-information"
+    },
+    {
+      "id": 1032,
+      "name": "Batalla del Vino",
+      "months": [
+        6
+      ],
+      "existingDateStatus": "fixed",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.spain.info/en/destination/haro/"
+    },
+    {
+      "id": 1033,
+      "name": "Wave-Gotik-Treffen",
+      "months": [
+        5
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://wavegotik.de/english/info/info.php"
+    },
+    {
+      "id": 1034,
+      "name": "Rainforest World Music Festival",
+      "months": [
+        6
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://rwmf.net/"
+    },
+    {
+      "id": 1035,
+      "name": "Phi Ta Khon",
+      "months": [
+        6,
+        7
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/512704"
+    },
+    {
+      "id": 1036,
+      "name": "Hornbill Festival",
+      "months": [
+        12
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://ipr.nagaland.gov.in/index.php/niis-news/president-murmu-highlights-nagalands-cultural-heritage-unity-and-sustainable-development-at-27th-hornbill-festival"
+    },
+    {
+      "id": 1037,
+      "name": "Bregenz Festival",
+      "months": [
+        7,
+        8
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://bregenzerfestspiele.com/en/2027-festival-programme"
+    },
+    {
+      "id": 1038,
+      "name": "Oerol Festival",
+      "months": [
+        6
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://oerol.nl/en/faq/"
+    },
+    {
+      "id": 1039,
+      "name": "Garma Festival",
+      "months": [
+        7,
+        8
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://yyf.com.au/garma-festival/about-garma-festival/"
+    },
+    {
+      "id": 1040,
+      "name": "Rotterdam Summer Carnival",
+      "months": [
+        7
+      ],
+      "existingDateStatus": "announced",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://www.zomercarnaval.org/"
+    },
+    {
+      "id": 1041,
+      "name": "Boryeong Mud Festival",
+      "months": [
+        7,
+        8
+      ],
+      "existingDateStatus": "pending",
+      "missing": [],
+      "photoStatus": "pending",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=586&vcontsId=96386"
+    }
+  ],
+  "evidence": [
+    {
+      "id": 1008,
+      "status": "announced",
+      "start": "2027-02-03",
+      "end": "2027-02-09",
+      "highlights": [
+        "2027-02-04",
+        "2027-02-06"
+      ],
+      "sources": [
+        "https://www.loetschental.ch/de/genuss-kultur/tschaeggaettae-loetschental-136",
+        "https://www.bls.ch/de/freizeit-und-ferien/ausfluege/loetschental"
+      ],
+      "note": "English page has contradictory Feb 7 run date; German and French pages and BLS agree Feb 4."
+    },
+    {
+      "id": 1024,
+      "status": "announced",
+      "start": "2027-06-25",
+      "end": "2027-06-27",
+      "sources": [
+        "https://festivaldeparintins.art.br/",
+        "https://baladapp.com.br/evento/a/9240"
+      ],
+      "note": "Official site photos explicitly rights reserved; do not reuse. Ticket page currently reports sold out; recheck before publication."
+    },
+    {
+      "id": 1011,
+      "status": "pending",
+      "sources": [
+        "https://pngagriculturehub.com/events/goroka-show-2027"
+      ],
+      "note": "Secondary source reports awaiting organizer confirmation; no official 2027 date verified."
+    }
+  ],
+  "next": "Continue expansion-02 unresolved dates and individual photo licenses; avoid repeating Naghol and expansion-03 inventory. Check prior evidence before merging.",
+  "limitations": "No image assets uploaded; no repository-wide dedup or complete date verification claimed."
+}
