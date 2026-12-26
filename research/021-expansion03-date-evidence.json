@@ -1,0 +1,103 @@
+{
+  "checked": "2026-12-26",
+  "published": false,
+  "records": [
+    {
+      "id": 1042,
+      "en": "Naghol",
+      "dateStatus": "seasonal_2027_unconfirmed",
+      "start": null,
+      "end": null,
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "2026 April 4–June 27; operator weekdays vary; 2027 dates not verified",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1078,
+      "en": "Mermaid Parade",
+      "dateStatus": "official_2027_pending",
+      "start": null,
+      "end": null,
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "note": "Organizer explicitly says check back for 2027 information",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1057,
+      "en": "FESPACO",
+      "dateStatus": "confirmed",
+      "start": "2027-03-20",
+      "end": "2027-03-27",
+      "source": "https://fespaco.bf/en/regulation-accreditations-fespaco-2027/",
+      "note": "Older selection regulation gives February 27–March 6; newer accreditation and September government announcement support March 20–27",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1072,
+      "en": "JORVIK Viking Festival",
+      "dateStatus": "confirmed",
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "note": "Organizer confirms",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1080,
+      "en": "World Buskers Festival",
+      "dateStatus": "confirmed",
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "source": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "note": "Opening night January 21; main program January 22–31",
+      "photoStatus": "not_reviewed_this_run"
+    }
+  ],
+  "checkpoint": {
+    "dateReviewedIds": [
+      1042,
+      1078,
+      1057,
+      1072,
+      1080
+    ],
+    "remainingExpansion03Ids": [
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1048,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1068,
+      1069,
+      1070,
+      1071,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1079
+    ],
+    "photoReview": "pending",
+    "dedup": "pending"
+  }
+}
