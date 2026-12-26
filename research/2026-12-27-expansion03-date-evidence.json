@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-12-27",
+  "scope": "expansion-03 date evidence only",
+  "records": [
+    {
+      "id": 1042,
+      "start": "2027-04-03",
+      "end": "2027-06-26",
+      "status": "seasonal_estimate",
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "2026 official dates only; 2027 Saturdays projected; village schedules vary",
+      "photoStatus": "not_checked_in_this_pass"
+    },
+    {
+      "id": 1048,
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "status": "official",
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "photoStatus": "not_checked_in_this_pass"
+    },
+    {
+      "id": 1057,
+      "start": "2027-03-20",
+      "end": "2027-03-27",
+      "status": "official",
+      "source": "https://fespaco.bf/en/call-for-entries-fespaco-2027/",
+      "note": "Older February dates superseded",
+      "photoStatus": "not_checked_in_this_pass"
+    },
+    {
+      "id": 1068,
+      "start": "2027-07-18",
+      "end": "2027-07-25",
+      "status": "official",
+      "source": "https://www.boomfestival.org/2027",
+      "photoStatus": "not_checked_in_this_pass"
+    },
+    {
+      "id": 1069,
+      "start": "2027-07-02",
+      "end": "2027-07-03",
+      "status": "official",
+      "source": "https://eukonkanto.fi/en/front-page/",
+      "photoStatus": "not_checked_in_this_pass"
+    },
+    {
+      "id": 1070,
+      "start": "2027-08-25",
+      "end": "2027-08-27",
+      "status": "official",
+      "source": "https://airguitarworldchampionships.com/en/2027-schedule/",
+      "photoStatus": "not_checked_in_this_pass"
+    },
+    {
+      "id": 1072,
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "status": "official",
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "photoStatus": "not_checked_in_this_pass"
+    }
+  ],
+  "checkpoint": {
+    "dateEvidenceCheckedIds": [
+      1042,
+      1048,
+      1057,
+      1068,
+      1069,
+      1070,
+      1072
+    ],
+    "remainingIds": [
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1071,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1079,
+      1080
+    ],
+    "fullResearchComplete": false
+  }
+}
