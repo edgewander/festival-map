@@ -1,0 +1,59 @@
+{
+  "checked": "2026-12-27",
+  "scope": "expansion-03 targeted date checks",
+  "records": [
+    {
+      "id": 1042,
+      "status": "seasonal_unconfirmed",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "Official page still lists 2026; operator weekdays vary.",
+      "sourceSupplement": "https://images.impartmedia.com/vanuatu.travel/documents/Monthly-Product-Update-January-2026-FINAL.pdf"
+    },
+    {
+      "id": 1052,
+      "status": "confirmed",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019"
+    },
+    {
+      "id": 1053,
+      "status": "pending",
+      "source": "https://taiwangods.moi.gov.tw/html/landscape_EN/1_0011.aspx?i=39",
+      "note": "Third lunar month; exact date determined by temple.",
+      "secondary": "https://taiwanwhatson.com/articles/mazu-pilgrimages-2027-guide/"
+    },
+    {
+      "id": 1078,
+      "status": "pending",
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "note": "Organizer explicitly asks visitors to check back for 2027."
+    },
+    {
+      "id": 1051,
+      "status": "pending_secondary_evidence",
+      "months": [
+        5,
+        6
+      ],
+      "source": "https://fesfestival.com/",
+      "secondary": "https://visiterafriqueunie.com/en/events/fes-festival-of-world-sacred-music/",
+      "note": "2027 not announced according to secondary source; official confirmation still needed."
+    }
+  ],
+  "competitorCandidates": [
+    "https://www.festivalcodex.com/festival/naghol/",
+    "https://reasontogo.com/events/naghol-land-diving",
+    "https://oiay.app/events/naghol-land-diving-pentecost"
+  ],
+  "checkpoint": {
+    "next": "remaining expansion-03 dates and photo licenses",
+    "photos": "not checked",
+    "dedup": "not checked"
+  }
+}
