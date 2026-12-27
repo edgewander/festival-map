@@ -1,0 +1,624 @@
+{
+  "checkedOn": "2026-12-28",
+  "sourceBlob": "7472a830213bc091780e164d2331f197a1d4f81f",
+  "scope": "39-record structural audit; five official date checks; other dates and all photo rights remain unverified in this run",
+  "records": [
+    {
+      "id": 1042,
+      "name": "Naghol / Land Diving",
+      "place": "Pentecost Island, Vanuatu",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "existingDate": "April–June reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1043,
+      "name": "Durbar in Kano",
+      "place": "Kano, Nigeria",
+      "months": [
+        3,
+        5
+      ],
+      "existingDate": "March and May reference; local edition pending",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1044,
+      "name": "Gifaataa",
+      "place": "Wolaita Sodo, Ethiopia",
+      "months": [
+        9,
+        10
+      ],
+      "existingDate": "Mid-September to early October reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1045,
+      "name": "Sango Festival",
+      "place": "Oyo, Nigeria",
+      "months": [
+        8
+      ],
+      "existingDate": "August reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1046,
+      "name": "Falles and Fallaires",
+      "place": "Andorra la Vella, Andorra",
+      "months": [
+        6
+      ],
+      "existingDate": "Traditional 23 June; Ordino 28 June",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1047,
+      "name": "World Bodypainting Festival Italy",
+      "place": "Vipiteno, Italy",
+      "months": [
+        7
+      ],
+      "existingDate": "2–3 July 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1048,
+      "name": "World Bog Snorkelling Championships",
+      "place": "Llanwrtyd Wells, United Kingdom",
+      "months": [
+        8
+      ],
+      "existingDate": "29 August 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "official_confirmed",
+        "start": "2027-08-29",
+        "end": "2027-08-29",
+        "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1049,
+      "name": "FiraTàrrega",
+      "place": "Tàrrega, Spain",
+      "months": [
+        9
+      ],
+      "existingDate": "Second weekend of September reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1050,
+      "name": "Ségou’Art – Festival sur le Niger",
+      "place": "Ségou, Mali",
+      "months": [
+        2
+      ],
+      "existingDate": "1–6 February 2027; riverfront concerts 3–6 February",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1051,
+      "name": "Fes Festival of World Sacred Music",
+      "place": "Fes, Morocco",
+      "months": [
+        6
+      ],
+      "existingDate": "June reference; held in June 2026",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1052,
+      "name": "Yanshui Beehive Fireworks",
+      "place": "Yanshui, Tainan, Taiwan",
+      "months": [
+        2
+      ],
+      "existingDate": "February 2027 Lantern Festival reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1053,
+      "name": "Dajia Mazu Pilgrimage",
+      "place": "Dajia, Taichung, Taiwan",
+      "months": [
+        4,
+        5
+      ],
+      "existingDate": "Third lunar month; April–May 2027 reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1054,
+      "name": "Thrissur Pooram",
+      "place": "Thrissur, India",
+      "months": [
+        4
+      ],
+      "existingDate": "17 April 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1055,
+      "name": "Fête de l’Omelette Géante",
+      "place": "Bessières, France",
+      "months": [
+        3,
+        4
+      ],
+      "existingDate": "Easter Monday; 29 March 2027 by annual rule",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1056,
+      "name": "Festival de las Máscaras de Hatillo",
+      "place": "Hatillo, Puerto Rico",
+      "months": [
+        12
+      ],
+      "existingDate": "Traditional 28 December",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1057,
+      "name": "FESPACO",
+      "place": "Ouagadougou, Burkina Faso",
+      "months": [
+        3
+      ],
+      "existingDate": "20–27 March 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "official_confirmed",
+        "start": "2027-03-20",
+        "end": "2027-03-27",
+        "source": "https://fespaco.bf/en/call-for-accreditations-fespaco-2027/",
+        "note": "Supersedes earlier Feb 27–Mar 6 dates; later official accreditation notice confirms March 20–27."
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1058,
+      "name": "Festival International du Sahara de Douz",
+      "place": "Douz, Tunisia",
+      "months": [
+        12
+      ],
+      "existingDate": "December reference; 23–26 December in 2026",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1059,
+      "name": "Moussem of Tan-Tan",
+      "place": "Tan-Tan, Morocco",
+      "months": [
+        10,
+        11
+      ],
+      "existingDate": "2026 reference 30 October–3 November; 2027 timing pending",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1060,
+      "name": "Urs of Lal Shahbaz Qalandar",
+      "place": "Sehwan Sharif, Pakistan",
+      "months": [
+        1,
+        2
+      ],
+      "existingDate": "January–February reference; Islamic lunar calendar",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1061,
+      "name": "Jerash Festival of Culture and Arts",
+      "place": "Jerash, Jordan",
+      "months": [
+        7,
+        8
+      ],
+      "existingDate": "Late July to early August reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1062,
+      "name": "Pingxi Sky Lantern Festival",
+      "place": "Pingxi, New Taipei, Taiwan",
+      "months": [
+        2
+      ],
+      "existingDate": "20 and 27 February 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1063,
+      "name": "Shoton Festival",
+      "place": "Lhasa, Tibet, China",
+      "months": [
+        8,
+        9
+      ],
+      "existingDate": "August–September reference; held in August 2026",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1064,
+      "name": "Miao Sisters’ Meal Festival",
+      "place": "Taijiang, Guizhou, China",
+      "months": [
+        4
+      ],
+      "existingDate": "April reference; lunar tradition",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1065,
+      "name": "Jambay Lhakhang Drup",
+      "place": "Bumthang, Bhutan",
+      "months": [
+        11
+      ],
+      "existingDate": "14–17 November 2027 (tentative calendar)",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1066,
+      "name": "Kataragama Esala Festival",
+      "place": "Kataragama, Sri Lanka",
+      "months": [
+        7
+      ],
+      "existingDate": "July reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1067,
+      "name": "Fiesta del Colacho",
+      "place": "Castrillo de Murcia, Spain",
+      "months": [
+        5,
+        6
+      ],
+      "existingDate": "Sunday after Corpus Christi; programme pending",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1068,
+      "name": "Boom Festival",
+      "place": "Idanha-a-Nova, Portugal",
+      "months": [
+        7
+      ],
+      "existingDate": "18–25 July 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "official_confirmed",
+        "start": "2027-07-18",
+        "end": "2027-07-25",
+        "source": "https://www.boomfestival.org/2027"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1069,
+      "name": "Wife-carrying World Championship",
+      "place": "Sonkajärvi, Finland",
+      "months": [
+        7
+      ],
+      "existingDate": "2–3 July 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1070,
+      "name": "Air Guitar World Championships",
+      "place": "Oulu, Finland",
+      "months": [
+        8
+      ],
+      "existingDate": "25–27 August 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "official_confirmed",
+        "start": "2027-08-25",
+        "end": "2027-08-27",
+        "source": "https://airguitarworldchampionships.com/en/2027-schedule/"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1071,
+      "name": "Medieval Week",
+      "place": "Visby, Sweden",
+      "months": [
+        8
+      ],
+      "existingDate": "8–15 August 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1072,
+      "name": "Jorvik Viking Festival",
+      "place": "York, United Kingdom",
+      "months": [
+        2
+      ],
+      "existingDate": "8–14 February 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "official_confirmed",
+        "start": "2027-02-08",
+        "end": "2027-02-14",
+        "source": "https://jorvikvikingfestival.co.uk/"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1073,
+      "name": "Fête de l’Escalade",
+      "place": "Geneva, Switzerland",
+      "months": [
+        12
+      ],
+      "existingDate": "December reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1074,
+      "name": "Fête des Lumières",
+      "place": "Lyon, France",
+      "months": [
+        12
+      ],
+      "existingDate": "December reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1075,
+      "name": "Festival international de théâtre de rue d’Aurillac",
+      "place": "Aurillac, France",
+      "months": [
+        8
+      ],
+      "existingDate": "18–21 August 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1076,
+      "name": "Chalon dans la rue",
+      "place": "Chalon-sur-Saône, France",
+      "months": [
+        7
+      ],
+      "existingDate": "22–25 July 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1077,
+      "name": "Kinetic Grand Championship",
+      "place": "Arcata, California, United States",
+      "months": [
+        5
+      ],
+      "existingDate": "29–31 May 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1078,
+      "name": "Mermaid Parade",
+      "place": "Coney Island, New York, United States",
+      "months": [
+        6
+      ],
+      "existingDate": "Early summer / June reference",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1079,
+      "name": "National Cowboy Poetry Gathering",
+      "place": "Elko, Nevada, United States",
+      "months": [
+        1
+      ],
+      "existingDate": "25–30 January 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    },
+    {
+      "id": 1080,
+      "name": "World Buskers Festival",
+      "place": "Christchurch, New Zealand",
+      "months": [
+        1
+      ],
+      "existingDate": "21–31 January 2027",
+      "bilingualPresent": true,
+      "existingPhotoStatus": "pending",
+      "dateReview": {
+        "status": "not_rechecked"
+      },
+      "photoReview": "not_rechecked"
+    }
+  ],
+  "checkpoint": {
+    "next": "Review remaining 34 dates and photo licenses; check existing research before repeating.",
+    "dedup": "Only within this batch",
+    "duplicateIds": []
+  }
+}
