@@ -1,0 +1,120 @@
+{
+  "checked": "2026-12-27",
+  "scope": "expansion-03 date evidence only; no frontend changes",
+  "records": [
+    {
+      "id": 1042,
+      "start": null,
+      "end": null,
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "dateStatus": "seasonal_2027_exact_pending",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "previousOfficialDates": [
+        "2026-04-04",
+        "2026-06-27"
+      ],
+      "note": "Official tourism page still lists 2026; operator days vary, confirm locally.",
+      "secondarySource": "https://images.impartmedia.com/vanuatu.travel/documents/Monthly-Product-Update-January-2026-FINAL.pdf#page=40",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1048,
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "dateStatus": "official_2027_published",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1054,
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "source": "https://www.keralatourism.org/festivalcalendar/",
+      "dateStatus": "official_2027_published",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1057,
+      "start": "2027-03-20",
+      "end": "2027-03-27",
+      "source": "https://fespaco.bf/en/call-for-entries-fespaco-2027/",
+      "dateStatus": "official_2027_published",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1070,
+      "start": "2027-08-25",
+      "end": "2027-08-27",
+      "source": "https://airguitarworldchampionships.com/en/2027-schedule/",
+      "dateStatus": "official_2027_published",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1072,
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "dateStatus": "official_2027_published",
+      "photoStatus": "not_reviewed_this_run"
+    },
+    {
+      "id": 1080,
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "source": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "dateStatus": "official_2027_published",
+      "note": "Opening night January 21; main programme January 22–31.",
+      "photoStatus": "not_reviewed_this_run"
+    }
+  ],
+  "checkpoint": {
+    "dateEvidenceCompletedIds": [
+      1042,
+      1048,
+      1054,
+      1057,
+      1070,
+      1072,
+      1080
+    ],
+    "remainingExpansion03Ids": [
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1055,
+      1056,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1068,
+      1069,
+      1071,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1079
+    ],
+    "next": "Check existing research for remaining IDs before searching; photo rights remain separate."
+  }
+}
