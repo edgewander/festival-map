@@ -1,0 +1,105 @@
+{
+  "checked": "2026-12-27",
+  "published": false,
+  "records": [
+    {
+      "id": 1042,
+      "dateStatus": "official_2027_pending",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "previousOfficialDates": [
+        "2026-04-04",
+        "2026-06-27"
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "2026 Ratap schedule only; other operators have different weekdays. No confirmed 2027 dates.",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1048,
+      "dateStatus": "official_confirmed",
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships"
+    },
+    {
+      "id": 1057,
+      "dateStatus": "official_confirmed",
+      "start": "2027-03-20",
+      "end": "2027-03-27",
+      "source": "https://fespaco.bf/en/regulation-accreditations-fespaco-2027/",
+      "corroboration": "https://www.presidencedufaso.bf/wp-content/uploads/2026/12/CONSEIL-DES-MINISTRES-N%C2%B028-DU-24-SEPTEMBRE-2026.pdf",
+      "note": "Older official selection rules still show Feb 27–Mar 6; superseded by accreditation notice and September government communiqué."
+    },
+    {
+      "id": 1072,
+      "dateStatus": "official_confirmed",
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "source": "https://jorvikvikingfestival.co.uk/"
+    }
+  ],
+  "competitorCandidates": [
+    {
+      "name": "Festival Codex",
+      "url": "https://www.festivalcodex.com/festival/naghol/",
+      "observation": "Seasonal recurrence distinguished from exact dates"
+    },
+    {
+      "name": "ReasonToGo",
+      "url": "https://reasontogo.com/events/naghol-land-diving",
+      "observation": "Expected versus confirmed dates and travel logistics"
+    }
+  ],
+  "checkpoint": {
+    "source": "data/expansion-03.js",
+    "reviewedIds": [
+      1042,
+      1048,
+      1057,
+      1072
+    ],
+    "remainingIds": [
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1068,
+      1069,
+      1070,
+      1071,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1079,
+      1080
+    ],
+    "photoReview": "pending",
+    "dedup": "pending"
+  }
+}
