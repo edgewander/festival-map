@@ -1,0 +1,49 @@
+{
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "id": 1042,
+      "country": "Vanuatu",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "dateStatus": "2027_exact_dates_not_found",
+      "start": null,
+      "end": null,
+      "previousOfficialDates": [
+        "2026-04-04",
+        "2026-06-27"
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "additionalSource": "https://images.impartmedia.com/vanuatu.travel/documents/Monthly-Product-Update-January-2026-FINAL.pdf#page=40",
+      "zhDescription": "彭特科斯特岛南部村落在山药收获季举行传统跳水仪式。男子从木塔跃下，以藤蔓系住脚踝。各村及运营方日期不同，游客须提前确认。",
+      "enDescription": "Southern Pentecost communities mark the yam harvest with traditional land diving from wooden towers using vines. Schedules vary by village and operator; visitors should confirm locally.",
+      "photoStatus": "pending",
+      "dedupStatus": "pending"
+    }
+  ],
+  "competitors": [
+    {
+      "url": "https://www.festivalcodex.com/festival/naghol/",
+      "name": "Festival Codex",
+      "observed": "Seasonal recurrence classification, month filters, explicit missing attendance data and official confirmation warning."
+    },
+    {
+      "url": "https://reasontogo.com/events/naghol-land-diving",
+      "name": "ReasonToGo",
+      "observed": "Separates projected 2027 season from historical confirmed dates."
+    }
+  ],
+  "checkpoint": {
+    "dateReviewCompleted": [
+      1042
+    ],
+    "nextCandidate": 1043,
+    "remainingPhotoReview": [
+      1042
+    ],
+    "fullCoverage": false
+  }
+}
