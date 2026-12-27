@@ -1,0 +1,27 @@
+{
+  "checked": "2026-12-28",
+  "records": [
+    {
+      "id": 1049,
+      "when": "2027年9月9–12日",
+      "date": "9–12 September 2027",
+      "months": [
+        9
+      ],
+      "status": "announced",
+      "sources": [
+        "https://www.cofae.net/es/programacion/c/10-firatarrega.html",
+        "https://www.kulturklik.euskadi.eus/noticia/2026/07/01/firatarrega-2027-convocatoria-artistica/webkklik01-detnewpr/es/",
+        "https://femturisme.cat/adjunts/agenda/fira-tarrega.pdf?v=1753441530#page=110"
+      ],
+      "photoStatus": "pending"
+    }
+  ],
+  "checkpoint": {
+    "file": "data/expansion-03.js",
+    "dateVerifiedIds": [
+      1049
+    ],
+    "remaining": "Other entries and photo rights remain pending; no frontend changes."
+  }
+}
