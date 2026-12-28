@@ -1,0 +1,35 @@
+{
+  "checked": "2026-12-29",
+  "published": false,
+  "records": [
+    {
+      "en": "Kurentovanje",
+      "zh": "普图伊库伦特狂欢节",
+      "country": "Slovenia",
+      "place": "Ptuj",
+      "months": [
+        2
+      ],
+      "start": "2027-02-03",
+      "end": "2027-02-09",
+      "dateStatus": "official_confirmed",
+      "source": "https://kurentovanje.net/eng/program/",
+      "secondarySource": "https://visitptuj.eu/it/esperienze/eventi-attuali/kurentovanje-in-ptuj-2027/",
+      "highlights": [
+        {
+          "date": "2027-02-02",
+          "note": "Opening ritual at midnight into February 3"
+        },
+        {
+          "date": "2027-02-07",
+          "note": "International ethnographic and carnival parade, noon"
+        }
+      ],
+      "zhDescription": "普图伊的冬季狂欢节，以戴角或羽饰面具、佩戴铃铛的库伦特传统角色为特色。2月7日的国际民俗巡游是主要看点。",
+      "enDescription": "Ptuj's winter carnival features traditional Kurent figures wearing bells and horned or feathered masks. The international ethnographic parade on February 7 is a highlight.",
+      "photoStatus": "pending",
+      "dedupStatus": "match existing entry before import"
+    }
+  ],
+  "checkpoint": "Date verified; photo rights and repository ID matching remain pending."
+}
