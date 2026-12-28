@@ -1,0 +1,124 @@
+{
+  "checked": "2026-12-28",
+  "published": false,
+  "records": [
+    {
+      "id": 1042,
+      "start": null,
+      "end": null,
+      "dateStatus": "seasonal_official_2027_pending",
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "photoStatus": "pending",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "operatorTourDates": [
+        "2027-04-17/2027-04-19",
+        "2027-05-01/2027-05-03",
+        "2027-06-05/2027-06-07"
+      ],
+      "operatorSource": "https://vanuatuecotours.com/tours/pentecost-vanuatu-land-diving/"
+    },
+    {
+      "id": 1048,
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "dateStatus": "official",
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1057,
+      "start": "2027-03-20",
+      "end": "2027-03-27",
+      "dateStatus": "official",
+      "source": "https://fespaco.bf/en/call-for-entries-fespaco-2027/",
+      "photoStatus": "pending",
+      "note": "Later official call supersedes older February dates."
+    },
+    {
+      "id": 1068,
+      "start": "2027-07-18",
+      "end": "2027-07-25",
+      "dateStatus": "official",
+      "source": "https://www.boomfestival.org/2027",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1070,
+      "start": "2027-08-25",
+      "end": "2027-08-27",
+      "dateStatus": "official",
+      "source": "https://airguitarworldchampionships.com/en/2027-schedule/",
+      "photoStatus": "pending",
+      "photoRightsNote": "Media coverage only; other uses require permission. Not cleared for directory.",
+      "photoRightsSource": "https://airguitarworldchampionships.com/en/media-en/"
+    },
+    {
+      "id": 1072,
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "dateStatus": "official",
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1079,
+      "start": "2027-01-25",
+      "end": "2027-01-30",
+      "dateStatus": "official",
+      "source": "https://www.nationalcowboypoetrygathering.org/",
+      "photoStatus": "pending"
+    }
+  ],
+  "checkpoint": {
+    "sourceFile": "data/expansion-03.js",
+    "dateReviewedIds": [
+      1042,
+      1048,
+      1057,
+      1068,
+      1070,
+      1072,
+      1079
+    ],
+    "remainingDateIds": [
+      1043,
+      1044,
+      1045,
+      1046,
+      1047,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1069,
+      1071,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1080
+    ],
+    "photoReview": "pending",
+    "dedup": "pending"
+  }
+}
