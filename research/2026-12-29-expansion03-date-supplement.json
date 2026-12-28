@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-29",
+  "published": false,
+  "records": [
+    {
+      "id": 1052,
+      "dateStatus": "announced",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019"
+    },
+    {
+      "id": 1053,
+      "dateStatus": "pending_secondary_evidence",
+      "source": "https://taiwanwhatson.com/articles/mazu-pilgrimages-2027-guide/",
+      "note": "Date expected to be determined on 2027-02-20; not pilgrimage start."
+    },
+    {
+      "id": 1051,
+      "dateStatus": "pending_secondary_evidence",
+      "months": [
+        5,
+        6
+      ],
+      "source": "https://comemorocco.org/en/guides/fez-festival-of-world-sacred-music/"
+    },
+    {
+      "id": 1061,
+      "dateStatus": "pending_secondary_evidence",
+      "source": "https://guidejordan.com/events/jerash-festival/"
+    },
+    {
+      "id": 1078,
+      "dateStatus": "official_pending",
+      "source": "https://www.coneyisland.com/mermaidparade"
+    }
+  ],
+  "checkpoint": {
+    "prior": "021-expansion03-date-review.json",
+    "newReviewedIds": [
+      1052,
+      1053,
+      1051,
+      1061,
+      1078
+    ],
+    "photoReview": "pending",
+    "dedup": "pending"
+  },
+  "competitor": {
+    "name": "Festival Codex",
+    "url": "https://www.festivalcodex.com/festival/naghol/",
+    "observation": "Separates seasonal recurrence from exact edition dates."
+  }
+}
