@@ -1,0 +1,87 @@
+{
+  "checked": "2026-12-29",
+  "published": false,
+  "records": [
+    {
+      "id": 1042,
+      "country": "Vanuatu",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "start": null,
+      "end": null,
+      "dateStatus": "seasonal_2027_exact_pending",
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "photoStatus": "pending",
+      "dedupStatus": "pending"
+    },
+    {
+      "id": 1057,
+      "country": "Burkina Faso",
+      "months": [
+        3
+      ],
+      "start": "2027-03-20",
+      "end": "2027-03-27",
+      "dateStatus": "confirmed_rescheduled",
+      "source": "https://fespaco.bf/en/call-for-entries-fespaco-2027/",
+      "photoStatus": "pending",
+      "dedupStatus": "pending",
+      "note": "Earlier official regulation lists Feb 27–Mar 6; government announcement superseded it.",
+      "secondarySource": "https://aps.sn/la-30eme-edition-du-fespaco-aura-lieu-du-20-au-27-mars-2027-officiel/"
+    },
+    {
+      "id": 1068,
+      "country": "Portugal",
+      "months": [
+        7
+      ],
+      "start": "2027-07-18",
+      "end": "2027-07-25",
+      "dateStatus": "confirmed",
+      "source": "https://www.boomfestival.org/2027",
+      "photoStatus": "pending",
+      "dedupStatus": "pending",
+      "ticketStatus": "sold_out",
+      "ticketSource": "https://tickets.boomfestival.org/"
+    },
+    {
+      "id": 1071,
+      "country": "Sweden",
+      "months": [
+        8
+      ],
+      "start": "2027-08-08",
+      "end": "2027-08-15",
+      "dateStatus": "confirmed",
+      "source": "https://gotland.com/major-events-on-gotland/",
+      "photoStatus": "pending",
+      "dedupStatus": "pending"
+    },
+    {
+      "id": 1072,
+      "country": "United Kingdom",
+      "months": [
+        2
+      ],
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "dateStatus": "confirmed",
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "photoStatus": "pending",
+      "dedupStatus": "pending"
+    }
+  ],
+  "checkpoint": {
+    "dateReviewedIds": [
+      1042,
+      1057,
+      1068,
+      1071,
+      1072
+    ],
+    "next": "remaining expansion-03 IDs; photos and dedup pending; FiraTarrega search inconclusive"
+  }
+}
