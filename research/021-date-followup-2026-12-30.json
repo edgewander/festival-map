@@ -1,0 +1,52 @@
+{
+  "checked": "2026-12-30",
+  "published": false,
+  "records": [
+    {
+      "id": 1078,
+      "dateStatus": "official_pending",
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "evidence": "Organizer explicitly asks visitors to check back for 2027 information.",
+      "zh": "2027年日期待主办方公布；纽约科尼岛以海洋主题装扮和民间艺术巡游迎接夏季。",
+      "en": "A community art parade celebrating summer at Coney Island with maritime costumes; 2027 dates await the organizer's announcement.",
+      "photoStatus": "pending",
+      "dedupStatus": "pending"
+    },
+    {
+      "id": 1053,
+      "dateStatus": "pending_divination",
+      "source": "https://taiwangods.moi.gov.tw/html/landscape_EN/1_0011.aspx?i=39",
+      "supplement": "https://taiwanwhatson.com/articles/mazu-pilgrimages-2027-guide/",
+      "nextCheck": "2027-02-20",
+      "zh": "从大甲镇澜宫出发的九天八夜徒步进香，日期由庙方掷筊决定，预计元宵节公布。",
+      "en": "A nine-day pilgrimage from Dajia's Zhenlan Temple; dates are determined by temple divination, expected on Lantern Festival.",
+      "photoStatus": "pending",
+      "dedupStatus": "pending"
+    },
+    {
+      "id": 1065,
+      "dateStatus": "tentative",
+      "start": "2027-11-14",
+      "end": "2027-11-17",
+      "source": "https://www.bhutanyudruk.bt/wp-content/uploads/2026/02/tentative_festival_dates_2027-1.pdf#page=2",
+      "supplement": "https://bhutanfestivals.com/festivals/jambay-lhakhang-drup/",
+      "zh": "不丹布姆唐寺院秋季庆典，包含面具舞及火仪式；日期为暂定。",
+      "en": "An autumn temple festival in Bumthang featuring masked dances and a fire ritual; dates remain tentative.",
+      "photoStatus": "pending",
+      "dedupStatus": "pending"
+    }
+  ],
+  "competitorLead": {
+    "url": "https://festivaltv.tv/en/agenda",
+    "observed": "Month-grouped international event calendar with location and event details; dates require independent verification."
+  },
+  "checkpoint": {
+    "batch": "expansion-03",
+    "reviewedIds": [
+      1078,
+      1053,
+      1065
+    ],
+    "remaining": "Other records and all photo licensing checks; original Kandy asset still pending."
+  }
+}
