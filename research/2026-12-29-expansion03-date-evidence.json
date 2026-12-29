@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-12-29",
+  "records": [
+    {
+      "id": 1047,
+      "start": "2027-07-02",
+      "end": "2027-07-03",
+      "source": "https://bodypainting-festival.com/en/wbf-italy",
+      "dateStatus": "official_confirmed",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1048,
+      "start": "2027-08-29",
+      "end": "2027-08-29",
+      "source": "https://www.green-events.co.uk/world-bog-snorkelling-championships",
+      "dateStatus": "official_confirmed",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1068,
+      "start": "2027-07-18",
+      "end": "2027-07-25",
+      "source": "https://www.boomfestival.org/",
+      "dateStatus": "official_confirmed",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1070,
+      "start": "2027-08-25",
+      "end": "2027-08-27",
+      "source": "https://airguitarworldchampionships.com/en/2027-schedule/",
+      "dateStatus": "official_confirmed",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1072,
+      "start": "2027-02-08",
+      "end": "2027-02-14",
+      "source": "https://jorvikvikingfestival.co.uk/",
+      "dateStatus": "official_confirmed",
+      "photoStatus": "pending"
+    }
+  ],
+  "photoRightsNote": {
+    "id": 1070,
+    "source": "https://airguitarworldchampionships.com/en/media-en/",
+    "status": "permission_required_for_other_uses",
+    "note": "Media coverage only; photographer credit required; no blanket calendar reuse permission."
+  },
+  "checkpoint": {
+    "source": "data/expansion-03.js",
+    "dateVerifiedIds": [
+      1047,
+      1048,
+      1068,
+      1070,
+      1072
+    ],
+    "remainingDateIds": [
+      1042,
+      1043,
+      1044,
+      1045,
+      1046,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1056,
+      1057,
+      1058,
+      1059,
+      1060,
+      1061,
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067,
+      1069,
+      1071,
+      1073,
+      1074,
+      1075,
+      1076,
+      1077,
+      1078,
+      1079,
+      1080
+    ],
+    "note": "1042 third-party projection April 3–June 26 not official; retain pending. No photos verified or frontend changed."
+  }
+}
