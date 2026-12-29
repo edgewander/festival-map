@@ -1,0 +1,66 @@
+{
+  "checked": "2026-12-29",
+  "previous": "021-expansion03-date-review.json",
+  "records": [
+    {
+      "id": 1069,
+      "country": "Finland",
+      "months": [
+        7
+      ],
+      "start": "2027-07-02",
+      "end": "2027-07-03",
+      "dateStatus": "official",
+      "source": "https://eukonkanto.fi/en/front-page/",
+      "note": "Main championship July 3",
+      "photoStatus": "pending"
+    },
+    {
+      "id": 1080,
+      "country": "New Zealand",
+      "months": [
+        1
+      ],
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "dateStatus": "official",
+      "source": "https://www.worldbuskersfestival.co.nz/faqs/",
+      "note": "Opening Jan 21; main programme Jan 22–31",
+      "photoStatus": "pending"
+    }
+  ],
+  "remainingDateIds": [
+    1043,
+    1044,
+    1045,
+    1046,
+    1047,
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1058,
+    1059,
+    1060,
+    1061,
+    1062,
+    1063,
+    1064,
+    1065,
+    1066,
+    1067,
+    1071,
+    1073,
+    1074,
+    1075,
+    1076,
+    1077,
+    1078
+  ],
+  "photoReview": "pending",
+  "dedup": "pending"
+}
