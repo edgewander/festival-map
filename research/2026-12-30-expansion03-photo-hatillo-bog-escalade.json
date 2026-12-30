@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-30",
+  "scope": "expansion-03 photo candidates; source descriptions and explicit license checked, visual review and repository-wide duplicate check pending",
+  "records": [
+    {
+      "id": 1056,
+      "file": "Festival_de_Mascaras_de_Hatillo,_Puerto_Rico.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_de_Mascaras_de_Hatillo%2C_Puerto_Rico.jpg",
+      "author": "Joe Delgado",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "originalSource": "https://www.flickr.com/photos/enlaceapuertorico/4845040397/",
+      "date": "2010-07-31 (metadata; not verified capture date)",
+      "status": "metadata_verified_visual_review_pending",
+      "credit": "Joe Delgado / Wikimedia Commons / CC BY-SA 2.0",
+      "requirements": "Link source and license; indicate edits; share alike for adapted BY-SA images."
+    },
+    {
+      "id": 1056,
+      "file": "Festival_De_Mascaras_de_Hatillo,_Puerto_Rico.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_De_Mascaras_de_Hatillo%2C_Puerto_Rico.jpg",
+      "author": "Joe Delgado",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "originalSource": "https://flickr.com/photos/51732986@N05/4845658712",
+      "date": "2010-07-31 (metadata; not verified capture date)",
+      "status": "metadata_verified_visual_review_pending",
+      "credit": "Joe Delgado / Wikimedia Commons / CC BY-SA 2.0",
+      "requirements": "Link source and license; indicate edits; share alike for adapted BY-SA images."
+    },
+    {
+      "id": 1056,
+      "file": "Festival_de_las_Mascaras_en_Hatillo,_Puerto_Rico_fokuso.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_de_las_Mascaras_en_Hatillo%2C_Puerto_Rico_fokuso.jpg",
+      "author": "Oscar Rohena",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "originalSource": "https://www.flickr.com/photos/oscalito/447924578/",
+      "date": "2006-12-28; cropped derivative",
+      "status": "metadata_verified_visual_review_pending",
+      "credit": "Oscar Rohena / Wikimedia Commons / CC BY 2.0",
+      "requirements": "Link source and license; indicate edits; share alike for adapted BY-SA images."
+    },
+    {
+      "id": 1048,
+      "file": "RUD_2821_resize.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:RUD_2821_resize.JPG",
+      "author": "Rud-gr / Fotograferen.net",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "originalSource": "own work",
+      "date": "2008-08-25",
+      "status": "metadata_verified_visual_review_pending",
+      "credit": "Rud-gr / Fotograferen.net / Wikimedia Commons / CC BY-SA 3.0",
+      "requirements": "Link source and license; indicate edits; share alike for adapted BY-SA images."
+    },
+    {
+      "id": 1073,
+      "file": "Escalade_2026_-_Bourg_de_Four-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Escalade_2026_-_Bourg_de_Four-2.jpg",
+      "author": "MHM55",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalSource": "own work",
+      "date": "2026-12-12",
+      "status": "metadata_verified_visual_review_pending",
+      "credit": "MHM55 / Wikimedia Commons / CC BY-SA 4.0",
+      "requirements": "Link source and license; indicate edits; share alike for adapted BY-SA images."
+    }
+  ],
+  "excluded": [
+    {
+      "id": 1056,
+      "file": "Ruta 130 y Ruta 2 en Hatillo, Hatillo, Puerto Rico, estatua de Festival de las Mascaras.jpg",
+      "reason": "Statue, not live event"
+    },
+    {
+      "id": 1056,
+      "file": "Festival de las Mascaras en Hatillo barrio-pueblo, Puerto Rico.jpg",
+      "reason": "Same original as cropped candidate; do not count twice"
+    }
+  ],
+  "checkpoint": {
+    "next": "Continue photo candidates for expansion-03 excluding these exact files; do not repeat Naghol date research; verify existing photo inventory before promotion",
+    "frontendChanged": false
+  }
+}
