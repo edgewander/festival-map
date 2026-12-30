@@ -1,0 +1,66 @@
+{
+  "checked": "2026-12-31",
+  "records": [
+    {
+      "id": 1042,
+      "dateStatus": "season_supported_exact_2027_unverified",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://images.impartmedia.com/vanuatu.travel/documents/VANUATU-STOPOVER-HANDBOOK-CARNET-ESCALE.pdf#page=20",
+      "previousDates": [
+        "2026-04-04",
+        "2026-06-27"
+      ],
+      "previousSource": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "2026/27 tourism handbook supports April–June season, not exact 2027 dates; village schedules vary."
+    },
+    {
+      "id": 1052,
+      "dateStatus": "announced",
+      "start": "2027-02-19",
+      "end": "2027-02-20",
+      "months": [
+        2
+      ],
+      "source": "https://eng.taiwan.net.tw/m1.aspx?lid=082046&sNo=0002019",
+      "zhDescription": "台南盐水元宵期间的民俗庆典，以神轿巡行和密集蜂炮闻名。",
+      "enDescription": "A Lantern Festival tradition in Yanshui, Tainan, featuring religious processions and dense barrages of fireworks."
+    },
+    {
+      "id": 1078,
+      "dateStatus": "official_pending",
+      "source": "https://www.coneyisland.com/mermaidparade/",
+      "note": "Organizer explicitly asks visitors to check back for 2027 information."
+    },
+    {
+      "id": 1051,
+      "dateStatus": "pending_secondary_evidence",
+      "source": "https://comemorocco.org/en/guides/fez-festival-of-world-sacred-music/",
+      "previousDates": [
+        "2026-06-04",
+        "2026-06-07"
+      ],
+      "note": "Secondary source reports no 2027 announcement as of Dec 10; official confirmation still needed."
+    },
+    {
+      "id": 1061,
+      "dateStatus": "pending_secondary_evidence",
+      "source": "https://guidejordan.com/events/jerash-festival/",
+      "note": "Secondary report dated Dec 21 says 2027 dates not announced; official confirmation still needed."
+    }
+  ],
+  "scope": "date review only; photo rights and repository-wide dedup not completed",
+  "checkpoint": {
+    "reviewedIds": [
+      1042,
+      1052,
+      1078,
+      1051,
+      1061
+    ],
+    "next": "Remaining expansion-03 IDs, prioritize pending dates; do not repeat reviewed sources unless date status changes."
+  }
+}
