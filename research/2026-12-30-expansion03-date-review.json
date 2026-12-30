@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-30",
+  "records": [
+    {
+      "id": 1042,
+      "dateStatus": "season_verified_2027_exact_pending",
+      "months": [
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.vanuatu.travel/en/things-to-do/events/event/1-naghol-land-diving",
+      "note": "Official 2026 listing Apr 4–Jun 27; operator weekdays vary, do not generalize Saturdays to all villages.",
+      "additionalSource": "https://images.impartmedia.com/vanuatu.travel/documents/Monthly-Product-Update-January-2026-FINAL.pdf"
+    },
+    {
+      "id": 1049,
+      "start": "2027-09-09",
+      "end": "2027-09-12",
+      "dateStatus": "industry_call_confirmed_primary_pending",
+      "source": "https://www.faeteda.org/abierta-la-convocatoria-artistica-de-firatarrega-2027/"
+    },
+    {
+      "id": 1051,
+      "months": [
+        5,
+        6
+      ],
+      "dateStatus": "2027_not_found",
+      "source": "https://www.fesdaytrips.com/journal/fes-sacred-music-festival-2027",
+      "note": "Secondary source; 2026 June 4–7; separate from Sufi culture festival."
+    },
+    {
+      "id": 1061,
+      "months": [
+        7,
+        8
+      ],
+      "dateStatus": "2027_not_found",
+      "source": "https://guidejordan.com/events/jerash-festival/",
+      "note": "Secondary source dated Dec 21 2026; 2026 July 23–Aug 2, opening July 22."
+    }
+  ],
+  "checkpoint": {
+    "reviewedIds": [
+      1042,
+      1049,
+      1051,
+      1061
+    ],
+    "next": "Remaining expansion-03 IDs; check existing research first",
+    "photoReview": "not performed",
+    "kandy": "Secondary check https://ouratravel.com/kandy-esala-perahera/ supports pending status as of Nov 7; original asset not uploaded"
+  }
+}
